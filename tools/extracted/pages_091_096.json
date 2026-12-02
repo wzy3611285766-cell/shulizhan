@@ -1,0 +1,991 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96
+  ],
+  "generated_at": "2026-11-11",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：原图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 6,
+    "numbered_exercises": 3,
+    "knowledge_items": 43,
+    "formulas": 94,
+    "confidence": {
+      "high": 3,
+      "medium": 37,
+      "low": 3
+    }
+  },
+  "pages": [
+    {
+      "page": 91,
+      "type": "content",
+      "header": null,
+      "title": "方程法：含复合的抽象函数方程",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 91,
+          "index": "P91-01",
+          "section": "问题形式",
+          "stem": "形如 f(x)+f(g(x))=h(x) 的方程，已知运算 g、h 求 f；一般情况下无法求解，一种特例情况可以求解。",
+          "formulas": [
+            {
+              "latex": "f(x)+f(g(x))=h(x)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首手写；右侧注“已知 运算 g,h 求 f”，中间一行说明“一般情况下无法求解，一种特例情况可以求解”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 91,
+          "index": "P91-02",
+          "section": "特例：g 为对合",
+          "stem": "设 g(g(x))=x（即 g∘g=1），把 x 换成 g(x) 得第二式；与原式联立成二元一次方程组。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}af(x)+bf(g(x))=h(x)\\\\[2pt] af(g(x))+bf(g(g(x)))=h(g(x))\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}af+bf\\circ g=h\\\\[2pt] af\\circ g+bf\\circ g\\circ g=h\\circ g\\end{cases}\\qquad g\\circ g=1",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}af(x)+bf(g(x))=h(x)\\\\[2pt] af(g(x))+bf(x)=h(g(x))\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写两栏：左栏是具体写法，右栏是算子写法；第三式把 g(g(x)) 换回 x，左栏旁注“假设 g(g(x))=x 则”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 91,
+          "index": "P91-03",
+          "section": "求解公式",
+          "stem": "解这个二元一次方程组，得 f=(ah-b·h∘g)/(a²-b²)。",
+          "formulas": [
+            {
+              "latex": "f=\\dfrac{ah-b\\,h\\circ g}{a^2-b^2}",
+              "display": true
+            }
+          ],
+          "answer": "f=(ah-b·h∘g)/(a²-b²)",
+          "answer_kind": "答案",
+          "notes": "手写；行首写“解二元一次方程组”，结果以分式给出。",
+          "confidence": "medium"
+        },
+        {
+          "page": 91,
+          "index": "P91-04",
+          "section": "例 1",
+          "stem": "2f(x)+f(1/x)=3x：把 x 换成 1/x 得 2f(1/x)+f(x)=3/x；联立解得 f(x)=(6x-3/x)/3=2x-1/x。",
+          "formulas": [
+            {
+              "latex": "2f(x)+f\\left(\\dfrac1x\\right)=3x",
+              "display": true
+            },
+            {
+              "latex": "2f\\left(\\dfrac1x\\right)+f(x)=\\dfrac{3}{x}",
+              "display": true
+            },
+            {
+              "latex": "f(x)=\\dfrac{6x-\\dfrac3x}{3}=2x-\\dfrac1x",
+              "display": true
+            }
+          ],
+          "answer": "f(x)=2x-1/x",
+          "answer_kind": "答案",
+          "notes": "手写；三行上下排，第二行前标“代入 1/x 得”，第三行前标“解得”；方程组用大括号括起。",
+          "confidence": "medium"
+        },
+        {
+          "page": 91,
+          "index": "P91-05",
+          "section": "例 2",
+          "stem": "3f(x)+2f(1-x)=3x：把 x 换成 1-x 得 3f(1-x)+2f(x)=3(1-x)；联立解得 f(x)=(9x-6(1-x))/5=3x-6/5。",
+          "formulas": [
+            {
+              "latex": "3f(x)+2f(1-x)=3x",
+              "display": true
+            },
+            {
+              "latex": "3f(1-x)+2f(x)=3(1-x)",
+              "display": true
+            },
+            {
+              "latex": "f(x)=\\dfrac{9x-6(1-x)}{5}=3x-\\dfrac65",
+              "display": true
+            }
+          ],
+          "answer": "f(x)=3x-6/5",
+          "answer_kind": "答案",
+          "notes": "手写；解法形式与例 1 相同，第二行前写“代入 1-x 得”。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是本小节收尾：先给含复合的方程的一般式与可解特例（g 为对合），再用两道自变元代换的例题收束。"
+    },
+    {
+      "page": 92,
+      "type": "content",
+      "header": null,
+      "title": "差分方程（数列方程）求通项：等差数列",
+      "text_blocks": [
+        "差分方程（数列方程求通项公式）　部分内容超纲，同学可以详细观看140数学体系了解具体方法"
+      ],
+      "items": [
+        {
+          "page": 92,
+          "index": "P92-01",
+          "section": "记号与等差数列",
+          "stem": "记 f(n)=a_n、f(n+1)=a_{n+1}；等差数列首项 a₁、公差 d，迭代公式 a_{n+1}=a_n+d。",
+          "formulas": [
+            {
+              "latex": "f(n)=a_n\\qquad f(n+1)=a_{n+1}",
+              "display": true
+            },
+            {
+              "latex": "a_{n+1}=a_n+d",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首印刷体标题“差分方程（数列方程求通项公式）”，后接手写。",
+          "confidence": "high"
+        },
+        {
+          "page": 92,
+          "index": "P92-02",
+          "section": "数列累加法",
+          "stem": "累加法：a_n-a_{n-1}=d、a_{n-1}-a_{n-2}=d、…、a₂-a₁=d，逐项相加得 a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+…+(a₂-a₁)+a₁=d(1+2+…+(n-1))+(n-1)a₁+a₁=n a₁+½n(n-1)d。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}a_n-a_{n-1}=d\\\\[2pt] a_{n-1}-a_{n-2}=d\\\\[2pt]\\vdots\\\\[2pt] a_2-a_1=d\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+\\cdots+(a_2-a_1)+a_1",
+              "display": true
+            },
+            {
+              "latex": "=d\\left(1+2+\\cdots+(n-1)\\right)+(n-1)a_1+a_1",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{((n-1)+1)(n-1)}{2}d+(n-1)a_1+a_1=n a_1+\\dfrac12 n(n-1)d",
+              "display": true
+            }
+          ],
+          "answer": "a_n=a₁+(n-1)d",
+          "answer_kind": "答案",
+          "notes": "手写；左侧“数列累加法”四字后接大括号方程组，右侧三行展开；最后一行等号右侧写 n a₁+½n(n-1)d。",
+          "confidence": "medium"
+        },
+        {
+          "page": 92,
+          "index": "P92-03",
+          "section": "通解 + 特解的思路",
+          "stem": "差分方程（又称数列方程）的通解、特解：由于上述差分方程仅由加减乘三种运算构成，加减乘能得到的结果只有多项式和幂次方；所以数列方程的解法从运算角度看只可能有两部分，一部分幂次方、一部分多项式，不妨将两部分分开求解，设出差分方程的可能形式，最后待定系数法求出解。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体段落，四行横排；提出“拆分—待定—求和”的整体路线。",
+          "confidence": "high"
+        },
+        {
+          "page": 92,
+          "index": "P92-04",
+          "section": "拆成两个差分方程",
+          "stem": "令 a_n=b_n+c_n（通解 + 特解），其中 {b_{n+1}=b_n，c_{n+1}=c_n+d}，则 b_{n+1}+c_{n+1}=b_n+c_n+d，即 a_{n+1}=a_n+d。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n\\qquad\\begin{cases}b_{n+1}=b_n\\\\[2pt] c_{n+1}=c_n+d\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "b_{n+1}+c_{n+1}=b_n+c_n+d\\ \\text{即}\\ a_{n+1}=a_n+d",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；a_n 下方标注“通解”“特解”，两个方程右侧注“分别是通解和特解”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 92,
+          "index": "P92-05",
+          "section": "通解部分",
+          "stem": "通解部分 b_{n+1}=b_n，简写后得 b_n 为常数。",
+          "formulas": [
+            {
+              "latex": "b_{n+1}=b_n\\ \\Rightarrow\\ b_n=b_1\\ (\\text{常数})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；本行起分“通解”“特解”两栏书写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 92,
+          "index": "P92-06",
+          "section": "特解部分",
+          "stem": "特解部分 c_{n+1}=c_n+d，设 c_n=kn+h 为一次多项式；则 c_{n+1}=k(n+1)+h=c_n+d=kn+h+d，比较系数得 k=d，h 为任意实数，故 c_n=dn+h。",
+          "formulas": [
+            {
+              "latex": "c_{n+1}=c_n+d\\qquad c_n=kn+h",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=k(n+1)+h=c_n+d=kn+h+d",
+              "display": true
+            },
+            {
+              "latex": "k=d\\quad h\\ \\text{为任意实数}",
+              "display": true
+            },
+            {
+              "latex": "c_n=dn+h",
+              "display": true
+            }
+          ],
+          "answer": "c_n=dn+h",
+          "answer_kind": "答案",
+          "notes": "手写；比较系数一行的中间写法较挤（k(n+1)+h=kn+h+d），结论写“k=d，h 为任意实数”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 92,
+          "index": "P92-07",
+          "section": "代初始值",
+          "stem": "a_n=b_n+c_n=dn+h+b₁；代入初始值 n=1 得 a₁=d+h+b₁，即 h+b₁=a₁-d；故 a_n=a₁+(n-1)d。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=dn+h+b_1",
+              "display": true
+            },
+            {
+              "latex": "n=1:\\quad a_1=d+h+b_1\\ \\Rightarrow\\ h+b_1=a_1-d",
+              "display": true
+            },
+            {
+              "latex": "a_n=a_1+(n-1)d",
+              "display": true
+            }
+          ],
+          "answer": "a_n=a₁+(n-1)d",
+          "answer_kind": "答案",
+          "notes": "手写；末行前标“解得”，两行结论之间有竖排“解得”标记。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页以等差数列为例，第一次演示“差分方程 = 通解 + 特解”的待定系数法，结论回到熟悉的 a_n=a₁+(n-1)d。"
+    },
+    {
+      "page": 93,
+      "type": "content",
+      "header": null,
+      "title": "等比数列与 a_{n+1}=q a_n+d",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 93,
+          "index": "P93-01",
+          "section": "等比数列与累乘法",
+          "stem": "等比数列首项 a₁、公比 q，迭代公式 a_{n+1}=q a_n；数列累乘法（唯有累乘是差分方程最基础解法，累乘法、裂项相消等都可以使用待定系数法求解）：a_n/a_{n-1}=q、a_{n-1}/a_{n-2}=q、…、a₂/a₁=q，连乘得 a_n=a_n/a_{n-1}·a_{n-1}/a_{n-2}·…·a₂/a₁·a₁=a₁q^{n-1}。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=qa_n",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}\\dfrac{a_n}{a_{n-1}}=q\\\\[8pt] \\dfrac{a_{n-1}}{a_{n-2}}=q\\\\[2pt]\\vdots\\\\[6pt] \\dfrac{a_2}{a_1}=q\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "a_n=\\dfrac{a_n}{a_{n-1}}\\cdot\\dfrac{a_{n-1}}{a_{n-2}}\\cdots\\dfrac{a_2}{a_1}\\cdot a_1=a_1q^{n-1}",
+              "display": true
+            }
+          ],
+          "answer": "a_n=a₁q^{n-1}",
+          "answer_kind": "答案",
+          "notes": "手写；左侧大括号方程组，右侧两行连乘展开；括号内小字说明累乘法的基础地位。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-02",
+          "section": "设通项形式定系数",
+          "stem": "a_{n+1}=q a_n，设 a_n 的形式为 a_n=a q^n（a 为任意常数）；代入初始值 n=1 得 a₁=a q，故 a=a₁/q，解得 a_n=a₁q^{n-1}。",
+          "formulas": [
+            {
+              "latex": "a_n=aq^{n}",
+              "display": true
+            },
+            {
+              "latex": "n=1:\\quad a_1=aq\\ \\Rightarrow\\ a=\\dfrac{a_1}{q}",
+              "display": true
+            },
+            {
+              "latex": "a_n=a_1q^{n-1}",
+              "display": true
+            }
+          ],
+          "answer": "a_n=a₁q^{n-1}",
+          "answer_kind": "答案",
+          "notes": "手写；字母 a 与数字 9/8 形近（本页 a 写作类似“9”），按 a 判读。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-03",
+          "section": "a_{n+1}=q a_n+d 的拆分",
+          "stem": "a_{n+1}=q a_n+d：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+d}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+d，即 a_{n+1}=q a_n+d。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=qa_n+d\\qquad a_n=b_n+c_n",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}b_{n+1}=qb_n\\\\[2pt] c_{n+1}=qc_n+d\\end{cases}\\ \\Rightarrow\\ b_{n+1}+c_{n+1}=q(b_n+c_n)+d",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；a_n 下方标“通解”“特解”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-04",
+          "section": "通解",
+          "stem": "通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。",
+          "formulas": [
+            {
+              "latex": "b_{n+1}=qb_n\\ \\Rightarrow\\ b_n=bq^{n}\\quad b\\ \\text{为任意常数}",
+              "display": true
+            }
+          ],
+          "answer": "b_n=bq^n",
+          "answer_kind": "答案",
+          "notes": "手写；本行起分“通解”“特解”两栏。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-05",
+          "section": "特解待定",
+          "stem": "特解 c_{n+1}=q c_n+d，设 c_n=kn+h 为一次多项式；则 c_{n+1}=k(n+1)+h=q(kn+h)+d，整理得 (1-q)kn+k+h-qh-d=0；对 ∀n 成立则有 (1-q)k=0、k+h-qh-d=0。",
+          "formulas": [
+            {
+              "latex": "c_{n+1}=qc_n+d\\qquad c_n=kn+h",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=k(n+1)+h=qc_n+d=q(kn+h)+d",
+              "display": true
+            },
+            {
+              "latex": "(1-q)kn+k+h-qh-d=0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}(1-q)k=0\\\\[2pt] k+h-qh-d=0\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；“对 ∀n 上述方程成立则”一句后接大括号方程组。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-06",
+          "section": "分 q=1 与 q≠1",
+          "stem": "q=1 时 k=d、h 为任意值，此时 a_{n+1}=a_n+d、a_n=a₁+(n-1)d；q≠1 时 k=0、h=d/(1-q)，故 c_n=d/(1-q)。",
+          "formulas": [
+            {
+              "latex": "q=1:\\quad k=d\\quad h\\ \\text{为任意值}\\quad a_{n+1}=a_n+d\\quad a_n=a_1+(n-1)d",
+              "display": true
+            },
+            {
+              "latex": "q\\neq 1:\\quad k=0\\quad h=\\dfrac{d}{1-q}\\quad c_n=\\dfrac{d}{1-q}",
+              "display": true
+            }
+          ],
+          "answer": "q≠1 时 c_n=d/(1-q)",
+          "answer_kind": "答案",
+          "notes": "手写；两种情况各占一行，行首标“q=1 时”“q≠1 时”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-07",
+          "section": "合并与定系数",
+          "stem": "a_n=b_n+c_n=bq^n+d/(1-q)；代入初始值 n=1 得 a₁=bq+d/(1-q)，故 b=(a₁-d/(1-q))/q；于是 a_n=(a₁-d/(1-q))q^{n-1}+d/(1-q)。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=bq^{n}+\\dfrac{d}{1-q}",
+              "display": true
+            },
+            {
+              "latex": "n=1:\\quad a_1=bq+\\dfrac{d}{1-q}\\ \\Rightarrow\\ b=\\dfrac{a_1-\\dfrac{d}{1-q}}{q}",
+              "display": true
+            },
+            {
+              "latex": "a_n=\\left(a_1-\\dfrac{d}{1-q}\\right)q^{n-1}+\\dfrac{d}{1-q}",
+              "display": true
+            }
+          ],
+          "answer": "a_n=(a₁-d/(1-q))q^{n-1}+d/(1-q)",
+          "answer_kind": "答案",
+          "notes": "手写；末式为两行书写（前项在上一行、常数项另起），按整式合并录入。",
+          "confidence": "medium"
+        },
+        {
+          "page": 93,
+          "index": "P93-08",
+          "section": "设定次数的说明",
+          "stem": "我们不难发现，当 q=1 时，我们需要设比 d 高一个次数的一次多项式；q=0 时，可以设和 d 同次数的一次多项式。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体一行；末句“同次数的一次多项式”右端被页脚二维码压住，“一次多项式”几字只余上半，按上下文补读；原文“比d高一个次数的一次多项式”照录。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把等差数列的结论推广到 a_{n+1}=q a_n+d，用“通解 bq^n + 特解常数”处理，并分 q=1 与 q≠1 两情形。"
+    },
+    {
+      "page": 94,
+      "type": "content",
+      "header": null,
+      "title": "等差数列求和：S_n 的差分方程",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 94,
+          "index": "P94-01",
+          "section": "建立 S_n 的差分方程",
+          "stem": "等差数列求和：S_{n+1}=S_n+a_{n+1}=S_n+dn+a₁。",
+          "formulas": [
+            {
+              "latex": "S_{n+1}=S_n+a_{n+1}=S_n+dn+a_1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；页首小标题“等差数列求和”，下接一行。",
+          "confidence": "medium"
+        },
+        {
+          "page": 94,
+          "index": "P94-02",
+          "section": "累加法求 S_n",
+          "stem": "累加法：S_n-S_{n-1}=d(n-1)+a₁、S_{n-1}-S_{n-2}=d(n-2)+a₁、…、S₂-S₁=d·1+a₁；逐项相加得 S_n=(S_n-S_{n-1})+(S_{n-1}-S_{n-2})+…+(S₂-S₁)+S₁=d(1+2+…+(n-1))+(n-1)a₁+S₁=((n-1+1)(n-1)/2)d+(n-1)a₁+a₁=n a₁+½n(n-1)d。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}S_n-S_{n-1}=d(n-1)+a_1\\\\[2pt] S_{n-1}-S_{n-2}=d(n-2)+a_1\\\\[2pt]\\vdots\\\\[2pt] S_2-S_1=d\\cdot1+a_1\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "S_n=(S_n-S_{n-1})+(S_{n-1}-S_{n-2})+\\cdots+(S_2-S_1)+S_1",
+              "display": true
+            },
+            {
+              "latex": "=d\\left(1+2+\\cdots+(n-1)\\right)+(n-1)a_1+S_1",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{((n-1)+1)(n-1)}{2}d+(n-1)a_1+a_1=n a_1+\\dfrac12 n(n-1)d",
+              "display": true
+            }
+          ],
+          "answer": "S_n=n a₁+½n(n-1)d",
+          "answer_kind": "答案",
+          "notes": "手写；末行把 S₁ 写成 a₁；括号内等差和的项数与 (n-1) 对应。",
+          "confidence": "medium"
+        },
+        {
+          "page": 94,
+          "index": "P94-03",
+          "section": "新差分方程的拆分",
+          "stem": "设新差分方程 a_{n+1}=a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+dn+p}，则 b_{n+1}+c_{n+1}=b_n+c_n+dn+p，即 a_{n+1}=a_n+dn+p。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=a_n+dn+p\\qquad a_n=b_n+c_n",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}b_{n+1}=b_n\\\\[2pt] c_{n+1}=c_n+dn+p\\end{cases}\\ \\Rightarrow\\ b_{n+1}+c_{n+1}=b_n+c_n+dn+p",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；a_n 下方标“通解”“特解”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 94,
+          "index": "P94-04",
+          "section": "通解",
+          "stem": "通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。",
+          "formulas": [
+            {
+              "latex": "b_{n+1}=b_n\\ \\Rightarrow\\ b_n=b_1\\quad b_1\\ \\text{为任意常数}",
+              "display": true
+            }
+          ],
+          "answer": "b_n=b₁",
+          "answer_kind": "答案",
+          "notes": "手写；分栏书写，与右侧特解段并列。",
+          "confidence": "medium"
+        },
+        {
+          "page": 94,
+          "index": "P94-05",
+          "section": "特解待定（二次）",
+          "stem": "特解 c_{n+1}=c_n+dn+p，设 c_n=αn²+βn+γ 为二次多项式；则 c_{n+1}=α(n+1)²+β(n+1)+γ=c_n+dn+p=αn²+βn+γ+dn+p，整理得 (2α-d)n+α²+β-p=0（按比较系数应为 α+β-p）；对 ∀n 成立则有 2α-d=0、α+β-p=0。",
+          "formulas": [
+            {
+              "latex": "c_{n+1}=c_n+dn+p\\qquad c_n=\\alpha n^2+\\beta n+\\gamma",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=\\alpha(n+1)^2+\\beta(n+1)+\\gamma=c_n+dn+p=\\alpha n^2+\\beta n+\\gamma+dn+p",
+              "display": true
+            },
+            {
+              "latex": "(2\\alpha-d)n+\\alpha^2+\\beta-p=0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}2\\alpha-d=0\\\\[2pt] \\alpha+\\beta-p=0\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；整式一行的常数项原稿写作“α²+β-p”，而下一行方程组写作“α+β-p=0”，两处不一致，按方程组为准，整式照录并存疑。",
+          "confidence": "low"
+        },
+        {
+          "page": 94,
+          "index": "P94-06",
+          "section": "解系数",
+          "stem": "解得 α=d/2、β=p-d/2，γ 为任意值；故 c_n=(d/2)n²+(p-d/2)n+γ。",
+          "formulas": [
+            {
+              "latex": "\\alpha=\\dfrac{d}{2}\\qquad \\beta=p-\\dfrac{d}{2}\\qquad \\gamma\\ \\text{为任意值}",
+              "display": true
+            },
+            {
+              "latex": "c_n=\\dfrac{d}{2}n^2+\\left(p-\\dfrac{d}{2}\\right)n+\\gamma",
+              "display": true
+            }
+          ],
+          "answer": "c_n=(d/2)n²+(p-d/2)n+γ",
+          "answer_kind": "答案",
+          "notes": "手写；结果以右侧大括号给出，γ 一行写“γ 为任意值”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 94,
+          "index": "P94-07",
+          "section": "合并与初始值",
+          "stem": "a_n=b_n+c_n=(d/2)n²+(p-d/2)n+b₁+γ；代入初始值 n=1 得 a₁=d/2+p-d/2+b₁+γ，即 b₁+γ=a₁-p；故 a_n=(d/2)n²+(p-d/2)n+a₁-p。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=\\dfrac{d}{2}n^2+\\left(p-\\dfrac{d}{2}\\right)n+b_1+\\gamma",
+              "display": true
+            },
+            {
+              "latex": "n=1:\\quad a_1=\\dfrac{d}{2}+p-\\dfrac{d}{2}+b_1+\\gamma\\ \\Rightarrow\\ b_1+\\gamma=a_1-p",
+              "display": true
+            },
+            {
+              "latex": "a_n=\\dfrac{d}{2}n^2+\\left(p-\\dfrac{d}{2}\\right)n+a_1-p",
+              "display": true
+            }
+          ],
+          "answer": "a_n=(d/2)n²+(p-d/2)n+a₁-p",
+          "answer_kind": "答案",
+          "notes": "手写；初始值一行两个等号并列，末式写在下行居中。",
+          "confidence": "medium"
+        },
+        {
+          "page": 94,
+          "index": "P94-08",
+          "section": "特值检验",
+          "stem": "当 a₁=p 时，a_n=pn+½dn(n-1)。",
+          "formulas": [
+            {
+              "latex": "a_1=p:\\quad a_n=pn+\\dfrac12 dn(n-1)",
+              "display": true
+            }
+          ],
+          "answer": "a_n=pn+½dn(n-1)",
+          "answer_kind": "答案",
+          "notes": "手写；本行与 P94-02 的等差求和结论形式对应（p=a₁ 时两式一致）。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是第 92 页方法的升级：右端由常数 d 变成一次式 dn+p，特解改设二次多项式，结论正好复现等差求和公式。"
+    },
+    {
+      "page": 95,
+      "type": "content",
+      "header": null,
+      "title": "a_{n+1}=q a_n+dn+p 的通解",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 95,
+          "index": "P95-01",
+          "section": "拆分",
+          "stem": "a_{n+1}=q a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+dn+p}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p，即 a_{n+1}=q a_n+dn+p。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=qa_n+dn+p\\qquad a_n=b_n+c_n",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}b_{n+1}=qb_n\\\\[2pt] c_{n+1}=qc_n+dn+p\\end{cases}\\ \\Rightarrow\\ b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；页首一行即方程本体，下方接拆分式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 95,
+          "index": "P95-02",
+          "section": "通解",
+          "stem": "通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。",
+          "formulas": [
+            {
+              "latex": "b_{n+1}=qb_n\\ \\Rightarrow\\ b_n=bq^n\\quad b\\ \\text{为任意常数}",
+              "display": true
+            }
+          ],
+          "answer": "b_n=bq^n",
+          "answer_kind": "答案",
+          "notes": "手写；分栏书写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 95,
+          "index": "P95-03",
+          "section": "特解待定",
+          "stem": "特解 c_{n+1}=q c_n+dn+p，设 c_n=αn²+βn+γ 为二次多项式；代入得 α(n+1)²+β(n+1)+γ=q(αn²+βn+γ)+dn+p，整理得 α(1-q)n²+(2α-d+β(1-q))n+α+β-p+γ(1-q)=0。",
+          "formulas": [
+            {
+              "latex": "c_{n+1}=qc_n+dn+p\\qquad c_n=\\alpha n^2+\\beta n+\\gamma",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=\\alpha(n+1)^2+\\beta(n+1)+\\gamma=qc_n+dn+p=q\\left(\\alpha n^2+\\beta n+\\gamma\\right)+dn+p",
+              "display": true
+            },
+            {
+              "latex": "\\alpha(1-q)n^2+\\left(2\\alpha-d+\\beta(1-q)\\right)n+\\alpha+\\beta-p+\\gamma(1-q)=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；整式一行的系数写法密集，但三项结构清楚。",
+          "confidence": "medium"
+        },
+        {
+          "page": 95,
+          "index": "P95-04",
+          "section": "三条件",
+          "stem": "对 ∀n 成立则有 α(1-q)=0、2α-d+β(1-q)=0、α+β-p+γ(1-q)=0。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}\\alpha(1-q)=0\\\\[2pt] 2\\alpha-d+\\beta(1-q)=0\\\\[2pt] \\alpha+\\beta-p+\\gamma(1-q)=0\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；三者用一个大括号并列。",
+          "confidence": "medium"
+        },
+        {
+          "page": 95,
+          "index": "P95-05",
+          "section": "q=1 情形",
+          "stem": "q=1 时 α=d/2、β=p-d/2（原稿写作 p-d²/4，笔画含混）、γ 为任意值，c_n 为二次多项式。",
+          "formulas": [
+            {
+              "latex": "q=1:\\quad \\alpha=\\dfrac{d}{2}\\quad \\beta=p-\\dfrac{d}{2}\\quad \\gamma\\ \\text{为任意值}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；β 一行字形似“p-d²/4”或“p-d/4”，按三条件 α+β-p=0 应为 p-d/2，故正文取 p-d/2，原稿笔画存疑；右侧注“c_n 为二次多项式”。",
+          "confidence": "low"
+        },
+        {
+          "page": 95,
+          "index": "P95-06",
+          "section": "q≠1 情形",
+          "stem": "q≠1 时 α=0、β=d/(1-q)、γ=(p-d/(1-q))/(1-q)，c_n 为一次多项式，故 c_n=(d/(1-q))n+(p-d/(1-q))/(1-q)。",
+          "formulas": [
+            {
+              "latex": "q\\neq1:\\quad \\alpha=0\\quad \\beta=\\dfrac{d}{1-q}\\quad \\gamma=\\dfrac{p-\\dfrac{d}{1-q}}{1-q}",
+              "display": true
+            },
+            {
+              "latex": "c_n=\\dfrac{d}{1-q}n+\\dfrac{p-\\dfrac{d}{1-q}}{1-q}",
+              "display": true
+            }
+          ],
+          "answer": "c_n=(d/(1-q))n+(p-d/(1-q))/(1-q)",
+          "answer_kind": "答案",
+          "notes": "手写；三值用大括号并列，右侧注“c_n 为一次多项式”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 95,
+          "index": "P95-07",
+          "section": "合并与定系数",
+          "stem": "a_n=b_n+c_n=bq^n+(d/(1-q))n+(p-d/(1-q))/(1-q)；代入初始值 n=1 得 a₁=bq+d/(1-q)+(p-d/(1-q))/(1-q)，故 b=(a₁-d/(1-q)-(p-d/(1-q))/(1-q))/q。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=bq^n+\\dfrac{d}{1-q}n+\\dfrac{p-\\dfrac{d}{1-q}}{1-q}",
+              "display": true
+            },
+            {
+              "latex": "n=1:\\quad a_1=bq+\\dfrac{d}{1-q}+\\dfrac{p-\\dfrac{d}{1-q}}{1-q}",
+              "display": true
+            },
+            {
+              "latex": "b=\\dfrac{a_1-\\dfrac{d}{1-q}-\\dfrac{p-\\dfrac{d}{1-q}}{1-q}}{q}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；b 的表达式为三层繁分数，按可见笔画录入；页末未再写合并后的封闭式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 95,
+          "index": "P95-08",
+          "section": "次数规律与命名",
+          "stem": "我们不难发现，当 q=1 时，需要设比 dn+p 高一个次数的二次多项式；q=0 时，可以设和 dn+p 同次数的一次多项式。通过以上方法可以求解所有 a_{n+1}=q a_n+P(n)（P(n) 为多项式）的差分方程，这类差分方程叫做一阶线性差分方程。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=qa_n+P(n)\\qquad P(n)\\ \\text{为多项式}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体两段；末段给出命名“一阶线性差分方程”。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是第 93、94 页的合流：右端为“常系数×a_n + 一次式”，通解为 bq^n、特解按 q 是否为 1 取一次或二次多项式。"
+    },
+    {
+      "page": 96,
+      "type": "content",
+      "header": null,
+      "title": "等比数列求和与 a_{n+1}=a_n+tq^n",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 96,
+          "index": "P96-01",
+          "section": "S_n 的差分方程与错位相减",
+          "stem": "等比数列求和：S_{n+1}=S_n+a_{n+1}=S_n+a₁q^n（q≠1）；错位相减法：S_n=a₁+a₁q+…+a_n，qS_n=a₁q+a₁q²+…+q a_{n-1}+q a_n=a₂+a₃+…+a_n+q a_n；相减得 S_n-qS_n=a₁-q a_n=a₁-a₁q^n，故 S_n=a₁(1-q^n)/(1-q)。",
+          "formulas": [
+            {
+              "latex": "S_{n+1}=S_n+a_{n+1}=S_n+a_1q^n\\quad q\\neq1",
+              "display": true
+            },
+            {
+              "latex": "S_n=a_1+a_1q+\\cdots+a_n",
+              "display": true
+            },
+            {
+              "latex": "qS_n=a_1q+a_1q^2+\\cdots+qa_{n-1}+qa_n=a_2+a_3+\\cdots+a_n+qa_n",
+              "display": true
+            },
+            {
+              "latex": "S_n-qS_n=a_1-qa_n=a_1-a_1q^n",
+              "display": true
+            },
+            {
+              "latex": "S_n=a_1\\dfrac{1-q^n}{1-q}",
+              "display": true
+            }
+          ],
+          "answer": "S_n=a₁(1-q^n)/(1-q)",
+          "answer_kind": "答案",
+          "notes": "手写；qS_n 展开为两行（第二行把各项改写成 a₂…），中间用省略号对齐表示错位。",
+          "confidence": "medium"
+        },
+        {
+          "page": 96,
+          "index": "P96-02",
+          "section": "新差分方程的拆分",
+          "stem": "设新差分方程 a_{n+1}=a_n+tq^n（q≠1）：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+tq^n}，则 b_{n+1}+c_{n+1}=b_n+c_n+tq^n，即 a_{n+1}=a_n+tq^n。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=a_n+tq^n\\quad q\\neq1\\qquad a_n=b_n+c_n",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}b_{n+1}=b_n\\\\[2pt] c_{n+1}=c_n+tq^n\\end{cases}\\ \\Rightarrow\\ b_{n+1}+c_{n+1}=b_n+c_n+tq^n",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；a_n 下方标“通解”“特解”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 96,
+          "index": "P96-03",
+          "section": "通解",
+          "stem": "通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。",
+          "formulas": [
+            {
+              "latex": "b_{n+1}=b_n\\ \\Rightarrow\\ b_n=b_1\\quad b_1\\ \\text{为任意常数}",
+              "display": true
+            }
+          ],
+          "answer": "b_n=b₁",
+          "answer_kind": "答案",
+          "notes": "手写；分栏书写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 96,
+          "index": "P96-04",
+          "section": "特解待定（幂次方）",
+          "stem": "特解 c_{n+1}=c_n+tq^n，设 c_n=cq^n 为幂次方；代入得 cq^{n+1}=c_n+tq^n=cq^n+tq^n，整理得 (c+t-cq)q^n=0（按代数应为 (cq-c+t)q^n）。",
+          "formulas": [
+            {
+              "latex": "c_{n+1}=c_n+tq^n\\qquad c_n=cq^n",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=cq^{n+1}=c_n+tq^n=cq^n+tq^n",
+              "display": true
+            },
+            {
+              "latex": "(c+t-cq)q^n=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；括号式原稿写作 (c+t-cq)q^n，按 cq^{n+1}-cq^n-tq^n 应为 (cq-c-t)q^n 的相反数，符号存疑，照录。",
+          "confidence": "low"
+        },
+        {
+          "page": 96,
+          "index": "P96-05",
+          "section": "定系数",
+          "stem": "对 ∀n 成立则有 c(1-q)+t=0，故 c=t/(q-1)；于是 c_n=(t/(q-1))q^n。",
+          "formulas": [
+            {
+              "latex": "c(1-q)+t=0\\ \\Rightarrow\\ c=\\dfrac{t}{q-1}",
+              "display": true
+            },
+            {
+              "latex": "c_n=\\dfrac{t}{q-1}q^n",
+              "display": true
+            }
+          ],
+          "answer": "c_n=(t/(q-1))q^n",
+          "answer_kind": "答案",
+          "notes": "手写；c 的分式分母写作 q-1。",
+          "confidence": "medium"
+        },
+        {
+          "page": 96,
+          "index": "P96-06",
+          "section": "合并与初始值",
+          "stem": "a_n=b_n+c_n=(t/(q-1))q^n+b₁；代入初始值 n=1 得 a₁=(t/(q-1))q+b₁，即 b₁=a₁-(t/(q-1))q；故 a_n=t(q^n-q)/(q-1)+a₁。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=\\dfrac{t}{q-1}q^n+b_1",
+              "display": true
+            },
+            {
+              "latex": "n=1:\\quad a_1=\\dfrac{t}{q-1}q+b_1\\ \\Rightarrow\\ b_1=a_1-\\dfrac{t}{q-1}q",
+              "display": true
+            },
+            {
+              "latex": "a_n=\\dfrac{t}{q-1}q^n+a_1-\\dfrac{t}{q-1}q=t\\dfrac{q^n-q}{q-1}+a_1",
+              "display": true
+            }
+          ],
+          "answer": "a_n=t(q^n-q)/(q-1)+a₁",
+          "answer_kind": "答案",
+          "notes": "手写；末行三步连等，最后写成 t(q^n-q)/(q-1)+a₁。",
+          "confidence": "medium"
+        },
+        {
+          "page": 96,
+          "index": "P96-07",
+          "section": "特值检验",
+          "stem": "当 a₁=t 时，a_n=t(q^n-q)/(q-1)+t/(q-1)·(q-1)=t(q^n-1)/(q-1)。",
+          "formulas": [
+            {
+              "latex": "a_1=t:\\quad a_n=t\\dfrac{q^n-q}{q-1}+\\dfrac{t}{q-1}=\\dfrac{q^n-1}{q-1}t",
+              "display": true
+            }
+          ],
+          "answer": "a_n=t(q^n-1)/(q-1)",
+          "answer_kind": "答案",
+          "notes": "手写；中间把 a₁=t 写成 t(q-1)/(q-1) 便于合并，末式即等比求和公式。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把“等比求和”与“a_{n+1}=a_n+tq^n”对应起来：错位相减给出 S_n 的封闭式，差分方程法给出同一结果，a₁=t 时两者一致。"
+    }
+  ]
+}

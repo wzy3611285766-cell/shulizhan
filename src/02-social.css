@@ -1,0 +1,104 @@
+/* ============================================================
+   作者名片条 · Linktree 一行式社交名片
+   ------------------------------------------------------------
+   取自 linktree-social-card 技能的可移植版：
+   `assets/social-card.css`，整段保留组件约束——
+   11.5px 小字、15px 图标、44px 触控热区、点击复制。
+   配色优先跟随宿主的 --line2 / --ink2 / --green / --greenBg。
+   ============================================================ */
+
+.me-social{
+  --sc-line: var(--line2, rgba(43,33,24,.14));
+  --sc-ink: var(--ink2, #6b6156);
+  --sc-bg: rgba(255,255,255,.56);
+  --sc-ok: var(--green, #3f8f5f);
+  --sc-ok-bg: var(--greenBg, rgba(63,143,95,.12));
+  --sc-ok-ink: var(--greenInk, #2f7a4e);
+
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  margin:14px 0 0;
+}
+[data-theme="dark"] .me-social,
+.dark .me-social{
+  --sc-line: var(--line2, rgba(255,255,255,.16));
+  --sc-ink: var(--ink2, #d8d2c8);
+  --sc-bg: rgba(255,255,255,.06);
+  --sc-ok-bg: var(--greenBg, rgba(110,190,140,.16));
+  --sc-ok-ink: var(--greenInk, #8ccfa4);
+}
+.social-item{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  min-height:44px;
+  padding:0 15px;
+  border-radius:999px;
+  border:1px solid var(--sc-line);
+  background:var(--sc-bg);
+  color:var(--sc-ink);
+  font-family:inherit;
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:.02em;
+  line-height:1;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  box-shadow:0 1px 0 rgba(43,33,24,.05);
+  transition:background .15s ease,border-color .15s ease,transform .1s ease;
+}
+[data-theme="dark"] .social-item,
+.dark .social-item{
+  box-shadow:none;
+}
+.social-item svg{
+  width:15px;
+  height:15px;
+  flex:none;
+  display:block;
+  color:var(--sc-ink);
+}
+.social-item svg .dy-ink{
+  fill:currentColor;
+}
+.social-item .soc-name{
+  white-space:nowrap;
+}
+.social-item .soc-tip{
+  display:none;
+  font-size:10.5px;
+  font-weight:600;
+  color:var(--sc-ok-ink);
+  white-space:nowrap;
+}
+.social-item.copied{
+  border-color:var(--sc-ok);
+  background:var(--sc-ok-bg);
+}
+.social-item.copied .soc-tip{
+  display:inline;
+}
+.social-item:active{
+  transform:scale(.97);
+}
+@media (prefers-reduced-motion: reduce){
+  .social-item{transition:none}
+  .social-item:active{transform:none}
+}
+
+/* 作者水印：底栏上方一行，细到不挡正文 */
+.watermark{
+  position:absolute;
+  right:14px;
+  bottom:calc(var(--tabH) + env(safe-area-inset-bottom,0px) + 6px);
+  z-index:35;
+  font-family:var(--font-kai);
+  font-size:10.5px;
+  letter-spacing:.2em;
+  color:var(--ink3);
+  opacity:.4;
+  pointer-events:none;
+  user-select:none;
+}

@@ -1,0 +1,455 @@
+1.00 (stem 1.00 / fml 0.66)
+  P42-05 P42 [开多次根号 > 例 √(7+4√3)] 同法求 a、b
+     F: \sqrt{7+4\sqrt{3}}=\sqrt{a}+\sqrt{b}=\sqrt{(\sqrt{a}+\sqrt{b})^2}=\sqrt{a^2+b^2+2ab} || \begin{cases}a^2+b^2=7\\ 2ab=4\sqrt{3}\end{cases}\ \Rightarrow\ \begin{cases}a^2+b^2=7\\ ab=2\sqrt{3}\end{cases} || \text{消元}\ a^2+\
+     A: None
+  P42-06 P42 [开多次根号 > 例 √(5+2√6)] 同法求 a、b
+     F: \sqrt{5+2\sqrt{6}}=\sqrt{a}+\sqrt{b}=\sqrt{(\sqrt{a}+\sqrt{b})^2}=\sqrt{a^2+b^2+2ab} || \begin{cases}a^2+b^2=5\\ 2\sqrt{6}=2ab\end{cases}\ \Rightarrow\ \begin{cases}a^2+b^2=5\\ \sqrt{6}=ab\end{cases} || \text{消元}\ a^2+\d
+     A: None
+1.00 (stem 1.00 / fml 0.00)
+  P65-03 P65 [图像模拟 > 四个步骤] 图像模拟四步：不等式/导数、画图像、画出图像、分5段
+     F: 
+     A: None
+  P66-03 P66 [超越函数作图 > 图像模拟四步（复述）] 图像模拟四步：不等式/导数、画图像、画出图像、分5段
+     F: 
+     A: None
+1.00 (stem 1.00 / fml 0.97)
+  P85-10 P85 [两条对称轴的组合] 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=f(-x+b)：由第一式 f(x+2a)=f(-x)，由第二式 f(x+2b)=f(-x)，故 f(x+2a)=f(x+2b)，T=2|a-b|。
+     F: \begin{cases}f(x+a)=f(-x+a)\\[2pt] f(x+b)=f(-x+b)\end{cases} || f(x+a+a)=f(-(x+a)+a)=f(-x)\qquad f(x+b+b)=f(-(x+b)+b)=f(-x) || f(x+2a)=f(x+2b)\qquad T=2\left|a-b\right|
+     A: T=2|a-b|
+  P85-12 P85 [两个中心对称点的组合] 同时满足 f(x+a)=-f(-x+a) 与 f(x+b)=-f(-x+b)：由第一式 f(x+2a)=-f(-x)，由第二式 f(x+2b)=-f(-x)，故 f(x+2a)=f(x+2b)，T=2|a-b|。
+     F: \begin{cases}f(x+a)=-f(-x+a)\\[2pt] f(x+b)=-f(-x+b)\end{cases} || f(x+a+a)=-f(-(x+a)+a)=-f(-x)\qquad f(x+b+b)=-f(-(x+b)+b)=-f(-x) || f(x+2a)=f(x+2b)\qquad T=2\left|a-b\right|
+     A: T=2|a-b|
+1.00 (stem 1.00 / fml 1.00)
+  P93-04 P93 [通解] 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+     F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^{n}\quad b\ \text{为任意常数}
+     A: b_n=bq^n
+  P95-02 P95 [通解] 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+     F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^n\quad b\ \text{为任意常数}
+     A: b_n=bq^n
+1.00 (stem 1.00 / fml 1.00)
+  P94-04 P94 [通解] 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+     F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+     A: b_n=b₁
+  P96-03 P96 [通解] 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+     F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+     A: b_n=b₁
+0.98 (stem 0.76 / fml 0.98)
+  P22-03 P22 [椭圆直线联立方程 > 第2组（x=ty+m）] 椭圆与 x=ty+m 联立：消元、判别式与和积
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ x=ty+m\end{cases} || \text{消元}\ \Rightarrow\ \left(\dfrac{1}{b^2}+\dfrac{t^2}{a^2}\right)y^2+\dfrac{2tm}{a^2}y+\left(\dfrac{m^2}{a^2}-1\right)=0 || \Delta=\dfrac{4t^2m^2
+     A: None
+  P23-03 P23 [双曲线直线联立方程 > 第2组（x=ty+m）] 双曲线与 x=ty+m 联立：消元、判别式与和积
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ x=ty+m\end{cases} || \text{消元}\ \Rightarrow\ \left(\dfrac{t^2}{a^2}-\dfrac{1}{b^2}\right)y^2+\dfrac{2tm}{a^2}y+\left(\dfrac{m^2}{a^2}-1\right)=0 || \Delta=\dfrac{4t^2m^2
+     A: None
+0.97 (stem 0.76 / fml 0.97)
+  P29-06 P29 [第15题 > 数轴不等式与图像] a>2 时的端点大小关系与函数草图
+     F: -1<0<\dfrac{1}{a+1}<\dfrac{a-\sqrt{a^2-4}}{2}<\dfrac{1}{a-1}<1<\dfrac{a+\sqrt{a^2-4}}{2}
+     A: None
+  P30-02 P30 [第15题 > 数轴不等式与图像] a<-2 时的端点大小关系与函数草图
+     F: \dfrac{a-\sqrt{a^2-4}}{2}<-1<\dfrac{1}{a+1}<\dfrac{a+\sqrt{a^2-4}}{2}<\dfrac{1}{a-1}<0<1
+     A: None
+0.93 (stem 0.92 / fml 0.93)
+  P47-06 P47 [初等函数 > 指数函数图像与性质表] 指数函数分 0<a<1 与 a>1 的图像、定义域、值域与性质
+     F: \begin{array}{|c|c|c|} \hline & 0<a<1 & a>1\\ \hline \text{图像} & \text{过 }(0,1)\text{ 的减函数曲线} & \text{过 }(0,1)\text{ 的增函数曲线}\\ \hline \text{定义域} & \multicolumn{2}{c|}{\mathbb{R}}\\ \hline \text{值域} & \multicolumn{2}{c|}{
+     A: None
+  P47-09 P47 [初等函数 > 对数函数图像与性质表] 对数函数分 0<a<1 与 a>1 的图像、定义域、值域与性质
+     F: \begin{array}{|c|c|c|} \hline & 0<a<1 & a>1\\ \hline \text{图像} & \text{过 }(1,0)\text{ 的减函数曲线} & \text{过 }(1,0)\text{ 的增函数曲线}\\ \hline \text{定义域} & \multicolumn{2}{c|}{(0,+\infty)}\\ \hline \text{值域} & \multicolumn{2}{c|}
+     A: None
+0.93 (stem 0.62 / fml 0.93)
+  P22-02 P22 [椭圆直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与椭圆的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{1-\dfrac{n^2}{a^2}}\end{cases}
+     A: -a≤n≤a
+  P22-04 P22 [椭圆直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与椭圆的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{1-\dfrac{n^2}{b^2}}\\ y=n\end{cases}
+     A: -b≤n≤b
+0.92 (stem 0.45 / fml 0.92)
+  P61-04 P61 [超越函数作图 > f(x)=xlnx] f(x)=xlnx 的求导、f(0) 与极小值
+     F: f(x)=x\ln x,\quad f'(x)=\ln x+1,\quad f(0)=0\cdot\ln0=0 || f'(x)=0\Rightarrow x=\dfrac1e
+     A: 极小值 f(1/e)=-1/e
+  P63-01 P63 [超越函数作图（续） > xlnx 的求导] f(x)=xlnx 的导数、f(0) 与零点
+     F: f(x)=x\ln x,\quad f'(x)=\ln x+x\cdot\dfrac1x=\ln x+1 || f(0)=0\cdot\ln0=0,\quad f'(x)=0\Rightarrow x=\dfrac1e
+     A: None
+0.91 (stem 0.85 / fml 0.91)
+  P60-02 P60 [超越函数 超越方程 > 三个构成部分] 高中超越函数一般由三个部分构成：乘除组合、五个基本超越函数、幂函数组合
+     F: y=\left[xe^x,\ \dfrac{e^x}{x},\ x\ln x,\ \dfrac{\ln x}{x}\right]+\left[e^x,\ \ln x,\ \sin x,\ \cos x,\ \tan x\right]+\left[x^2\times\dfrac{1}{x}\right]
+     A: None
+  P67-01 P67 [超越函数作图 > 三个构成部分（复述）] 高中超越函数一般由三个部分构成（乘除组合、基本超越函数、幂函数组合）
+     F: y=\left[xe^x,\ \dfrac{e^x}{x},\ x\ln x,\ \dfrac{\ln x}{x}\right]+\left[e^x,\ \ln x,\ \sin x,\ \cos x,\ \tan x\right]+\left[x^2\times\dfrac1x\right]
+     A: None
+0.91 (stem 0.67 / fml 0.91)
+  P50-06 P50 [正弦函数的图象与性质 > 对称性] 正弦函数 y=sinx 既是轴对称图形，又是中心对称图形，对称轴是 x=kπ+π/2，对称中心是 (kπ,0)
+     F: \text{对称轴：}x=k\pi+\dfrac{\pi}{2}\ (k\in\mathbb{Z}) || \text{对称中心：}(k\pi,0)\ (k\in\mathbb{Z})
+     A: None
+  P51-05 P51 [余弦函数的图象与性质 > 对称性] 余弦函数 y=cosx 既是轴对称图形，又是中心对称图形，对称轴是 x=kπ，对称中心是 (kπ+π/2,0)
+     F: \text{对称轴：}x=k\pi\ (k\in\mathbb{Z}) || \text{对称中心：}\left(k\pi+\dfrac{\pi}{2},0\right)\ (k\in\mathbb{Z})
+     A: None
+0.90 (stem 0.75 / fml 0.90)
+  P22-01 P22 [椭圆直线联立方程 > 第1组（y=kx+h）] 椭圆与斜截式直线联立：消元、判别式与和积
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ y=kx+h\end{cases} || \text{消元}\ \Rightarrow\ \left(\dfrac{1}{a^2}+\dfrac{k^2}{b^2}\right)x^2+\dfrac{2kh}{b^2}x+\left(\dfrac{h^2}{b^2}-1\right)=0 || \Delta=\dfrac{4k^2h^2
+     A: None
+  P23-01 P23 [双曲线直线联立方程 > 第1组（y=kx+h）] 双曲线与斜截式直线联立：消元、判别式与和积
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ y=kx+h\end{cases} || \left(\dfrac{1}{a^2}-\dfrac{k^2}{b^2}\right)x^2-\dfrac{2kh}{b^2}x-\left(\dfrac{h^2}{b^2}+1\right)=0 || \Delta=\dfrac{4k^2h^2}{b^4}+4\left(\dfrac{1}{
+     A: None
+0.90 (stem 0.74 / fml 0.90)
+  P50-03 P50 [正弦函数的图象与性质 > 周期性] 正弦函数 y=sinx 是周期函数，2kπ(k∈Z,k≠0) 是它的周期，2π 是最小正周期；y=Asin(ωx+φ) 的最小正周期 T=2π/|ω|
+     F: 2k\pi\ (k\in\mathbb{Z},\ k\ne0)\ \text{是}\ y=\sin x\ \text{的周期},\quad T_{\min}=2\pi || y=A\sin(\omega x+\varphi)\ \text{的最小正周期}\ T=\dfrac{2\pi}{|\omega|}
+     A: None
+  P51-02 P51 [余弦函数的图象与性质 > 周期性] 余弦函数 y=cosx 是周期函数，2kπ(k∈Z,k≠0) 是它的周期，2π 是最小正周期；y=Acos(ωx+φ) 的最小正周期 T=2π/|ω|
+     F: 2k\pi\ (k\in\mathbb{Z},\ k\ne0)\ \text{是}\ y=\cos x\ \text{的周期},\quad T_{\min}=2\pi || y=A\cos(\omega x+\varphi)\ \text{的最小正周期}\ T=\dfrac{2\pi}{|\omega|}
+     A: None
+0.90 (stem 0.59 / fml 0.90)
+  P22-04 P22 [椭圆直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与椭圆的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{1-\dfrac{n^2}{b^2}}\\ y=n\end{cases}
+     A: -b≤n≤b
+  P23-04 P23 [双曲线直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{\dfrac{n^2}{b^2}+1}\\ y=n\end{cases}
+     A: None
+0.89 (stem 0.56 / fml 0.89)
+  P15-01 P15 [6.因式分解公式] 完全平方和：a²+2ab+b²
+     F: a^2+2ab+b^2=(a+b)^2 || \text{以 }a\text{ 主元} || a_0=b^2,\ r=\pm 1,\pm b,\pm b^2;\quad a_n=1,\ s=\pm 1 || \dfrac{r}{s}=\pm 1,\pm b,\pm b^2;\quad a=-b
+     A: None
+  P15-02 P15 [6.因式分解公式] 完全平方差：a²-2ab+b²
+     F: a^2-2ab+b^2=(a-b)^2 || \text{以 }a\text{ 主元} || a_0=b^2,\ r=\pm 1,\pm b,\pm b^2;\quad a_n=1,\ s=\pm 1 || \dfrac{r}{s}=\pm 1,\pm b,\pm b^2;\quad a=b
+     A: None
+0.89 (stem 0.46 / fml 0.89)
+  P64-05 P64 [图像模拟与数值逼近 > 零点定理（连续）] y=f(x) 在 x∈(a,b) 连续，f(a)f(b)<0，则存在零点，且有奇数个零点
+     F: y=f(x),\ x\in(a,b)\ \text{连续},\quad f(a)f(b)<0\Rightarrow\exists\,x_0\ \text{s.t.}\ f(x_0)=0
+     A: 有奇数个零点
+  P64-06 P64 [图像模拟与数值逼近 > 零点定理（连续+单调）] y=f(x) 在 (a,b) 连续且单调，f(a)f(b)<0，则存在唯一零点
+     F: y=f(x),\ x\in(a,b)\ \text{连续},\ f(x)\ \text{单调},\ f(a)f(b)<0\Rightarrow\exists!\,x_0\ \text{s.t.}\ f(x_0)=0
+     A: 唯一零点
+0.88 (stem 0.59 / fml 0.88)
+  P22-02 P22 [椭圆直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与椭圆的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{1-\dfrac{n^2}{a^2}}\end{cases}
+     A: -a≤n≤a
+  P23-02 P23 [双曲线直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{\dfrac{n^2}{a^2}-1}\end{cases}
+     A: n≥a 或 n≤-a
+0.88 (stem 0.65 / fml 0.88)
+  P23-02 P23 [双曲线直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{\dfrac{n^2}{a^2}-1}\end{cases}
+     A: n≥a 或 n≤-a
+  P23-04 P23 [双曲线直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{\dfrac{n^2}{b^2}+1}\\ y=n\end{cases}
+     A: None
+0.88 (stem 0.80 / fml 0.88)
+  P93-03 P93 [a_{n+1}=q a_n+d 的拆分] a_{n+1}=q a_n+d：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+d}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+d，即 a_{n+1}=q a_n+d。
+     F: a_{n+1}=qa_n+d\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+d\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+d
+     A: None
+  P95-01 P95 [拆分] a_{n+1}=q a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+dn+p}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p，即 a_{n+1}=q a_n+dn+p。
+     F: a_{n+1}=qa_n+dn+p\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p
+     A: None
+0.87 (stem 0.81 / fml 0.87)
+  P101-05 P101 [f'(x)-f(x)<0：不等式转等式] f'(x)-f(x)<0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))<0，F(x)↓。
+     F: f'(x)-f(x)<0 || \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C || \text{构造函数}\quad F(x)=f(x)e^{-x} || F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)<0\qquad F(x)\downarrow
+     A: F(x)=f(x)e^{-x}，F'(x)<0，F 递减
+  P101-07 P101 [f'(x)+kf(x)<0：不等式转等式] f'(x)+kf(x)<0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))<0，F(x)↓。
+     F: f'(x)+kf(x)<0 || \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C || \text{构造函数}\quad F(x)=f(x)e^{kx} || F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)<0\qquad F(x)\downarrow
+     A: F(x)=f(x)e^{kx}，F'(x)<0，F 递减
+0.87 (stem 0.81 / fml 0.87)
+  P101-04 P101 [f'(x)-f(x)>0：不等式转等式] f'(x)-f(x)>0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))>0，F(x)↑。
+     F: f'(x)-f(x)>0 || \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C || \text{构造函数}\quad F(x)=f(x)e^{-x} || F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)>0\qquad F(x)\uparrow
+     A: F(x)=f(x)e^{-x}，F'(x)>0，F 递增
+  P101-06 P101 [f'(x)+kf(x)>0：不等式转等式] f'(x)+kf(x)>0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))>0，F(x)↑。
+     F: f'(x)+kf(x)>0 || \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C || \text{构造函数}\quad F(x)=f(x)e^{kx} || F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)>0\qquad F(x)\uparrow
+     A: F(x)=f(x)e^{kx}，F'(x)>0，F 递增
+0.86 (stem 0.52 / fml 0.86)
+  P92-02 P92 [数列累加法] 累加法：a_n-a_{n-1}=d、a_{n-1}-a_{n-2}=d、…、a₂-a₁=d，逐项相加得 a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+…+(a₂-a₁)+a₁=d(1+2+…+(n-1))+(n-1)a₁+a₁=n a₁+½n(n-1)d。
+     F: \begin{cases}a_n-a_{n-1}=d\\[2pt] a_{n-1}-a_{n-2}=d\\[2pt]\vdots\\[2pt] a_2-a_1=d\end{cases} || a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+\cdots+(a_2-a_1)+a_1 || =d\left(1+2+\cdots+(n-1)\right)+(n-1)a_1+a_1 || =\dfrac{((n-1)+1
+     A: a_n=a₁+(n-1)d
+  P94-02 P94 [累加法求 S_n] 累加法：S_n-S_{n-1}=d(n-1)+a₁、S_{n-1}-S_{n-2}=d(n-2)+a₁、…、S₂-S₁=d·1+a₁；逐项相加得 S_n=(S_n-S_{n-1})+(S_{n-1}-S_{n-2})+…+(S₂-S₁)+S₁=d(1+2+…+(n-1))+(n-1)a₁+S₁=((n-1+1)(n-1)/2)d+(n-1)a₁+a₁=n a₁+½n(n-1)d。
+     F: \begin{cases}S_n-S_{n-1}=d(n-1)+a_1\\[2pt] S_{n-1}-S_{n-2}=d(n-2)+a_1\\[2pt]\vdots\\[2pt] S_2-S_1=d\cdot1+a_1\end{cases} || S_n=(S_n-S_{n-1})+(S_{n-1}-S_{n-2})+\cdots+(S_2-S_1)+S_1 || =d\left(1+2+\cdots+(n-1)\right)+(n-1
+     A: S_n=n a₁+½n(n-1)d
+0.85 (stem 0.85 / fml 0.71)
+  P85-05 P85 [周期推导 2] 由 f(x+a)=-f(x) 得 f((x+a)+a)=-f(x+a)=-(-f(x))=f(x)，故 f(x)=f(x+2a)，T=2|a|。
+     F: f(x+a)=-f(x)\ \Rightarrow\ f((x+a)+a)=-f(x+a)=-(-f(x))=f(x) || f(x)=f(x+2a)\qquad T=2\left|a\right|
+     A: T=2|a|
+  P85-06 P85 [周期推导 3] 由 f(x+a)=±1/f(x) 得 f((x+a)+a)=±1/f(x+a)=f(x)，故 f(x)=f(x+2a)，T=2|a|。
+     F: f(x+a)=\pm\dfrac{1}{f(x)}\ \Rightarrow\ f((x+a)+a)=\pm\dfrac{1}{f(x+a)}=f(x) || f(x)=f(x+2a)\qquad T=2\left|a\right|
+     A: T=2|a|
+0.85 (stem 0.73 / fml 0.85)
+  P94-03 P94 [新差分方程的拆分] 设新差分方程 a_{n+1}=a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+dn+p}，则 b_{n+1}+c_{n+1}=b_n+c_n+dn+p，即 a_{n+1}=a_n+dn+p。
+     F: a_{n+1}=a_n+dn+p\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=b_n+c_n+dn+p
+     A: None
+  P95-01 P95 [拆分] a_{n+1}=q a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+dn+p}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p，即 a_{n+1}=q a_n+dn+p。
+     F: a_{n+1}=qa_n+dn+p\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p
+     A: None
+0.84 (stem 0.84 / fml 0.84)
+  P101-06 P101 [f'(x)+kf(x)>0：不等式转等式] f'(x)+kf(x)>0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))>0，F(x)↑。
+     F: f'(x)+kf(x)>0 || \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C || \text{构造函数}\quad F(x)=f(x)e^{kx} || F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)>0\qquad F(x)\uparrow
+     A: F(x)=f(x)e^{kx}，F'(x)>0，F 递增
+  P101-07 P101 [f'(x)+kf(x)<0：不等式转等式] f'(x)+kf(x)<0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))<0，F(x)↓。
+     F: f'(x)+kf(x)<0 || \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C || \text{构造函数}\quad F(x)=f(x)e^{kx} || F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)<0\qquad F(x)\downarrow
+     A: F(x)=f(x)e^{kx}，F'(x)<0，F 递减
+0.84 (stem 0.79 / fml 0.84)
+  P102-02 P102 [f'(x)>ax²+bx+c：不等式转等式] f'(x)>ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构造函数 F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)=f'(x)-(ax²+bx+c)>0，F(x)↑。
+     F: f'(x)>ax^2+bx+c || \text{不等式转等式}\quad f'(x)=ax^2+bx+c\ \text{解得}\ f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx=C' || \text{构造函数}\quad F(x)=f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx || F'(x)=f'(x)-(ax^2+bx+c)>0\qquad F(x)\up
+     A: F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)>0，F 递增
+  P102-03 P102 [f'(x)<ax²+bx+c：不等式转等式] f'(x)<ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构造函数 F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)=f'(x)-(ax²+bx+c)<0，F(x)↓。
+     F: f'(x)<ax^2+bx+c || \text{不等式转等式}\quad f'(x)=ax^2+bx+c\ \text{解得}\ f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx=C' || \text{构造函数}\quad F(x)=f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx || F'(x)=f'(x)-(ax^2+bx+c)<0\qquad F(x)\do
+     A: F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)<0，F 递减
+0.84 (stem 0.83 / fml 0.84)
+  P101-04 P101 [f'(x)-f(x)>0：不等式转等式] f'(x)-f(x)>0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))>0，F(x)↑。
+     F: f'(x)-f(x)>0 || \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C || \text{构造函数}\quad F(x)=f(x)e^{-x} || F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)>0\qquad F(x)\uparrow
+     A: F(x)=f(x)e^{-x}，F'(x)>0，F 递增
+  P101-05 P101 [f'(x)-f(x)<0：不等式转等式] f'(x)-f(x)<0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))<0，F(x)↓。
+     F: f'(x)-f(x)<0 || \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C || \text{构造函数}\quad F(x)=f(x)e^{-x} || F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)<0\qquad F(x)\downarrow
+     A: F(x)=f(x)e^{-x}，F'(x)<0，F 递减
+0.83 (stem 0.38 / fml 0.83)
+  P85-11 P85 [一条对称轴 + 一个中心对称点] 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=-f(-x+b)：得 f(x+2a)=f(-x)、f(x+2a)=-f(x+2b)，进一步 f(x-2a+2b+2a)=-f(x-2a+2b+2b)，即 f(x+2a)=f(x+4b-2a)，T=4|a-b|。
+     F: \begin{cases}f(x+a)=f(-x+a)\\[2pt] f(x+b)=-f(-x+b)\end{cases} || f(x+a+a)=f(-(x+a)+a)=f(-x) || f(x+2a)=-f(x+2b) || f(x-2a+2b+2a)=-f(x-2a+2b+2b) || f(x+2a)=f(x+4b-2a)\qquad T=4\left|a-b\right|
+     A: T=4|a-b|
+  P85-12 P85 [两个中心对称点的组合] 同时满足 f(x+a)=-f(-x+a) 与 f(x+b)=-f(-x+b)：由第一式 f(x+2a)=-f(-x)，由第二式 f(x+2b)=-f(-x)，故 f(x+2a)=f(x+2b)，T=2|a-b|。
+     F: \begin{cases}f(x+a)=-f(-x+a)\\[2pt] f(x+b)=-f(-x+b)\end{cases} || f(x+a+a)=-f(-(x+a)+a)=-f(-x)\qquad f(x+b+b)=-f(-(x+b)+b)=-f(-x) || f(x+2a)=f(x+2b)\qquad T=2\left|a-b\right|
+     A: T=2|a-b|
+0.83 (stem 0.35 / fml 0.83)
+  P22-02 P22 [椭圆直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与椭圆的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{1-\dfrac{n^2}{a^2}}\end{cases}
+     A: -a≤n≤a
+  P23-04 P23 [双曲线直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{\dfrac{n^2}{b^2}+1}\\ y=n\end{cases}
+     A: None
+0.82 (stem 0.35 / fml 0.82)
+  P22-04 P22 [椭圆直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与椭圆的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{1-\dfrac{n^2}{b^2}}\\ y=n\end{cases}
+     A: -b≤n≤b
+  P23-02 P23 [双曲线直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{\dfrac{n^2}{a^2}-1}\end{cases}
+     A: n≥a 或 n≤-a
+0.80 (stem 0.69 / fml 0.80)
+  P29-07 P29 [第15题 > a>2 时 f(x)=0] a>2 情形各区间内的零点
+     F: f(x)=0:\ x\in\left(-\infty,\dfrac{a-\sqrt{a^2-4}}{2}\right],\ x=-1,\ x\neq\dfrac{1}{a-1} || x\in\left(\dfrac{a-\sqrt{a^2-4}}{2},\dfrac{a+\sqrt{a^2-4}}{2}\right],\ x=1,\ x\neq\dfrac{1}{a+1} || x\in\left(\dfrac{a+\sqrt{a^2
+     A: None
+  P30-03 P30 [第15题 > a<-2 时 f(x)=0] a<-2 情形各区间内的零点
+     F: f(x)=0:\ x\in\left(-\infty,\dfrac{a-\sqrt{a^2-4}}{2}\right],\ \text{无解} || x\in\left(\dfrac{a-\sqrt{a^2-4}}{2},\dfrac{a+\sqrt{a^2-4}}{2}\right],\ x=\dfrac{1}{a+1} || x\in\left(\dfrac{a+\sqrt{a^2-4}}{2},+\infty\right),\ x
+     A: None
+0.80 (stem 0.38 / fml 0.80)
+  P85-10 P85 [两条对称轴的组合] 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=f(-x+b)：由第一式 f(x+2a)=f(-x)，由第二式 f(x+2b)=f(-x)，故 f(x+2a)=f(x+2b)，T=2|a-b|。
+     F: \begin{cases}f(x+a)=f(-x+a)\\[2pt] f(x+b)=f(-x+b)\end{cases} || f(x+a+a)=f(-(x+a)+a)=f(-x)\qquad f(x+b+b)=f(-(x+b)+b)=f(-x) || f(x+2a)=f(x+2b)\qquad T=2\left|a-b\right|
+     A: T=2|a-b|
+  P85-11 P85 [一条对称轴 + 一个中心对称点] 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=-f(-x+b)：得 f(x+2a)=f(-x)、f(x+2a)=-f(x+2b)，进一步 f(x-2a+2b+2a)=-f(x-2a+2b+2b)，即 f(x+2a)=f(x+4b-2a)，T=4|a-b|。
+     F: \begin{cases}f(x+a)=f(-x+a)\\[2pt] f(x+b)=-f(-x+b)\end{cases} || f(x+a+a)=f(-(x+a)+a)=f(-x) || f(x+2a)=-f(x+2b) || f(x-2a+2b+2a)=-f(x-2a+2b+2b) || f(x+2a)=f(x+4b-2a)\qquad T=4\left|a-b\right|
+     A: T=4|a-b|
+0.80 (stem 0.52 / fml 0.80)
+  P33-02 P33 [分式函数单调性分析和图像模拟 > 例（续）] y=x-a²/x 的单调性分析表、图像与极限
+     F: \begin{array}{c|ccc} x & (-\infty,0) & 0 & (0,+\infty)\\ \hline f'(x) & + & & +\\ f(x) & \nearrow & & \nearrow \end{array} || \lim_{x\to\infty}\left(x-\dfrac{a^2}{x}\right)=x
+     A: None
+  P33-04 P33 [分式函数单调性分析和图像模拟 > 例（续）] y=1/(x²+1) 的单调性分析表、图像与极限
+     F: \begin{array}{c|ccc} x & (-\infty,0) & 0 & (0,+\infty)\\ \hline f'(x) & + & & -\\ f(x) & \nearrow & & \searrow \end{array} || \lim_{x\to\infty}\dfrac{1}{x^2+1}=0
+     A: None
+0.80 (stem 0.79 / fml 0.80)
+  P102-05 P102 [x f'(x)+f(x)>0：不等式转等式] x f'(x)+f(x)>0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x)=x f'(x)+f(x)>0，F(x)↑。
+     F: x f'(x)+f(x)>0 || \text{不等式转等式}\quad x f'(x)+f(x)=0\ \text{解得}\ x f(x)=C || \text{构造函数}\quad F(x)=x f(x) || F'(x)=x f'(x)+f(x)>0\qquad F(x)\uparrow
+     A: F(x)=x f(x)，F'(x)>0，F 递增
+  P102-06 P102 [x f'(x)+f(x)<0：不等式转等式] x f'(x)+f(x)<0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x)=x f'(x)+f(x)<0，F(x)↓。
+     F: x f'(x)+f(x)<0 || \text{不等式转等式}\quad x f'(x)+f(x)=0\ \text{解得}\ x f(x)=C || \text{构造函数}\quad F(x)=x f(x) || F'(x)=x f'(x)+f(x)<0\qquad F(x)\downarrow
+     A: F(x)=x f(x)，F'(x)<0，F 递减
+0.79 (stem 0.64 / fml 0.79)
+  P81-01 P81 [条件三栏] 圆上一点到直线距离的取值范围：直线 ax+by+c=0，圆 x²+y²=r²，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²+y_p²=r²，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad x^2+y^2=r^2\qquad P(x_p,y_p) || d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+     A: None
+  P82-01 P82 [双曲线情形 > 条件三栏] 双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²-y_p²=1，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad x_p^2-y_p^2=1\qquad P(x_p,y_p) || d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+     A: None
+0.79 (stem 0.79 / fml 0.61)
+  P41-02 P41 [双曲线几何定义转代数方程 > 左栏] 取 √((x-c)²+y²) 较大的一支
+     F: \text{则}\ \sqrt{(x-c)^2+y^2}>\sqrt{(x+c)^2+y^2} || \sqrt{(x-c)^2+y^2}=2a+\sqrt{(x+c)^2+y^2} || (x-c)^2+y^2=4a^2+(x+c)^2+y^2+4a\sqrt{(x+c)^2+y^2} || -4cx-4a^2=4a\sqrt{(x+c)^2+y^2} || -ex-a=\sqrt{(x+c)^2+y^2}
+     A: None
+  P41-03 P41 [双曲线几何定义转代数方程 > 右栏] 取 √((x+c)²+y²) 较大的一支
+     F: \text{则}\ \sqrt{(x+c)^2+y^2}>\sqrt{(x-c)^2+y^2} || \sqrt{(x+c)^2+y^2}=2a+\sqrt{(x-c)^2+y^2} || 4cx-4a^2=4a\sqrt{(x-c)^2+y^2} || \dfrac{\sqrt{(x-c)^2+y^2}}{x-\dfrac{a^2}{c}}=e=\dfrac{c}{a}
+     A: None
+0.78 (stem 0.78 / fml 0.68)
+  P50-01 P50 [正弦函数的图象与性质 > 定义] 对任意一个实数 x 都有唯一确定的值 sinx 与它对应，按照这个对应法则所建立的函数，表示为 y=sinx，它叫做正弦函数，它的定义域是实数集 R
+     F: y=\sin x,\quad x\in\mathbb{R}
+     A: None
+  P50-07 P50 [余弦函数的图象与性质 > 定义] 对任意一个实数 x 都有唯一确定的值 cosx 与它对应，按照这个对应法则所建立的函数，表示为 y=cosx，它叫做余弦函数，它的定义域是实数集 R
+     F: y=\cos x,\quad x\in\mathbb{R}
+     A: None
+0.76 (stem 0.76 / fml 0.72)
+  P40-02 P40 [根式方程 > 方程 > 椭圆几何定义转代数方程] 到两定点距离之和为 2a 的根式方程
+     F: \sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2}=2a
+     A: None
+  P41-01 P41 [双曲线几何定义转代数方程] 到两定点距离之差为 2a 的根式方程
+     F: \left|\sqrt{(x-c)^2+y^2}-\sqrt{(x+c)^2+y^2}\right|=2a
+     A: None
+0.75 (stem 0.73 / fml 0.75)
+  P19-04 P19 [等价代换方程 > 例2] 例2：已知 x₁²+x₂²=m、x₁x₂=n（x₁>x₂）
+     F: \begin{cases}x_1^2+x_2^2=m\\ x_1x_2=n\\ x_1>x_2\end{cases} || \text{消元}\ \Rightarrow\ \begin{cases}x_1^2+\dfrac{n^2}{x_1^2}=m\\ x_2^2+\dfrac{n^2}{x_2^2}=m\end{cases}\ \Rightarrow\ x^4-mx^2+n^2=0 || \text{构造}\ \Rightarrow
+     A: x₁=(√(m²+2n)+√(m²-2n))/2，x₂=(√(m²+2n)-√(m²-2n))/2
+  P20-02 P20 [等价代换方程 > 例4] 例4：已知 x₁²+x₂²=m、x₁+x₂=n（x₁>x₂）
+     F: \begin{cases}x_1^2+x_2^2=m\\ x_1+x_2=n\\ x_1>x_2\end{cases} || \text{消元}\ \Rightarrow\ \begin{cases}x_1^2+(n-x_1)^2=m\\ (n-x_2)^2+x_2^2=m\end{cases}\ \Rightarrow\ 2x^2-2nx+n^2-m=0 || \text{构造}\ \Rightarrow\ (x_1-x_2)^2=2
+     A: x₁=(n+√(2m-n²))/2，x₂=(n-√(2m-n²))/2
+0.75 (stem 0.70 / fml 0.75)
+  P83-04 P83 [向上平移] y₁=f(x) 向上平移 b：y₂=f(x)+b；y1+b=y2 即 x1 向上平移 b 得到 y2。
+     F: y_1=f(x)\ \xrightarrow{\text{向上平移}}\ y_2=f(x)+b
+     A: None
+  P83-05 P83 [向下平移] y₁=f(x) 向下平移 b：y₂=f(x)-b；y1-b=y2 即 x1 向下平移 b 得到 y2。
+     F: y_1=f(x)\ \xrightarrow{\text{向下平移}}\ y_2=f(x)-b
+     A: None
+0.74 (stem 0.60 / fml 0.74)
+  P97-04 P97 [p≠q：求 C] 对任意 n 成立则有 C(q-p)-t=0，C=t/(q-p)，故 c_n=(t/(q-p)) q^n。
+     F: \text{对}\ \forall n\ \text{成立则有}\quad C(q-p)-t=0,\qquad C=\dfrac{t}{q-p} || c_n=\dfrac{t}{q-p}q^n
+     A: C=t/(q-p)，c_n=(t/(q-p))q^n
+  P97-07 P97 [p=q：求 C] 对任意 n 成立时有 Cq-t=0，C=t/q，故 c_n=(t/q) n q^n。
+     F: \text{对}\ \forall n\ \text{成立时有}\quad Cq-t=0,\qquad C=\dfrac{t}{q} || c_n=\dfrac{t}{q}\,n q^n
+     A: C=t/q，c_n=(t/q)n q^n
+0.74 (stem 0.69 / fml 0.74)
+  P94-03 P94 [新差分方程的拆分] 设新差分方程 a_{n+1}=a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+dn+p}，则 b_{n+1}+c_{n+1}=b_n+c_n+dn+p，即 a_{n+1}=a_n+dn+p。
+     F: a_{n+1}=a_n+dn+p\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=b_n+c_n+dn+p
+     A: None
+  P96-02 P96 [新差分方程的拆分] 设新差分方程 a_{n+1}=a_n+tq^n（q≠1）：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+tq^n}，则 b_{n+1}+c_{n+1}=b_n+c_n+tq^n，即 a_{n+1}=a_n+tq^n。
+     F: a_{n+1}=a_n+tq^n\quad q\neq1\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+tq^n\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=b_n+c_n+tq^n
+     A: None
+0.74 (stem 0.74 / fml 0.66)
+  P32-03 P32 [分式函数单调性分析和图像模拟 > 例] 例：y=x+a²/x（a>0）的求导与零点、间断点
+     F: y=x+\dfrac{a^2}{x}\quad(a>0) || y'=1-\dfrac{a^2}{x^2}=\dfrac{x^2-a^2}{x^2}=\dfrac{(x-a)(x+a)}{x^2} || (x-a)(x+a)=0\ \Rightarrow\ x=-a,\ a || x^2=0\ \Rightarrow\ x=0\text{ 时函数无意义（是函数间断点）}
+     A: None
+  P33-01 P33 [分式函数单调性分析和图像模拟 > 例（续）] 例：y=x-a²/x（a>0）的求导与零点
+     F: y=x-\dfrac{a^2}{x}\quad(a>0) || y'=1+\dfrac{a^2}{x^2}=\dfrac{x^2+a^2}{x^2} || x^2+a^2>0 || x^2=0\ \Rightarrow\ x=0\text{ 时函数无意义（是函数间断点）} || (-\infty,0)\ (0,+\infty)
+     A: None
+0.73 (stem 0.67 / fml 0.73)
+  P39-01 P39 [例子 > 1/(n²+n)] 1/(n²+n) 的拆分
+     F: \dfrac{1}{n^2+n}=\dfrac{1}{n(n+1)}=\dfrac{A}{n}+\dfrac{B}{n+1}=\dfrac{An+A+Bn}{n(n+1)} || \begin{cases}A+B=0\\ A=1\end{cases}\ \Rightarrow\ \begin{cases}A=1\\ B=-1\end{cases} || \dfrac{1}{n^2+n}=\dfrac{1}{n}-\dfrac{1}{n+
+     A: None
+  P39-02 P39 [例子 > 1/(n²+2n)] 1/(n²+2n) 的拆分
+     F: \dfrac{1}{n^2+2n}=\dfrac{1}{n(n+2)}=\dfrac{A}{n}+\dfrac{B}{n+2}=\dfrac{(A+B)n+2A}{n(n+2)} || \begin{cases}A+B=0\\ 2A=1\end{cases}\ \Rightarrow\ \begin{cases}A=\dfrac{1}{2}\\ B=-\dfrac{1}{2}\end{cases} || \dfrac{1}{n^2+2n
+     A: None
+0.73 (stem 0.73 / fml 0.69)
+  P50-02 P50 [正弦函数的图象与性质 > 值域和最值] 正弦函数 y=sinx, x∈R 的值域是 [-1,1]，写出取最大值、最小值时 x 的集合
+     F: y=\sin x,\ x\in\mathbb{R}\ \text{的值域是}\ [-1,1],\quad y_{\max}=1 || y_{\max}=1\ \text{时}\ x\in\left\{x\,\middle|\,x=2k\pi+\dfrac{\pi}{2},\ k\in\mathbb{Z}\right\} || y_{\min}=-1\ \text{时}\ x\in\left\{x\,\middle|\,x=2k\pi+\
+     A: 值域 [-1,1]
+  P51-01 P51 [余弦函数的图象与性质 > 值域和最值] 余弦函数 y=cosx, x∈R 的值域是 [-1,1]，写出取最大值、最小值时 x 的集合
+     F: y=\cos x,\ x\in\mathbb{R}\ \text{的值域是}\ [-1,1],\quad y_{\max}=1 || y_{\max}=1\ \text{时}\ x\in\{x\mid x=2k\pi,\ k\in\mathbb{Z}\} || y_{\min}=-1\ \text{时}\ x\in\{x\mid x=2k\pi+\pi,\ k\in\mathbb{Z}\}
+     A: 值域 [-1,1]
+0.73 (stem 0.68 / fml 0.73)
+  P101-04 P101 [f'(x)-f(x)>0：不等式转等式] f'(x)-f(x)>0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))>0，F(x)↑。
+     F: f'(x)-f(x)>0 || \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C || \text{构造函数}\quad F(x)=f(x)e^{-x} || F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)>0\qquad F(x)\uparrow
+     A: F(x)=f(x)e^{-x}，F'(x)>0，F 递增
+  P101-07 P101 [f'(x)+kf(x)<0：不等式转等式] f'(x)+kf(x)<0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))<0，F(x)↓。
+     F: f'(x)+kf(x)<0 || \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C || \text{构造函数}\quad F(x)=f(x)e^{kx} || F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)<0\qquad F(x)\downarrow
+     A: F(x)=f(x)e^{kx}，F'(x)<0，F 递减
+0.73 (stem 0.68 / fml 0.73)
+  P101-05 P101 [f'(x)-f(x)<0：不等式转等式] f'(x)-f(x)<0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))<0，F(x)↓。
+     F: f'(x)-f(x)<0 || \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C || \text{构造函数}\quad F(x)=f(x)e^{-x} || F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)<0\qquad F(x)\downarrow
+     A: F(x)=f(x)e^{-x}，F'(x)<0，F 递减
+  P101-06 P101 [f'(x)+kf(x)>0：不等式转等式] f'(x)+kf(x)>0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))>0，F(x)↑。
+     F: f'(x)+kf(x)>0 || \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C || \text{构造函数}\quad F(x)=f(x)e^{kx} || F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)>0\qquad F(x)\uparrow
+     A: F(x)=f(x)e^{kx}，F'(x)>0，F 递增
+0.72 (stem 0.72 / fml 0.57)
+  P92-04 P92 [拆成两个差分方程] 令 a_n=b_n+c_n（通解 + 特解），其中 {b_{n+1}=b_n，c_{n+1}=c_n+d}，则 b_{n+1}+c_{n+1}=b_n+c_n+d，即 a_{n+1}=a_n+d。
+     F: a_n=b_n+c_n\qquad\begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+d\end{cases} || b_{n+1}+c_{n+1}=b_n+c_n+d\ \text{即}\ a_{n+1}=a_n+d
+     A: None
+  P93-03 P93 [a_{n+1}=q a_n+d 的拆分] a_{n+1}=q a_n+d：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+d}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+d，即 a_{n+1}=q a_n+d。
+     F: a_{n+1}=qa_n+d\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+d\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+d
+     A: None
+0.72 (stem 0.72 / fml 0.42)
+  P81-01 P81 [条件三栏] 圆上一点到直线距离的取值范围：直线 ax+by+c=0，圆 x²+y²=r²，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²+y_p²=r²，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad x^2+y^2=r^2\qquad P(x_p,y_p) || d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+     A: None
+  P82-03 P82 [抛物线情形 > 条件三栏] 抛物线上一点到直线距离的取值范围：直线 ax+by+c=0，抛物线 y²=x，点 P(x_p,y_p)；未知数 x_p、y_p，方程 y_p²=x_p，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad y^2=x\qquad P(x_p,y_p) || y_p^2=x_p
+     A: None
+0.70 (stem 0.70 / fml 0.57)
+  P93-07 P93 [合并与定系数] a_n=b_n+c_n=bq^n+d/(1-q)；代入初始值 n=1 得 a₁=bq+d/(1-q)，故 b=(a₁-d/(1-q))/q；于是 a_n=(a₁-d/(1-q))q^{n-1}+d/(1-q)。
+     F: a_n=b_n+c_n=bq^{n}+\dfrac{d}{1-q} || n=1:\quad a_1=bq+\dfrac{d}{1-q}\ \Rightarrow\ b=\dfrac{a_1-\dfrac{d}{1-q}}{q} || a_n=\left(a_1-\dfrac{d}{1-q}\right)q^{n-1}+\dfrac{d}{1-q}
+     A: a_n=(a₁-d/(1-q))q^{n-1}+d/(1-q)
+  P95-07 P95 [合并与定系数] a_n=b_n+c_n=bq^n+(d/(1-q))n+(p-d/(1-q))/(1-q)；代入初始值 n=1 得 a₁=bq+d/(1-q)+(p-d/(1-q))/(1-q)，故 b=(a₁-d/(1-q)-(p-d/(1-q))/(1-q))/q。
+     F: a_n=b_n+c_n=bq^n+\dfrac{d}{1-q}n+\dfrac{p-\dfrac{d}{1-q}}{1-q} || n=1:\quad a_1=bq+\dfrac{d}{1-q}+\dfrac{p-\dfrac{d}{1-q}}{1-q} || b=\dfrac{a_1-\dfrac{d}{1-q}-\dfrac{p-\dfrac{d}{1-q}}{1-q}}{q}
+     A: None
+0.70 (stem 0.70 / fml 0.59)
+  P13-05 P13 [3.大除法和配凑法 > 配凑法] 配凑法（除以 x+1）
+     F: x^5+x^3+2=x^5+x^4-x^4-x^3+2x^3+2x^2-2x^2-2x+2x+2 || =x^4(x+1)-x^3(x+1)+2x^2(x+1)-2x(x+1)+2(x+1) || =(x+1)(x^4-x^3+2x^2-2x+2)
+     A: None
+  P13-07 P13 [3.大除法和配凑法 > 配凑法] 配凑法（除以 x²+x+1）
+     F: x^5+x^3+2=r(x)(x^2+x+1)+q(x) || x^5+x^3+2=x^5+x^4+x^3=x^3(x^2+x+1) || -x^4-x^3-x^2=-x^2(x^2+x+1) || +x^3+x^2+x=x(x^2+x+1) || -x+2 || =(x^3-x^2+x)(x^2+x+1)+(-x+2)
+     A: None
+0.70 (stem 0.63 / fml 0.70)
+  P93-04 P93 [通解] 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+     F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^{n}\quad b\ \text{为任意常数}
+     A: b_n=bq^n
+  P94-04 P94 [通解] 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+     F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+     A: b_n=b₁
+0.70 (stem 0.63 / fml 0.70)
+  P93-04 P93 [通解] 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+     F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^{n}\quad b\ \text{为任意常数}
+     A: b_n=bq^n
+  P96-03 P96 [通解] 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+     F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+     A: b_n=b₁
+0.70 (stem 0.63 / fml 0.70)
+  P94-04 P94 [通解] 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+     F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+     A: b_n=b₁
+  P95-02 P95 [通解] 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+     F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^n\quad b\ \text{为任意常数}
+     A: b_n=bq^n
+0.70 (stem 0.63 / fml 0.70)
+  P95-02 P95 [通解] 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+     F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^n\quad b\ \text{为任意常数}
+     A: b_n=bq^n
+  P96-03 P96 [通解] 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+     F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+     A: b_n=b₁
+0.69 (stem 0.61 / fml 0.69)
+  P84-01 P84 [横坐标收缩 k 倍] y₁=f(x) 横坐标收缩 k 倍（k>1）：y₂=f(kx)；x1/k=x2 即横坐标收缩 k 倍。
+     F: y_1=f(x)\ \xrightarrow{\text{横坐标收缩}k\text{倍}}\ y_2=f(kx)\quad k>1
+     A: None
+  P84-02 P84 [横坐标放大 k 倍] y₁=f(x) 横坐标放大 k 倍（k>1）：y₂=f(x/k)；kx1=x2 即横坐标放大 k 倍。
+     F: y_1=f(x)\ \xrightarrow{\text{横坐标放大}k\text{倍}}\ y_2=f\left(\dfrac{x}{k}\right)\quad k>1
+     A: None
+0.69 (stem 0.64 / fml 0.69)
+  P97-05 P97 [p≠q：合并并代初值] a_n=b_n+c_n=(t/(q-p)) q^n+b_1；代入初始值 n=1 时 a_1=(t/(q-p))q+b_1，b_1=a_1-(q/(q-p))t；故 a_n=(t/(q-p))q^n+a_1-(q/(q-p))t=t(q^n-q)/(q-p)+a_1。
+     F: a_n=b_n+c_n=\dfrac{t}{q-p}q^n+b_1 || \text{代入初始值}\ n=1\ \text{时：}\quad a_1=\dfrac{t}{q-p}q+b_1,\qquad b_1=a_1-\dfrac{q}{q-p}t || a_n=\dfrac{t}{q-p}q^n+a_1-\dfrac{q}{q-p}t=t\dfrac{q^n-q}{q-p}+a_1
+     A: a_n=t(q^n-q)/(q-p)+a_1
+  P97-08 P97 [p=q：合并并代初值] a_n=b_n+c_n=(t/q)n q^n+b_1；代入初始值 n=1 时 a_1=t+b_1，b_1=a_1-t；故 a_n=t n q^{n-1}+a_1-t。
+     F: a_n=b_n+c_n=\dfrac{t}{q}\,n q^n+b_1 || \text{代入初始值}\ n=1\ \text{时：}\quad a_1=t+b_1,\qquad b_1=a_1-t || a_n=t\,n q^{n-1}+a_1-t
+     A: a_n=t n q^{n-1}+a_1-t
+0.68 (stem 0.65 / fml 0.68)
+  P24-02 P24 [抛物线直线联立方程 > 第1组 > t 不存在] t 不存在（y=n）时与抛物线的交点
+     F: \begin{cases}y^2=2px\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\dfrac{n^2}{2p}\\ y=n\end{cases}
+     A: None
+  P24-04 P24 [抛物线直线联立方程 > 第2组 > k 不存在] k 不存在（x=n）时与抛物线的交点
+     F: \begin{cases}y^2=2px\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm\sqrt{2pn}\end{cases}
+     A: None
+0.65 (stem 0.65 / fml 0.42)
+  P82-01 P82 [双曲线情形 > 条件三栏] 双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²-y_p²=1，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad x_p^2-y_p^2=1\qquad P(x_p,y_p) || d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+     A: None
+  P82-03 P82 [抛物线情形 > 条件三栏] 抛物线上一点到直线距离的取值范围：直线 ax+by+c=0，抛物线 y²=x，点 P(x_p,y_p)；未知数 x_p、y_p，方程 y_p²=x_p，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad y^2=x\qquad P(x_p,y_p) || y_p^2=x_p
+     A: None
+0.65 (stem 0.65 / fml 0.50)
+  P75-01 P75 [条件与图像] 双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)。
+     F: ax+by+c=0 || x_p^2-y_p^2=1 || P(x_p,y_p)
+     A: None
+  P82-01 P82 [双曲线情形 > 条件三栏] 双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²-y_p²=1，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。
+     F: ax+by+c=0\qquad x_p^2-y_p^2=1\qquad P(x_p,y_p) || d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+     A: None
+0.65 (stem 0.65 / fml 0.60)
+  P23-02 P23 [双曲线直线联立方程 > 第1组 > k 不存在] k 不存在（x=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm b\sqrt{\dfrac{n^2}{a^2}-1}\end{cases}
+     A: n≥a 或 n≤-a
+  P24-04 P24 [抛物线直线联立方程 > 第2组 > k 不存在] k 不存在（x=n）时与抛物线的交点
+     F: \begin{cases}y^2=2px\\ x=n\end{cases}\ \Rightarrow\ \begin{cases}x=n\\ y=\pm\sqrt{2pn}\end{cases}
+     A: None
+0.65 (stem 0.65 / fml 0.56)
+  P23-04 P23 [双曲线直线联立方程 > 第2组 > t 不存在] t 不存在（y=n）时与双曲线的交点
+     F: \begin{cases}\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\pm a\sqrt{\dfrac{n^2}{b^2}+1}\\ y=n\end{cases}
+     A: None
+  P24-02 P24 [抛物线直线联立方程 > 第1组 > t 不存在] t 不存在（y=n）时与抛物线的交点
+     F: \begin{cases}y^2=2px\\ y=n\end{cases}\ \Rightarrow\ \begin{cases}x=\dfrac{n^2}{2p}\\ y=n\end{cases}
+     A: None
+0.63 (stem 0.63 / fml 0.63)
+  P92-04 P92 [拆成两个差分方程] 令 a_n=b_n+c_n（通解 + 特解），其中 {b_{n+1}=b_n，c_{n+1}=c_n+d}，则 b_{n+1}+c_{n+1}=b_n+c_n+d，即 a_{n+1}=a_n+d。
+     F: a_n=b_n+c_n\qquad\begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+d\end{cases} || b_{n+1}+c_{n+1}=b_n+c_n+d\ \text{即}\ a_{n+1}=a_n+d
+     A: None
+  P94-03 P94 [新差分方程的拆分] 设新差分方程 a_{n+1}=a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+dn+p}，则 b_{n+1}+c_{n+1}=b_n+c_n+dn+p，即 a_{n+1}=a_n+dn+p。
+     F: a_{n+1}=a_n+dn+p\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=b_n+c_n+dn+p
+     A: None
+0.61 (stem 0.61 / fml 0.53)
+  P92-04 P92 [拆成两个差分方程] 令 a_n=b_n+c_n（通解 + 特解），其中 {b_{n+1}=b_n，c_{n+1}=c_n+d}，则 b_{n+1}+c_{n+1}=b_n+c_n+d，即 a_{n+1}=a_n+d。
+     F: a_n=b_n+c_n\qquad\begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+d\end{cases} || b_{n+1}+c_{n+1}=b_n+c_n+d\ \text{即}\ a_{n+1}=a_n+d
+     A: None
+  P95-01 P95 [拆分] a_{n+1}=q a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+dn+p}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p，即 a_{n+1}=q a_n+dn+p。
+     F: a_{n+1}=qa_n+dn+p\qquad a_n=b_n+c_n || \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p
+     A: None

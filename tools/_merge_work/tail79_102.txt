@@ -1,0 +1,862 @@
+P79-01 [medium] 直角坐标转极坐标 | 直角坐标系方程转极坐标系方程：x=ρcosθ、y=ρsinθ；逆用 ρ²=x²+y²、tanθ=y/x。 | None
+   F: \begin{cases}x=\rho\cos\theta\\[2pt] y=\rho\sin\theta\end{cases}
+   F: \begin{cases}\rho^2=x^2+y^2\\[2pt] \tan\theta=\dfrac{y}{x}\end{cases}
+   N: 手写两对方程并列；页眉印“极坐标”，下附印刷体小标题“直角坐标系方程转极坐标系方程”。
+
+P79-02 [medium] 直线的极坐标化 | 直线 ax+by+c=0 的极坐标化：代入得 aρcosθ+bρsinθ+c，提出 √(a²+b²) 化为 √(a²+b²)ρcos(θ-φ)+c，其中 cosφ=a/√(a²+b²)、sinφ=b/√(a²+b²)，故 √(a²+b²)ρcos(θ-φ)=-c。 | None
+   F: ax+by+c=a\rho\cos\theta+b\rho\sin\theta+c
+   F: =\sqrt{a^2+b^2}\,\rho\left(\dfrac{a}{\sqrt{a^2+b^2}}\cos\theta+\dfrac{b}{\sqrt{a^2+b^2}}\sin\theta\right)+c
+   F: =\sqrt{a^2+b^2}\,\rho\cos(\theta-\varphi)+c
+   F: \dfrac{a}{\sqrt{a^2+b^2}}=\cos\varphi\qquad \dfrac{b}{\sqrt{a^2+b^2}}=\sin\varphi
+   F: \sqrt{a^2+b^2}\,\rho\cos(\theta-\varphi)=-c
+   N: 手写四行推导；辅助角记作 φ，字形与 f 相近，按 cos(θ-φ) 判读。
+
+P79-03 [medium] 参数方程与自由度 | 参数方程：用一个未知数、两个方程表示另两个未知数，从而简化未知数个数。自由度控制分析：自由度三个 xyt，方程两个 x=f(t)、y=g(t)，独立自由度个数为 1。 | None
+   F: \begin{cases}x=f(t)\\[2pt] y=g(t)\end{cases}\quad\text{参数 }t
+   N: 手写；方程组右侧注“参数 t”，三行说明文字横排在右侧。
+
+P79-04 [medium] 直线的参数方程与距离 | 直线 {y=at+y₀，x=bt+x₀}（参数 t）；若 a²+b²=1，则直线上点到 (x₀,y₀) 的距离为 |t|。 | 距离 = |t|（当 a²+b²=1）
+   F: \begin{cases}y=at+y_0\\[2pt] x=bt+x_0\end{cases}
+   F: \sqrt{(x-x_0)^2+(y-y_0)^2}=\sqrt{a^2+b^2}\,\left|t\right|=\left|t\right|
+   N: 手写；方程组内两式上下颠倒书写（先 y 后 x），可按原文顺序照录；第二式前标“若 a²+b²=1”。
+
+P79-05 [medium] 常见曲线的参数方程（四块） | 圆 (x-x₀)²+(y-y₀)²=r² 取 x=rcosθ+x₀、y=rsinθ+y₀；椭圆 x²/a²+y²/b²=1 取 x=acosθ、y=bsinθ；双曲线 x²/a²-y²/b²=1 取 x=asecθ、y=btanθ；抛物线 y²=2px 取 x=2pt²、y=2pt。 | None
+   F: (x-x_0)^2+(y-y_0)^2=r^2\quad\Rightarrow\quad\begin{cases}x=r\cos\theta+x_0\\[2pt] y=r\sin\theta+y_0\end{cases}
+   F: \dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\quad\Rightarrow\quad\begin{cases}x=a\cos\theta\\[2pt] y=b\sin\theta\end{cases}
+   F: \dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\quad\Rightarrow\quad\begin{cases}x=a\sec\theta\\[2pt] y=b\tan\theta\end{cases}
+   F: y^2=2px\quad\Rightarrow\quad\begin{cases}x=2pt^2\\[2pt] y=2pt\end{cases}
+   N: 手写四块，曲线方程在左、参数方程在右；四块之间无分隔线，按块切成一条。
+
+P80-01 [medium] 一般方法（流程） | 参数方程消去的一般流程：由 {x=f(t)，y=g(t)} 反解得 {t=f⁻¹(x)，t=g⁻¹(y)}，令 f⁻¹(x)=g⁻¹(y)，整理成 F(x,y)。 | None
+   F: \begin{cases}x=f(t)\\[2pt] y=g(t)\end{cases}\Rightarrow\begin{cases}t=f^{-1}(x)\\[2pt] t=g^{-1}(y)\end{cases}\Rightarrow f^{-1}(x)=g^{-1}(y)\Rightarrow F(x,y)
+   N: 印刷体页眉下第一行手写；三个双箭头表示三步变换。
+
+P80-02 [medium] 例题 1 | x=(1-t)/(1+t)，y=2t/(1+t)：去分母得 (1+t)x=1-t、(1-t)y=2t，整理得 (x+1)t=1-x、(y+2)t=y，故 t=(1-x)/(1+x)=y/(y+2)，化简得 xy+x-1=0，即 y=(1-x)/x。 | xy+x-1=0
+   F: \begin{cases}x=\dfrac{1-t}{1+t}\\[6pt] y=\dfrac{2t}{1+t}\end{cases}
+   F: \begin{cases}(1+t)x=1-t\\[2pt] (1-t)y=2t\end{cases}\Rightarrow\begin{cases}(x+1)t=1-x\\[2pt] (y+2)t=y\end{cases}
+   F: \begin{cases}t=\dfrac{1-x}{1+x}\\[6pt] t=\dfrac{y}{y+2}\end{cases}\Rightarrow\dfrac{1-x}{1+x}=\dfrac{y}{y+2}
+   F: xy+x-1=0\qquad y=\dfrac{1-x}{x}
+   N: 手写横排四段，等式链从左到右展开；末尾另写 y=(1-x)/x 作为显式结果。
+
+P80-03 [medium] 例题 2 | x=t+1/t，y=t-1/t：两式相加减得 2t=x+y、2/t=x-y，两式相乘得 (x-y)(x+y)=2t·(2/t)=4，即 x²-y²=4。 | x²-y²=4
+   F: \begin{cases}x=t+\dfrac1t\\[6pt] y=t-\dfrac1t\end{cases}
+   F: \begin{cases}2t=x+y\\[2pt] \dfrac2t=x-y\end{cases}
+   F: (x-y)(x+y)=2t\cdot\dfrac2t=4
+   F: x^2-y^2=4
+   N: 手写横排；“相乘消 t”的思路用两式相乘直接写出，未逐项展开。
+
+P80-04 [low] 例题 3（求根法） | 同一组参数 x=t+1/t、y=t-1/t 改用解二次方程：由 x 得 t²-xt+1=0，由 y 得 t²+yt+1=0；求根 t=(x±√(x²-4))/2、t=(-y±√(y²-4))/2，两式相等并取同支，得 x²-y²=4。 | x²-y²=4
+   F: \begin{cases}t^2-xt+1=0\\[2pt] t^2+yt+1=0\end{cases}
+   F: \begin{cases}t=\dfrac{x\pm\sqrt{x^2-4}}{2}\\[8pt] t=\dfrac{-y\pm\sqrt{y^2-4}}{2}\end{cases}
+   F: \dfrac{x+\sqrt{x^2-4}}{2}=\dfrac{-y+\sqrt{y^2-4}}{2}
+   F: x^2-y^2=4
+   N: 手写；本行参数与例 2 相同，但按 y=t-1/t 应得 t²-yt-1=0，原稿写 t²+yt+1=0，符号存疑，照录并标 low；末行结论与例 2 一致。
+
+P80-05 [medium] 例题 4 | x=2-t-t²，y=2-3t+t²：两式相加得 x+y=4-4t，故 t=1-(x+y)/4，代回 x 得 x=2-(1-(x+y)/4)-(1-(x+y)/4)²。 | None
+   F: \begin{cases}x=2-t-t^2\\[2pt] y=2-3t+t^2\end{cases}
+   F: x+y=4-4t\quad\Rightarrow\quad t=1-\dfrac{x+y}{4}
+   F: x=2-\left(1-\dfrac{x+y}{4}\right)-\left(1-\dfrac{x+y}{4}\right)^2
+   N: 手写横排；本行止于代回式，未再化简成 F(x,y)。
+
+P80-06 [medium] 例题 5（平方和消 t） | x=2t/(1+t²)，y=(1-t²)/(1+t²)：平方得 x²=4t²/(1+t²)²、y²=(1-2t²+t⁴)/(1+t²)²，相加得 x²+y²=(4t²+(1-t²)²)/(1+t²)²=1。 | x²+y²=1
+   F: \begin{cases}x=\dfrac{2t}{1+t^2}\\[6pt] y=\dfrac{1-t^2}{1+t^2}\end{cases}
+   F: x^2=\dfrac{4t^2}{(1+t^2)^2}\qquad y^2=\dfrac{1-2t^2+t^4}{(1+t^2)^2}
+   F: x^2+y^2=\dfrac{4t^2+(1-t^2)^2}{(1+t^2)^2}=1
+   F: x^2+y^2=1
+   N: 手写横排；分母 (1+t²)² 在 y² 处笔画较挤，按平方展开判读。
+
+P80-07 [low] 例题 6（同参数的另一种消法） | 仍取 x=2t/(1+t²)、y=(1-t²)/(1+t²)：去分母得 (1+t²)x=2t、(1+t²)y=1-t²，整理成 xt²-2t+x=0 与 (1+y)t²=1-y；代回并平方得 [x(1+(1-y)/(1+y))]²=4t²=4(1-y)/(1+y)，结论 x²+y²=1。 | x²+y²=1
+   F: \begin{cases}(1+t^2)x=2t\\[2pt] (1+t^2)y=1-t^2\end{cases}\Rightarrow\begin{cases}xt^2-2t+x=0\\[2pt] (1+y)t^2=1-y\end{cases}
+   F: x\cdot\dfrac{1-y}{1+y}+x=2t
+   F: \left[x\left(1+\dfrac{1-y}{1+y}\right)\right]^2=4t^2=4\dfrac{1-y}{1+y}
+   F: x^2+y^2=1
+   N: 手写；中间两步代换跳步较多（t² 的替换与开方次序未写全），末行 x²+y²=1 与例 5 相同，按可见笔画照录并标 low。
+
+P81-01 [medium] 条件三栏 | 圆上一点到直线距离的取值范围：直线 ax+by+c=0，圆 x²+y²=r²，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²+y_p²=r²，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。 | None
+   F: ax+by+c=0\qquad x^2+y^2=r^2\qquad P(x_p,y_p)
+   F: d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+   N: 手写三栏，栏头“未知数”“方程”“目标函数”。
+
+P81-02 [high] 经典问题与方法定位 | 经典问题：{f(x,y)=0，g(x,y)=0} 型，即二元函数 z(x,y) 在条件控制 f(x,y)=0 下的极值问题；一般方法是用拉格朗日未乘子法解决（详见梦言训练营课程内容）。高考中只能分析单元函数，所以两个未知数问题要尽可能减少未知数，用参数方程把 x、y 变成单个未知数 θ，再分析单元函数的取值范围。 | None
+   F: \begin{cases}f(x,y)=0\\[2pt] g(x,y)=0\end{cases}
+   N: 印刷体说明段；原文写作“拉格朗日未乘子法”（应为“乘子”），照录。
+
+P81-03 [medium] 参数化与三步化简 | 令 x_p=rcosθ、y_p=rsinθ，则 d=(1/√(a²+b²))|arcosθ+brsinθ+c|=(1/√(a²+b²))|r√(a²+b²)(cosφcosθ+sinφsinθ)+c|=(1/√(a²+b²))|r√(a²+b²)cos(θ-φ)+c|，其中 cosφ=a/√(a²+b²)、sinφ=b/√(a²+b²)。 | None
+   F: \begin{cases}x_p=r\cos\theta\\[2pt] y_p=r\sin\theta\end{cases}
+   F: d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ar\cos\theta+br\sin\theta+c\right|
+   F: =\dfrac{1}{\sqrt{a^2+b^2}}\left|r\sqrt{a^2+b^2}\left(\dfrac{a}{\sqrt{a^2+b^2}}\cos\theta+\dfrac{b}{\sqrt{a^2+b^2}}\sin\theta\right)+c\right|
+   F: =\dfrac{1}{\sqrt{a^2+b^2}}\left|r\sqrt{a^2+b^2}\cos(\theta-\varphi)+c\right|
+   F: \cos\varphi=\dfrac{a}{\sqrt{a^2+b^2}}\qquad \sin\varphi=\dfrac{b}{\sqrt{a^2+b^2}}
+   N: 手写四行，左侧参数方程与右侧 d 的化简并列；φ 写作类似 f 的连笔。
+
+P81-04 [medium] 三种位置关系下的取值区间 | 按 c 与 r√(a²+b²) 的大小分三种：c>r√(a²+b²) 时直线与圆无交点，d∈[c-r√(a²+b²), c+r√(a²+b²)]；c=r√(a²+b²) 时相切于一个交点，d∈[0, c+r√(a²+b²)]；c<r√(a²+b²) 时有两个交点，d∈[0, c+r√(a²+b²)]。 | None
+   F: c>r\sqrt{a^2+b^2}:\quad d\in\left[c-r\sqrt{a^2+b^2},\ c+r\sqrt{a^2+b^2}\right]
+   F: c=r\sqrt{a^2+b^2}:\quad d\in\left[0,\ c+r\sqrt{a^2+b^2}\right]
+   F: c<r\sqrt{a^2+b^2}:\quad d\in\left[0,\ c+r\sqrt{a^2+b^2}\right]
+   N: 手写三行，每行左侧为条件、中间为位置关系说明（无交点/相切一个交点/两个交点）、右侧为 d 的区间；后两种情况的区间写法完全相同，照录。
+
+P82-01 [medium] 双曲线情形 > 条件三栏 | 双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p²-y_p²=1，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。 | None
+   F: ax+by+c=0\qquad x_p^2-y_p^2=1\qquad P(x_p,y_p)
+   F: d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ax_p+by_p+c\right|
+   N: 手写三栏，栏头同前几页。
+
+P82-02 [medium] 双曲线情形 > 万能公式代入 | 取 x_p=secθ=(1+t²)/(1-t²)、y_p=tanθ=2t/(1-t²)（tan(θ/2)=t），则 d=(1/√(a²+b²))|asecθ+btanθ+c|=(1/√(a²+b²))|a(1+t²)/(1-t²)+b·2t/(1-t²)+c|；记 f(t)=[a(1+t²)+2bt]/(1-t²)，通过求导分析分式函数的取值范围。 | None
+   F: \begin{cases}x_p=\sec\theta=\dfrac{1+t^2}{1-t^2}\\[8pt] y_p=\tan\theta=\dfrac{2t}{1-t^2}\end{cases}\qquad \tan\dfrac{\theta}{2}=t
+   F: d=\dfrac{1}{\sqrt{a^2+b^2}}\left|a\sec\theta+b\tan\theta+c\right|
+   F: d=\dfrac{1}{\sqrt{a^2+b^2}}\left|a\dfrac{1+t^2}{1-t^2}+b\dfrac{2t}{1-t^2}+c\right|
+   F: f(t)=\dfrac{a(1+t^2)+2bt}{1-t^2}
+   N: 手写；末行右侧印/写“通过求导，分析分式函数的取值范围”一句，给出后续路线。注意此处 secθ 的 t 表示与第 76 页的 1/cosθ 写法一致。
+
+P82-03 [medium] 抛物线情形 > 条件三栏 | 抛物线上一点到直线距离的取值范围：直线 ax+by+c=0，抛物线 y²=x，点 P(x_p,y_p)；未知数 x_p、y_p，方程 y_p²=x_p，目标函数 d=|ax_p+by_p+c|/√(a²+b²)。 | None
+   F: ax+by+c=0\qquad y^2=x\qquad P(x_p,y_p)
+   F: y_p^2=x_p
+   N: 手写三栏；本页取的抛物线为 y²=x（即 2p=1 的特例）。
+
+P82-04 [medium] 抛物线情形 > 消元与配方 | 把 x_p=y_p² 代入得 d=(1/√(a²+b²))|ay_p²+by_p+c|=(1/√(a²+b²))|a(y_p+b/(2a))²+(4ac-b²)/(4a)|。 | None
+   F: d=\dfrac{1}{\sqrt{a^2+b^2}}\left|ay_p^2+by_p+c\right|
+   F: =\dfrac{1}{\sqrt{a^2+b^2}}\left|a\left(y_p+\dfrac{b}{2a}\right)^2+\dfrac{4ac-b^2}{4a}\right|
+   N: 手写两行；配方行常数项分母写作 4a，与配方结果一致。
+
+P83-01 [high] f 的两种理解 | f 是一种运算方式，对 x 进行计算得到 y；f 也是一种映射，将 x 映射到 y 上；f 自身是有含义的，代表一种固定运算，而 f(x) 只是运算的一个结果。 | None
+   F: y=f(x)
+   N: 页眉印“抽象函数方程”，其下另有手写大字“函数图像平移”；右侧画一条带极大极小点的曲线示意。
+
+P83-02 [medium] 向左平移 | y₁=f(x) 向左平移 a：y₂=f(x+a)。说明：x1 和 x2 是两个不同的自变量，y1 和 y2 是两个不同的因变量，但 f 运算是同一运算，x1=x2+a 时两边的因变量 y1=y2；x1-a=x2 即 x1 向左平移、向负半轴平移 a 得到 x2。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{向左平移}}\ y_2=f(x+a)
+   N: 手写；箭头线上方写“向左平移”，下方另有一段三行说明。原文“x1-a=x2”指新图上的点；右侧配同一曲线左移后的草图（带箭头）。
+
+P83-03 [medium] 向右平移 | y₁=f(x) 向右平移 a：y₂=f(x-a)；x1+a=x2 即 x1 向右平移、向正半轴平移 a 得到 x2。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{向右平移}}\ y_2=f(x-a)
+   N: 手写；说明文字在箭头下方一行，右侧配右移草图。
+
+P83-04 [medium] 向上平移 | y₁=f(x) 向上平移 b：y₂=f(x)+b；y1+b=y2 即 x1 向上平移 b 得到 y2。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{向上平移}}\ y_2=f(x)+b
+   N: 手写；说明行把“y1+b=y2”与“x1 向上平移”混写（应指因变量），照录。
+
+P83-05 [medium] 向下平移 | y₁=f(x) 向下平移 b：y₂=f(x)-b；y1-b=y2 即 x1 向下平移 b 得到 y2。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{向下平移}}\ y_2=f(x)-b
+   N: 手写；与上一行同样存在自/因变量混写，照录；右侧配下移草图。
+
+P84-01 [medium] 横坐标收缩 k 倍 | y₁=f(x) 横坐标收缩 k 倍（k>1）：y₂=f(kx)；x1/k=x2 即横坐标收缩 k 倍。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{横坐标收缩}k\text{倍}}\ y_2=f(kx)\quad k>1
+   N: 手写；说明行“x1/k=x2”写在箭头下方，右侧配变陡后的曲线草图。
+
+P84-02 [medium] 横坐标放大 k 倍 | y₁=f(x) 横坐标放大 k 倍（k>1）：y₂=f(x/k)；kx1=x2 即横坐标放大 k 倍。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{横坐标放大}k\text{倍}}\ y_2=f\left(\dfrac{x}{k}\right)\quad k>1
+   N: 手写；右侧配横向拉长后的草图。
+
+P84-03 [medium] 关于 y 轴对称 | y₁=f(x) 关于 y 轴对称：y₂=f(-x)；-x1=x2 即关于 y 轴对称。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{关于}y\text{轴对称}}\ y_2=f(-x)
+   N: 手写；箭头文字直接写在箭头上，说明行在下方。
+
+P84-04 [medium] 纵坐标乘 A 倍 | y₁=f(x) 纵坐标乘 A 倍：y₂=Af(x)；Ay1=y2 即纵坐标放大 A 倍。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{纵坐标乘}A\text{倍}}\ y_2=Af(x)
+   N: 手写；说明行“Ay1=y2 即纵坐标放大 A 倍”，箭头文字为“乘 A 倍”、说明为“放大”，两处用词不同，照录。
+
+P84-05 [medium] 关于 x 轴对称 | y₁=f(x) 关于 x 轴对称：y₂=-f(x)；-y1=y2 即关于 x 轴对称。 | None
+   F: y_1=f(x)\ \xrightarrow{\text{关于}x\text{轴对称}}\ y_2=-f(x)
+   N: 手写；右侧配关于 x 轴翻折的草图。
+
+P84-06 [medium] 关于 x=a 轴对称 | y=f(x) 关于 x=a 轴对称：y=f(2a-x)；x1=2a-x2 时 y1=y2，a+x1=a-x2 时 y1=y2，即图像关于 x=a 对称。 | None
+   F: y=f(x)\ \xrightarrow{\text{关于}x=a\text{轴对称}}\ y=f(2a-x)
+   N: 手写；两行说明并列，第二行用“a+x1=a-x2”表示对称点横坐标满足的等式。
+
+P84-07 [low] 关于 (a,b) 中心对称 | y=f(x) 关于 (a,b) 中心对称：y=2b-f(a-x)；a-x1=-(a-x2) 时 2b-y1=y2，a-x1=-(a-x2) 时 b-y1=-(b-y2)。 | None
+   F: y=f(x)\ \xrightarrow{\text{关于}(a,b)\text{中心对称}}\ y=2b-f(a-x)
+   N: 手写；箭头下方两行说明文字重复同一条件“a-x1=-(a-x2)”，第二行改写为 b-y1=-(b-y2)。按中心对称应有 f(2a-x)，原稿写作 f(a-x)，照录存疑；页脚二维码压住右下草图与第二行末尾，未缺字。
+
+P85-01 [medium] 偶函数与奇函数 | 偶函数 f(x)=f(-x)：x 和 -x 位置函数值 y 相同，f 运算一般是 |x|、x²、x⁴、x^(2k)；奇函数 f(x)=-f(-x)：x 和 -x 位置函数值 y 相反，f 运算一般是 x、x³、x^(2k+1)。 | None
+   F: f(x)=f(-x)
+   F: f(x)=-f(-x)
+   N: 手写；每行左侧写定义式、中间写“x 和 -x 位置函数值 y 相同/相反”、右侧写“f 运算一般是”并列举幂次。页首另有印刷体说明段，见 text_blocks。
+
+P85-02 [medium] 关于 x=a 轴对称与关于 (a,b) 中心对称 | 关于 x=a 轴对称 f(a+x)=f(a-x)：a+x 和 a-x 位置函数值 y 相同，f 运算一般是 |x-a|、(x-a)^(2k)；关于 (a,b) 中心对称 f(a+x)+f(a-x)=2b：a+x 和 a-x 位置函数值 y 相反，f 运算一般是 (x-a)^(2k+1)+b。 | None
+   F: f(a+x)=f(a-x)
+   F: f(a+x)+f(a-x)=2b
+   N: 手写；第二行说明文字写作“函数值 y 相反”，但等式为和为 2b（应指关于 2b 互补），照录。
+
+P85-03 [medium] 周期函数的定义 | 周期函数：周期为 T，T≠0，f(x)=f(x+T)，由此 f(x)=f(x+nT)，n∈Z；x 和 x+nT 位置函数相等。 | None
+   F: f(x)=f(x+T)\quad (T\neq 0)
+   F: f(x)=f(x+nT)\quad n\in\mathbb{Z}
+   N: 手写；本行起进入周期推导演示，右侧画一条周期曲线示意。
+
+P85-04 [medium] 周期推导 1 | 由 f(x+a)=f(x+b) 得 f((x-a)+a)=f((x-a)+b)，即 f(x)=f(x+b-a)，故 T=|b-a|。 | T=|b-a|
+   F: f(x+a)=f(x+b)\ \Rightarrow\ f((x-a)+a)=f((x-a)+b)
+   F: f(x)=f(x+b-a)\qquad T=\left|b-a\right|
+   N: 手写；每个结论前用方框式大括号标出条件式，右侧写 T 的结论。
+
+P85-05 [medium] 周期推导 2 | 由 f(x+a)=-f(x) 得 f((x+a)+a)=-f(x+a)=-(-f(x))=f(x)，故 f(x)=f(x+2a)，T=2|a|。 | T=2|a|
+   F: f(x+a)=-f(x)\ \Rightarrow\ f((x+a)+a)=-f(x+a)=-(-f(x))=f(x)
+   F: f(x)=f(x+2a)\qquad T=2\left|a\right|
+   N: 手写；中间一步“-(-f(x))”双负号写得较挤。
+
+P85-06 [medium] 周期推导 3 | 由 f(x+a)=±1/f(x) 得 f((x+a)+a)=±1/f(x+a)=f(x)，故 f(x)=f(x+2a)，T=2|a|。 | T=2|a|
+   F: f(x+a)=\pm\dfrac{1}{f(x)}\ \Rightarrow\ f((x+a)+a)=\pm\dfrac{1}{f(x+a)}=f(x)
+   F: f(x)=f(x+2a)\qquad T=2\left|a\right|
+   N: 手写；“±1/f(x)”的 ± 与分数线写成一行。
+
+P85-07 [medium] 周期推导 4（无周期结论） | 由 f(x+a)=f(-x) 得 f(-x+a)=f(x)，本行只作形式改写，未给出 T。 | None
+   F: f(x+a)=f(-x)\ \Rightarrow\ f(-x+a)=f(x)
+   N: 手写；全页唯一不给 T 结论的一行，照录（功能上是把自变量换元）。
+
+P85-08 [medium] 周期推导 5 | 由 f(x+a)=(1-f(x))/(1+f(x)) 得 f(x+2a)=(1-f(x+a))/(1+f(x+a))=(1-(1-f)/(1+f))/(1+(1-f)/(1+f))=f(x)，故 T=2|a|。 | T=2|a|
+   F: f(x+a)=\dfrac{1-f(x)}{1+f(x)}
+   F: f(x+2a)=\dfrac{1-f(x+a)}{1+f(x+a)}=\dfrac{1-\dfrac{1-f}{1+f}}{1+\dfrac{1-f}{1+f}}=f(x)
+   F: T=2\left|a\right|
+   N: 手写；中段把 f(x) 简写为 f 代入，繁分数三层。
+
+P85-09 [medium] 周期推导 6 | 由 f(x)+f(x+a)=f(x)f(x+a) 得 f(x+a)=f(x)/(f(x)-1)，进而 f(x+2a)=f(x+a)/(f(x+a)-1)=f(x)，故 T=2|a|。 | T=2|a|
+   F: f(x)+f(x+a)=f(x)f(x+a)\ \Rightarrow\ f(x+a)=\dfrac{f(x)}{f(x)-1}
+   F: f(x+2a)=\dfrac{f(x+a)}{f(x+a)-1}\ \Rightarrow\ f(x)
+   F: T=2\left|a\right|
+   N: 手写；末步只写箭头与 f(x)，未展开繁分式化简。
+
+P85-10 [medium] 两条对称轴的组合 | 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=f(-x+b)：由第一式 f(x+2a)=f(-x)，由第二式 f(x+2b)=f(-x)，故 f(x+2a)=f(x+2b)，T=2|a-b|。 | T=2|a-b|
+   F: \begin{cases}f(x+a)=f(-x+a)\\[2pt] f(x+b)=f(-x+b)\end{cases}
+   F: f(x+a+a)=f(-(x+a)+a)=f(-x)\qquad f(x+b+b)=f(-(x+b)+b)=f(-x)
+   F: f(x+2a)=f(x+2b)\qquad T=2\left|a-b\right|
+   N: 手写；方程组用大括号，右侧写 T 的结论。
+
+P85-11 [low] 一条对称轴 + 一个中心对称点 | 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=-f(-x+b)：得 f(x+2a)=f(-x)、f(x+2a)=-f(x+2b)，进一步 f(x-2a+2b+2a)=-f(x-2a+2b+2b)，即 f(x+2a)=f(x+4b-2a)，T=4|a-b|。 | T=4|a-b|
+   F: \begin{cases}f(x+a)=f(-x+a)\\[2pt] f(x+b)=-f(-x+b)\end{cases}
+   F: f(x+a+a)=f(-(x+a)+a)=f(-x)
+   F: f(x+2a)=-f(x+2b)
+   F: f(x-2a+2b+2a)=-f(x-2a+2b+2b)
+   F: f(x+2a)=f(x+4b-2a)\qquad T=4\left|a-b\right|
+   N: 手写；倒数第二行自变量串较长（含 -2a+2b），笔画密集，按上下文关系判读；末行 T=4|a-b| 右端被页脚二维码压住一部分。
+
+P85-12 [medium] 两个中心对称点的组合 | 同时满足 f(x+a)=-f(-x+a) 与 f(x+b)=-f(-x+b)：由第一式 f(x+2a)=-f(-x)，由第二式 f(x+2b)=-f(-x)，故 f(x+2a)=f(x+2b)，T=2|a-b|。 | T=2|a-b|
+   F: \begin{cases}f(x+a)=-f(-x+a)\\[2pt] f(x+b)=-f(-x+b)\end{cases}
+   F: f(x+a+a)=-f(-(x+a)+a)=-f(-x)\qquad f(x+b+b)=-f(-(x+b)+b)=-f(-x)
+   F: f(x+2a)=f(x+2b)\qquad T=2\left|a-b\right|
+   N: 手写；本段位于页面最下，右端与页脚二维码相邻，末行 T 的绝对值符号略缺，按对称性关系判读。
+
+P86-01 [high] f 的三种理解 | f 的三种理解：映射（从 x 到 y，强调映射关系如单射满射）、运算（对 x 运算得 y，如幂、对数、指数、导数、积分）、算子（单独存在的 f，强调对称性、周期性、连续性）；抽象函数方程也从这三种方式入手。 | None
+   N: 印刷体段落，共四小节；原文以“映射 f / 运算 f / 算子 f”分行列举。
+
+P86-02 [high] 抽象函数与数列的同一性 | 把函数取离散点即得数列，抽象函数问题与数列问题本质相同，处理手法完全一致。 | None
+   N: 印刷体段落；原文“稍加变形，也就是取离散函数点”。
+
+P86-03 [medium] 离散化对照（五式） | 离散化：f(x+1)=a_{n+1}、f(x)=a_n 只是形式变换；f(x+1)=-f(x) ⟺ a_{n+1}=-a_n；f(x+1)=±1/f(x) ⟺ a_{n+1}=±1/a_n；f(x+1)=(1-f(x))/(1+f(x)) ⟺ a_{n+1}=(1-a_n)/(1+a_n)，即 a_{n+1}a_n+a_{n+1}+a_n-1=0；f(x+1)=f(x)/(f(x)-1) ⟺ a_{n+1}=a_n/(a_n-1)，即 a_{n+1}a_n-a_{n+1}-a_n=0。 | None
+   F: f(x+1)=a_{n+1},\quad f(x)=a_n
+   F: f(x+1)=-f(x)\iff a_{n+1}=-a_n
+   F: f(x+1)=\pm\dfrac{1}{f(x)}\iff a_{n+1}=\pm\dfrac{1}{a_n}
+   F: f(x+1)=\dfrac{1-f(x)}{1+f(x)}\iff a_{n+1}=\dfrac{1-a_n}{1+a_n}\iff a_{n+1}a_n+a_{n+1}+a_n-1=0
+   F: f(x+1)=\dfrac{f(x)}{f(x)-1}\iff a_{n+1}=\dfrac{a_n}{a_n-1}\iff a_{n+1}a_n-a_{n+1}-a_n=0
+   N: 手写五行，箭头右侧为数列形式，末两行再补出整式形式；首行注明“纯粹变换形式，f 运算原本可能是连续的，现在变成离散点”。
+
+P86-04 [medium] f 运算性质与对应函数（表） | 抽象函数方程与可能对应的函数：f(x+y)=f(x)+f(y) ⟺ f(x)=cx；f(x-y)=f(x)-f(y)；f(x+y)=f(x)f(y) ⟺ f(x)=aˣ；f(x-y)=f(x)/f(y)；f(xy)=f(x)+f(y) ⟺ f(x)=log_a x；f(x/y)=f(x)-f(y)；f(xy)=f(x)f(y) ⟺ f(x)=x^k；f(x/y)=f(x)/f(y)。 | None
+   F: f(x+y)=f(x)+f(y)\iff f(x)=cx
+   F: f(x-y)=f(x)-f(y)
+   F: f(x+y)=f(x)f(y)\iff f(x)=a^x
+   F: f(x-y)=\dfrac{f(x)}{f(y)}
+   F: f(xy)=f(x)+f(y)\iff f(x)=\log_a x
+   F: f(x/y)=f(x)-f(y)
+   F: f(xy)=f(x)f(y)\iff f(x)=x^k
+   F: f(x/y)=\dfrac{f(x)}{f(y)}
+   N: 手写三列：左列方程、中列同族变体、右列对应函数；本页只到幂函数行，续表在第 87 页。
+
+P86-05 [high] 加法与乘法的关系 | 加法与乘法是最基础的运算，上述函数方程实则在说明 f 运算下加法与乘法之间的关系；更深层地表明，加法乘法构建运算之后对应的函数就是幂函数、对数函数、指数函数，也就是六种初等函数（详见 140 体系第二部分六种初等函数）。 | None
+   N: 印刷体段落，原文括注“详细内容可参考140体系第二部分六种初等函数”。
+
+P86-06 [medium] 可解性说明 | 高中所有抽象函数方程主要向上述几种形式转化，可猜出对应函数分析（对应函数不唯一，高中范畴无法证明结论完全正确，需要勒贝格测度；高中没有微分方程、渐近分析、数值逼近等一般性工具，网上大部分证明都是错误的，我们只把函数性质与抽象函数方程对应）；不能转化成以上形式的大部分不可解，只能分析大致性质，和数□结果；考试出现必然通过特值尝试求解，否则题目出错。 | None
+   N: 印刷体段落；“和数□结果”处被页脚二维码压住一字（疑为“值”），以 □ 占位；原文“勒贝格测度”照录。
+
+P87-01 [medium] 表续（四行） | 续表：f(x-y)=f(x)-f(y) 对应 f(x)=cx；f(x-y)=f(x)/f(y) 对应 f(x)=aˣ；f(x/y)=f(x)-f(y) 对应 f(x)=log_a x；f(x/y)=f(x)/f(y) 对应 f(x)=x^k。 | None
+   F: f(x-y)=f(x)-f(y)\quad\Rightarrow\quad f(x)=cx
+   F: f(x-y)=\dfrac{f(x)}{f(y)}\quad\Rightarrow\quad f(x)=a^x
+   F: f(x/y)=f(x)-f(y)\quad\Rightarrow\quad f(x)=\log_a x
+   F: f(x/y)=\dfrac{f(x)}{f(y)}\quad\Rightarrow\quad f(x)=x^k
+   N: 手写四行，与第 86 页表格接续；左列为“差/商”形式，右列为对应函数。
+
+P87-02 [medium] 三角型：sin/cos 联立 | f(x+y)=f(x)f(y)-g(x)g(y) 与 g(x+y)=g(x)f(y)+f(x)g(y) 对应 f(x)=cosx、g(x)=sinx。 | f(x)=cosx，g(x)=sinx
+   F: \begin{cases}f(x+y)=f(x)f(y)-g(x)g(y)\\[2pt] g(x+y)=g(x)f(y)+f(x)g(y)\end{cases}
+   N: 手写；右列上下写 f(x)=cosx、g(x)=sinx。
+
+P87-03 [medium] 三角型：平方差式 | f(x+y)-f(x-y)=f²(x)-f²(y) 对应 f(x)=cosx。 | f(x)=cosx
+   F: f(x+y)-f(x-y)=f^2(x)-f^2(y)\quad\Rightarrow\quad f(x)=\cos x
+   N: 手写；按余弦应有 f(x+y)+f(x-y)=2f(x)f(y)，本书写作差与平方差，照录不作更正。
+
+P87-04 [medium] 三角型：tan 加法 | f(x+y)=[f(x)+f(y)]/[1-f(x)f(y)] 对应 f(x)=tanx。 | f(x)=tanx
+   F: f(x+y)=\dfrac{f(x)+f(y)}{1-f(x)f(y)}\quad\Rightarrow\quad f(x)=\tan x
+   N: 手写；分母“1-f(x)·f(y)”中间的点写得较淡。
+
+P87-05 [medium] 例 1 > 向基础方程转化 | 例题：f(xy)=x²f(y)+y²f(x)，两边同除 x²y² 得 f(xy)/(x²y²)=f(x)/x²+f(y)/y²；设 g(x)=f(x)/x²，则只剩 g(xy)=g(x)+g(y)，猜 g(x)=log_a x。 | None
+   F: f(xy)=x^2f(y)+y^2f(x)
+   F: \dfrac{f(xy)}{x^2y^2}=\dfrac{f(x)}{x^2}+\dfrac{f(y)}{y^2}
+   F: \text{设 } g(x)=\dfrac{f(x)}{x^2}\ \Rightarrow\ g(xy)=g(x)+g(y)\ \Rightarrow\ g(x)=\log_a x
+   N: 手写；原式下方用绿色笔标“+”“×”记号，表示该式由加减乘构成。全式左侧标“①”以外的“例”字编号。
+
+P87-06 [medium] 例 1 > 复合函数视角 | 对 f(x)+f(y)=f((x+y)/(1+xy))，记 f(x)=g(h(x))=g∘h，则 g(h(x))+g(h(y))=g(h((x+y)/(1+xy)))=g(h(x)h(y))，故 g(x)=log_a x。 | g(x)=log_a x
+   F: f(x)+f(y)=f\left(\dfrac{x+y}{1+xy}\right)
+   F: f(x)=g(h(x))=g\circ h
+   F: g(h(x))+g(h(y))=g\left(h\left(\dfrac{x+y}{1+xy}\right)\right)=g\left(h(x)h(y)\right)
+   N: 手写；第二行“f(x)=g(h(x))=g∘h”写在右侧空白处，作为视角提示。
+
+P87-07 [medium] 例 1 > h 的构造与验证 | 取 h(x)=(1-x)/(1+x)，则 h(x)h(y)=h((x+y)/(1+xy))，验证：(1-x)/(1+x)·(1-y)/(1+y)=[1-(x+y)/(1+xy)]/[1+(x+y)/(1+xy)]。 | None
+   F: h(x)h(y)=h\left(\dfrac{x+y}{1+xy}\right)\qquad h(x)=\dfrac{1-x}{1+x}
+   F: \dfrac{1-x}{1+x}\cdot\dfrac{1-y}{1+y}=\dfrac{1-\dfrac{x+y}{1+xy}}{1+\dfrac{x+y}{1+xy}}
+   N: 手写；验证式右侧繁分数上下各一层，字迹可辨。此 h 即 tanh 型加法的有理化形式。
+
+P87-08 [high] 梦言说（关于“猜”） | 显然上述 h 运算是我们猜出来的，同学可能觉得这靠聪明，实际不是的：一旦某个问题是靠猜出来的，说明第一，这个问题的一般性问题不可解；第二，这个问题是命题人构造好的结果，类似结果可以构造无穷多个；第三，这种问题学过才会，没有学过做不上属于正常情况，望各位同学周知。 | None
+   N: 印刷体段落，段首标“梦言说：”；文字跨越本页与上页下缘。
+
+P87-09 [low] 再如：h 的两组构造 | 再如 h(x)=1/(1+x)：h(x)h(y)=1/(1+x)·1/(1+y)=1/(1+x+y+xy)=h(x+y+xy)；又如 h(x)=1/(1-x)：h(x)/h(y)=(1/(1-x))/(1/(1-y))=(1-y)/(1-x)=1/(1-(x-y)/(1-y))=h((x-y)/(1-y))。 | None
+   F: h(x)=\dfrac{1}{1+x}\qquad h(x)h(y)=\dfrac{1}{1+x}\cdot\dfrac{1}{1+y}=\dfrac{1}{1+x+y+xy}=h(x+y+xy)
+   F: h(x)=\dfrac{1}{1-x}\qquad \dfrac{h(x)}{h(y)}=\dfrac{1}{1-x}\Big/\dfrac{1}{1-y}=\dfrac{1-y}{1-x}=\dfrac{1}{1-\dfrac{x-y}{1-y}}=h\left(\dfrac{x-y}{1-y}\right)
+   N: 手写两行；两行右端均再接一次“h(x)·h(y)=…”/“h(x)/h(y)=…”，该重复部分被页脚二维码压住，只余起首笔画，未录；第二行中段分母的 (1-(x-y)/(1-y)) 笔画稀薄，标 low。
+
+P88-01 [medium] 2. 带入特值 > 取 x=y=0 | 对 f(x+y)+f(x-y)=f(x)f(y)，取 x=0、y=0 得 f(0)+f(0)=f²(0)，故 f(0)=0 或 2。 | f(0)=0 或 2
+   F: f(x+y)+f(x-y)=f(x)f(y)
+   F: x=0,\ y=0:\quad f(0)+f(0)=f^2(0)\ \Rightarrow\ f(0)=0\ \text{或}\ 2
+   N: 手写；本页起是“2.带入特值”与“3.待定系数法”两节。首式右端 f(0) 的平方写得像 f(ü)。
+
+P88-02 [medium] 2. 带入特值 > 取 y=0 | 取 y=0 得 2f(x)=f(x)f(0)：当 f(0)=0 时 f(x)=0；当 f(0)=2 时恒成立。 | None
+   F: y=0:\quad 2f(x)=f(x)f(0)
+   N: 手写；右侧分两行写“f(0)=0 时 f(x)=0”“f(0)=2 时 恒成立”。
+
+P88-03 [medium] 2. 带入特值 > 逐点求值 | 假设 f(0)=2，记 f(1)=c：取 x=1、y=1 得 f(2)+f(0)=f²(1)，故 f(2)=c²-2；取 x=2、y=1 得 f(3)+f(1)=f(2)f(1)，故 f(3)=(c²-2)c；可由此递推找规律。 | f(2)=c²-2，f(3)=(c²-2)c
+   F: x=1,\ y=1:\quad f(2)+f(0)=f^2(1)\ \Rightarrow\ f(2)=c^2-2
+   F: x=2,\ y=1:\quad f(3)+f(1)=f(2)f(1)\ \Rightarrow\ f(3)=(c^2-2)c
+   N: 手写；两行右侧为结果，行间用省略号并注“可以通过数学递推找规律”。
+
+P88-04 [medium] 2. 带入特值 > 化为差分方程 | 取 y=1 得 f(x+1)+f(x-1)=f(x)f(1)=cf(x)，即 f(x+1)-cf(x)+f(x-1)=0；记 a_{n+1}=f(x+1)、a_n=f(x)、a_{n-1}=f(x-1)，本质是二阶差分方程。 | None
+   F: y=1:\quad f(x+1)+f(x-1)=f(x)f(1)=cf(x)
+   F: f(x+1)-cf(x)+f(x-1)=0
+   F: a_{n+1}=f(x+1)\quad a_n=f(x)\quad a_{n-1}=f(x-1)
+   F: a_{n+1}-ca_n+a_{n-1}=0
+   N: 手写；末行右侧注“本质是二阶差分方程”，字符较挤但可辨。
+
+P88-05 [high] 3. 待定系数法 > 思路 | 待定系数法：假设 f(x) 是连续可导函数，可用多项式对抽象函数方程进行拟合；抽象函数方程一般由加减乘运算构成，多项式幂函数也由加减乘运算构成，所以可以猜解、用待定系数法。 | None
+   N: 印刷体小节标题“3.待定系数法”加重号“④”引出下一行。
+
+P88-06 [medium] 3. 待定系数法 > ① 的配凑 | 以 f(x+y)=f(x)+f(y)+2xy+1 为例，两边各加 1-(x+y)² 与 1-x²、1-y² 把式子配成可拆的形式。 | None
+   F: f(x+y)=f(x)+f(y)+2xy+1
+   F: f(x+y)+1-(x+y)^2=f(x)+1-x^2+f(y)+1-y^2
+   N: 手写；原式下方用绿色笔标“+”“×”记号，表示由加减乘构成；配凑行写在右侧。
+
+P88-07 [medium] 3. 待定系数法 > F=u+v 拆分 | 记 F(x+y)=f(x+y)+g(x+y)=F(x)+F(y)=f(x)+f(y)+g(x)+g(y)，故 F(x)=bx；与原式联立得 g(x)+g(y)-g(x+y)=2xy+1，取 g(x)=1-x²。 | g(x)=1-x²
+   F: F(x+y)=f(x+y)+g(x+y)=F(x)+F(y)=f(x)+f(y)+g(x)+g(y)\qquad F(x)=bx
+   F: \begin{cases}f(x+y)+g(x+y)=f(x)+f(y)+g(x)+g(y)\\[2pt] f(x+y)=f(x)+f(y)+2xy+1\end{cases}
+   F: g(x)+g(y)-g(x+y)=2xy+1\qquad g(x)=1-x^2
+   N: 手写；本段左侧另有“设 {f(x)=u(x)+v(x)}（逆解、待定）”两行提示，见下一项。
+
+P88-08 [medium] 3. 待定系数法 > 结论 | 设 f(x)=u(x)+v(x)，其中 u(x+y)=u(x)+u(y) 取 u(x)=bx，v(x+y)=v(x)+v(y)+2xy+1 取 v(x)=x²-1；于是 f(x+y)=u(x+y)+v(x+y)=f(x)+f(y)+2xy+1，得 f(x)=bx+x²-1。 | f(x)=bx+x²-1
+   F: \text{设 } f(x)=u(x)+v(x)\qquad\begin{cases}u(x+y)=u(x)+u(y)\quad u(x)=bx\\[2pt] v(x+y)=v(x)+v(y)+2xy+1\quad v(x)=x^2-1\end{cases}
+   F: f(x+y)=u(x+y)+v(x+y)=u(x)+v(x)+u(y)+v(y)+2xy+1=f(x)+f(y)+2xy+1
+   F: f(x)=bx+x^2-1
+   N: 手写；末行 f(x)=bx+x²-1 与第 89 页“④”的结论重复，两页为同一段推导的跨页。
+
+P89-01 [medium] ④ 二次多项式拟合 | ④ f(x+y)=f(x)+f(y)+2xy+1 有二次项，尝试设 f(x)=ax²+bx+c；代入得 a(x+y)²+b(x+y)+c=ax²+bx+c+ay²+by+c+2xy+1，比较系数得 a=1、c=-1，故 f(x)=bx+x²-1。 | f(x)=bx+x²-1
+   F: f(x+y)=f(x)+f(y)+2xy+1
+   F: f(x)=ax^2+bx+c
+   F: a(x+y)^2+b(x+y)+c=ax^2+bx+c+ay^2+by+c+2xy+1
+   F: a=1,\quad c=-1
+   F: f(x)=bx+x^2-1
+   N: 手写；本页仅占页面顶部约四分之一，其余为空白（原书整面留白）。第一行左侧标“④”。
+
+P90-01 [medium] 三种已知/未知组合 | 由 f(g(x))=h(x)（复合函数 f∘g(x)=h(x)）：已知 f、g 求 h 直接复合；已知 f、h 求 g，两边左乘 f⁻¹ 得 f⁻¹∘f∘g(x)=f⁻¹∘h(x)，故 g(x)=f⁻¹∘h(x)；已知 g、h 求 f，令 x=g⁻¹(x) 得 f∘g(g⁻¹(x))=h(g⁻¹(x))，故 f(x)=h∘g⁻¹(x)。 | None
+   F: f(g(x))=h(x)\qquad f\circ g(x)=h(x)
+   F: f\circ g=h(x)\ \Rightarrow\ f^{-1}\circ f\circ g(x)=f^{-1}\circ h(x)\ \Rightarrow\ g(x)=f^{-1}\circ h(x)
+   F: f\circ g(x)=h(x)\ \Rightarrow\ f\circ g\left(g^{-1}(x)\right)=h\left(g^{-1}(x)\right)\ \Rightarrow\ f(x)=h\circ g^{-1}(x)
+   N: 手写；三行起首分别写“已知 f,g 运算求 h”“已知 f,h 运算求 g”“已知 g,h 运算求 f”。
+
+P90-02 [medium] 例 1（含根式求根） | f(x-1/x)=x²+1/x²：设 u=x-1/x，则 x²-ux+1=0，x=(u±√(u²-4))/2；代入并有理化得 x²+1/x²=((u±√(u²-4))/2)²+((u∓√(u²-4))/2)²=u²-2，故 f(u)=u²-2。 | f(u)=u²-2
+   F: f\left(x-\dfrac1x\right)=x^2+\dfrac{1}{x^2}
+   F: u=x-\dfrac1x\ \Rightarrow\ x^2-ux+1=0\ \Rightarrow\ x=\dfrac{u\pm\sqrt{u^2-4}}{2}
+   F: x^2+\dfrac{1}{x^2}=\left(\dfrac{u\pm\sqrt{u^2-4}}{2}\right)^2+\left(\dfrac{2}{u\pm\sqrt{u^2-4}}\right)^2
+   F: =\left(\dfrac{u\pm\sqrt{u^2-4}}{2}\right)^2+\left(\dfrac{u\mp\sqrt{u^2-4}}{2}\right)^2=u^2-2
+   F: f(u)=u^2-2
+   N: 手写；中间一步先通分有理化（分母乘 (u∓√(u²-4))），再化简成对称两项；这一行字数多、笔画密，但结构可辨。
+
+P90-03 [medium] 例 2 | f(x+1)=x²+x+1：设 u=x+1，则 x=u-1，f(u)=x²+x+1=(u-1)²+u-1+1=u²-u+1。 | f(u)=u²-u+1
+   F: f(x+1)=x^2+x+1
+   F: u=x+1\quad x=u-1
+   F: f(u)=x^2+x+1=(u-1)^2+u-1+1=u^2-u+1
+   N: 手写；代换后逐项展开，未再整理形如 f(x) 的最终写法。
+
+P90-04 [medium] 例 3 | f(√x-1)=x-6√x+7：设 u=√x-1，则 √x=u+1，f(u)=(u+1)²-6(u+1)+7=u²-4u+2。 | f(u)=u²-4u+2
+   F: f\left(\sqrt{x}-1\right)=x-6\sqrt{x}+7
+   F: u=\sqrt{x}-1\quad \sqrt{x}=u+1
+   F: f(u)=(u+1)^2-6(u+1)+7=u^2-4u+2
+   N: 手写；末式数字 6 与 4 在连笔下相近，按展开结果 u²-4u+2 反核为 6(u+1)。
+
+P91-01 [medium] 问题形式 | 形如 f(x)+f(g(x))=h(x) 的方程，已知运算 g、h 求 f；一般情况下无法求解，一种特例情况可以求解。 | None
+   F: f(x)+f(g(x))=h(x)
+   N: 页首手写；右侧注“已知 运算 g,h 求 f”，中间一行说明“一般情况下无法求解，一种特例情况可以求解”。
+
+P91-02 [medium] 特例：g 为对合 | 设 g(g(x))=x（即 g∘g=1），把 x 换成 g(x) 得第二式；与原式联立成二元一次方程组。 | None
+   F: \begin{cases}af(x)+bf(g(x))=h(x)\\[2pt] af(g(x))+bf(g(g(x)))=h(g(x))\end{cases}
+   F: \begin{cases}af+bf\circ g=h\\[2pt] af\circ g+bf\circ g\circ g=h\circ g\end{cases}\qquad g\circ g=1
+   F: \begin{cases}af(x)+bf(g(x))=h(x)\\[2pt] af(g(x))+bf(x)=h(g(x))\end{cases}
+   N: 手写两栏：左栏是具体写法，右栏是算子写法；第三式把 g(g(x)) 换回 x，左栏旁注“假设 g(g(x))=x 则”。
+
+P91-03 [medium] 求解公式 | 解这个二元一次方程组，得 f=(ah-b·h∘g)/(a²-b²)。 | f=(ah-b·h∘g)/(a²-b²)
+   F: f=\dfrac{ah-b\,h\circ g}{a^2-b^2}
+   N: 手写；行首写“解二元一次方程组”，结果以分式给出。
+
+P91-04 [medium] 例 1 | 2f(x)+f(1/x)=3x：把 x 换成 1/x 得 2f(1/x)+f(x)=3/x；联立解得 f(x)=(6x-3/x)/3=2x-1/x。 | f(x)=2x-1/x
+   F: 2f(x)+f\left(\dfrac1x\right)=3x
+   F: 2f\left(\dfrac1x\right)+f(x)=\dfrac{3}{x}
+   F: f(x)=\dfrac{6x-\dfrac3x}{3}=2x-\dfrac1x
+   N: 手写；三行上下排，第二行前标“代入 1/x 得”，第三行前标“解得”；方程组用大括号括起。
+
+P91-05 [medium] 例 2 | 3f(x)+2f(1-x)=3x：把 x 换成 1-x 得 3f(1-x)+2f(x)=3(1-x)；联立解得 f(x)=(9x-6(1-x))/5=3x-6/5。 | f(x)=3x-6/5
+   F: 3f(x)+2f(1-x)=3x
+   F: 3f(1-x)+2f(x)=3(1-x)
+   F: f(x)=\dfrac{9x-6(1-x)}{5}=3x-\dfrac65
+   N: 手写；解法形式与例 1 相同，第二行前写“代入 1-x 得”。
+
+P92-01 [high] 记号与等差数列 | 记 f(n)=a_n、f(n+1)=a_{n+1}；等差数列首项 a₁、公差 d，迭代公式 a_{n+1}=a_n+d。 | None
+   F: f(n)=a_n\qquad f(n+1)=a_{n+1}
+   F: a_{n+1}=a_n+d
+   N: 页首印刷体标题“差分方程（数列方程求通项公式）”，后接手写。
+
+P92-02 [medium] 数列累加法 | 累加法：a_n-a_{n-1}=d、a_{n-1}-a_{n-2}=d、…、a₂-a₁=d，逐项相加得 a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+…+(a₂-a₁)+a₁=d(1+2+…+(n-1))+(n-1)a₁+a₁=n a₁+½n(n-1)d。 | a_n=a₁+(n-1)d
+   F: \begin{cases}a_n-a_{n-1}=d\\[2pt] a_{n-1}-a_{n-2}=d\\[2pt]\vdots\\[2pt] a_2-a_1=d\end{cases}
+   F: a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+\cdots+(a_2-a_1)+a_1
+   F: =d\left(1+2+\cdots+(n-1)\right)+(n-1)a_1+a_1
+   F: =\dfrac{((n-1)+1)(n-1)}{2}d+(n-1)a_1+a_1=n a_1+\dfrac12 n(n-1)d
+   N: 手写；左侧“数列累加法”四字后接大括号方程组，右侧三行展开；最后一行等号右侧写 n a₁+½n(n-1)d。
+
+P92-03 [high] 通解 + 特解的思路 | 差分方程（又称数列方程）的通解、特解：由于上述差分方程仅由加减乘三种运算构成，加减乘能得到的结果只有多项式和幂次方；所以数列方程的解法从运算角度看只可能有两部分，一部分幂次方、一部分多项式，不妨将两部分分开求解，设出差分方程的可能形式，最后待定系数法求出解。 | None
+   N: 印刷体段落，四行横排；提出“拆分—待定—求和”的整体路线。
+
+P92-04 [medium] 拆成两个差分方程 | 令 a_n=b_n+c_n（通解 + 特解），其中 {b_{n+1}=b_n，c_{n+1}=c_n+d}，则 b_{n+1}+c_{n+1}=b_n+c_n+d，即 a_{n+1}=a_n+d。 | None
+   F: a_n=b_n+c_n\qquad\begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+d\end{cases}
+   F: b_{n+1}+c_{n+1}=b_n+c_n+d\ \text{即}\ a_{n+1}=a_n+d
+   N: 手写；a_n 下方标注“通解”“特解”，两个方程右侧注“分别是通解和特解”。
+
+P92-05 [medium] 通解部分 | 通解部分 b_{n+1}=b_n，简写后得 b_n 为常数。 | None
+   F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\ (\text{常数})
+   N: 手写；本行起分“通解”“特解”两栏书写。
+
+P92-06 [medium] 特解部分 | 特解部分 c_{n+1}=c_n+d，设 c_n=kn+h 为一次多项式；则 c_{n+1}=k(n+1)+h=c_n+d=kn+h+d，比较系数得 k=d，h 为任意实数，故 c_n=dn+h。 | c_n=dn+h
+   F: c_{n+1}=c_n+d\qquad c_n=kn+h
+   F: c_{n+1}=k(n+1)+h=c_n+d=kn+h+d
+   F: k=d\quad h\ \text{为任意实数}
+   F: c_n=dn+h
+   N: 手写；比较系数一行的中间写法较挤（k(n+1)+h=kn+h+d），结论写“k=d，h 为任意实数”。
+
+P92-07 [medium] 代初始值 | a_n=b_n+c_n=dn+h+b₁；代入初始值 n=1 得 a₁=d+h+b₁，即 h+b₁=a₁-d；故 a_n=a₁+(n-1)d。 | a_n=a₁+(n-1)d
+   F: a_n=b_n+c_n=dn+h+b_1
+   F: n=1:\quad a_1=d+h+b_1\ \Rightarrow\ h+b_1=a_1-d
+   F: a_n=a_1+(n-1)d
+   N: 手写；末行前标“解得”，两行结论之间有竖排“解得”标记。
+
+P93-01 [medium] 等比数列与累乘法 | 等比数列首项 a₁、公比 q，迭代公式 a_{n+1}=q a_n；数列累乘法（唯有累乘是差分方程最基础解法，累乘法、裂项相消等都可以使用待定系数法求解）：a_n/a_{n-1}=q、a_{n-1}/a_{n-2}=q、…、a₂/a₁=q，连乘得 a_n=a_n/a_{n-1}·a_{n-1}/a_{n-2}·…·a₂/a₁·a₁=a₁q^{n-1}。 | a_n=a₁q^{n-1}
+   F: a_{n+1}=qa_n
+   F: \begin{cases}\dfrac{a_n}{a_{n-1}}=q\\[8pt] \dfrac{a_{n-1}}{a_{n-2}}=q\\[2pt]\vdots\\[6pt] \dfrac{a_2}{a_1}=q\end{cases}
+   F: a_n=\dfrac{a_n}{a_{n-1}}\cdot\dfrac{a_{n-1}}{a_{n-2}}\cdots\dfrac{a_2}{a_1}\cdot a_1=a_1q^{n-1}
+   N: 手写；左侧大括号方程组，右侧两行连乘展开；括号内小字说明累乘法的基础地位。
+
+P93-02 [medium] 设通项形式定系数 | a_{n+1}=q a_n，设 a_n 的形式为 a_n=a q^n（a 为任意常数）；代入初始值 n=1 得 a₁=a q，故 a=a₁/q，解得 a_n=a₁q^{n-1}。 | a_n=a₁q^{n-1}
+   F: a_n=aq^{n}
+   F: n=1:\quad a_1=aq\ \Rightarrow\ a=\dfrac{a_1}{q}
+   F: a_n=a_1q^{n-1}
+   N: 手写；字母 a 与数字 9/8 形近（本页 a 写作类似“9”），按 a 判读。
+
+P93-03 [medium] a_{n+1}=q a_n+d 的拆分 | a_{n+1}=q a_n+d：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+d}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+d，即 a_{n+1}=q a_n+d。 | None
+   F: a_{n+1}=qa_n+d\qquad a_n=b_n+c_n
+   F: \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+d\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+d
+   N: 手写；a_n 下方标“通解”“特解”。
+
+P93-04 [medium] 通解 | 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。 | b_n=bq^n
+   F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^{n}\quad b\ \text{为任意常数}
+   N: 手写；本行起分“通解”“特解”两栏。
+
+P93-05 [medium] 特解待定 | 特解 c_{n+1}=q c_n+d，设 c_n=kn+h 为一次多项式；则 c_{n+1}=k(n+1)+h=q(kn+h)+d，整理得 (1-q)kn+k+h-qh-d=0；对 ∀n 成立则有 (1-q)k=0、k+h-qh-d=0。 | None
+   F: c_{n+1}=qc_n+d\qquad c_n=kn+h
+   F: c_{n+1}=k(n+1)+h=qc_n+d=q(kn+h)+d
+   F: (1-q)kn+k+h-qh-d=0
+   F: \begin{cases}(1-q)k=0\\[2pt] k+h-qh-d=0\end{cases}
+   N: 手写；“对 ∀n 上述方程成立则”一句后接大括号方程组。
+
+P93-06 [medium] 分 q=1 与 q≠1 | q=1 时 k=d、h 为任意值，此时 a_{n+1}=a_n+d、a_n=a₁+(n-1)d；q≠1 时 k=0、h=d/(1-q)，故 c_n=d/(1-q)。 | q≠1 时 c_n=d/(1-q)
+   F: q=1:\quad k=d\quad h\ \text{为任意值}\quad a_{n+1}=a_n+d\quad a_n=a_1+(n-1)d
+   F: q\neq 1:\quad k=0\quad h=\dfrac{d}{1-q}\quad c_n=\dfrac{d}{1-q}
+   N: 手写；两种情况各占一行，行首标“q=1 时”“q≠1 时”。
+
+P93-07 [medium] 合并与定系数 | a_n=b_n+c_n=bq^n+d/(1-q)；代入初始值 n=1 得 a₁=bq+d/(1-q)，故 b=(a₁-d/(1-q))/q；于是 a_n=(a₁-d/(1-q))q^{n-1}+d/(1-q)。 | a_n=(a₁-d/(1-q))q^{n-1}+d/(1-q)
+   F: a_n=b_n+c_n=bq^{n}+\dfrac{d}{1-q}
+   F: n=1:\quad a_1=bq+\dfrac{d}{1-q}\ \Rightarrow\ b=\dfrac{a_1-\dfrac{d}{1-q}}{q}
+   F: a_n=\left(a_1-\dfrac{d}{1-q}\right)q^{n-1}+\dfrac{d}{1-q}
+   N: 手写；末式为两行书写（前项在上一行、常数项另起），按整式合并录入。
+
+P93-08 [medium] 设定次数的说明 | 我们不难发现，当 q=1 时，我们需要设比 d 高一个次数的一次多项式；q=0 时，可以设和 d 同次数的一次多项式。 | None
+   N: 印刷体一行；末句“同次数的一次多项式”右端被页脚二维码压住，“一次多项式”几字只余上半，按上下文补读；原文“比d高一个次数的一次多项式”照录。
+
+P94-01 [medium] 建立 S_n 的差分方程 | 等差数列求和：S_{n+1}=S_n+a_{n+1}=S_n+dn+a₁。 | None
+   F: S_{n+1}=S_n+a_{n+1}=S_n+dn+a_1
+   N: 手写；页首小标题“等差数列求和”，下接一行。
+
+P94-02 [medium] 累加法求 S_n | 累加法：S_n-S_{n-1}=d(n-1)+a₁、S_{n-1}-S_{n-2}=d(n-2)+a₁、…、S₂-S₁=d·1+a₁；逐项相加得 S_n=(S_n-S_{n-1})+(S_{n-1}-S_{n-2})+…+(S₂-S₁)+S₁=d(1+2+…+(n-1))+(n-1)a₁+S₁=((n-1+1)(n-1)/2)d+(n-1)a₁+a₁=n a₁+½n(n-1)d。 | S_n=n a₁+½n(n-1)d
+   F: \begin{cases}S_n-S_{n-1}=d(n-1)+a_1\\[2pt] S_{n-1}-S_{n-2}=d(n-2)+a_1\\[2pt]\vdots\\[2pt] S_2-S_1=d\cdot1+a_1\end{cases}
+   F: S_n=(S_n-S_{n-1})+(S_{n-1}-S_{n-2})+\cdots+(S_2-S_1)+S_1
+   F: =d\left(1+2+\cdots+(n-1)\right)+(n-1)a_1+S_1
+   F: =\dfrac{((n-1)+1)(n-1)}{2}d+(n-1)a_1+a_1=n a_1+\dfrac12 n(n-1)d
+   N: 手写；末行把 S₁ 写成 a₁；括号内等差和的项数与 (n-1) 对应。
+
+P94-03 [medium] 新差分方程的拆分 | 设新差分方程 a_{n+1}=a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+dn+p}，则 b_{n+1}+c_{n+1}=b_n+c_n+dn+p，即 a_{n+1}=a_n+dn+p。 | None
+   F: a_{n+1}=a_n+dn+p\qquad a_n=b_n+c_n
+   F: \begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=b_n+c_n+dn+p
+   N: 手写；a_n 下方标“通解”“特解”。
+
+P94-04 [medium] 通解 | 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。 | b_n=b₁
+   F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+   N: 手写；分栏书写，与右侧特解段并列。
+
+P94-05 [low] 特解待定（二次） | 特解 c_{n+1}=c_n+dn+p，设 c_n=αn²+βn+γ 为二次多项式；则 c_{n+1}=α(n+1)²+β(n+1)+γ=c_n+dn+p=αn²+βn+γ+dn+p，整理得 (2α-d)n+α²+β-p=0（按比较系数应为 α+β-p）；对 ∀n 成立则有 2α-d=0、α+β-p=0。 | None
+   F: c_{n+1}=c_n+dn+p\qquad c_n=\alpha n^2+\beta n+\gamma
+   F: c_{n+1}=\alpha(n+1)^2+\beta(n+1)+\gamma=c_n+dn+p=\alpha n^2+\beta n+\gamma+dn+p
+   F: (2\alpha-d)n+\alpha^2+\beta-p=0
+   F: \begin{cases}2\alpha-d=0\\[2pt] \alpha+\beta-p=0\end{cases}
+   N: 手写；整式一行的常数项原稿写作“α²+β-p”，而下一行方程组写作“α+β-p=0”，两处不一致，按方程组为准，整式照录并存疑。
+
+P94-06 [medium] 解系数 | 解得 α=d/2、β=p-d/2，γ 为任意值；故 c_n=(d/2)n²+(p-d/2)n+γ。 | c_n=(d/2)n²+(p-d/2)n+γ
+   F: \alpha=\dfrac{d}{2}\qquad \beta=p-\dfrac{d}{2}\qquad \gamma\ \text{为任意值}
+   F: c_n=\dfrac{d}{2}n^2+\left(p-\dfrac{d}{2}\right)n+\gamma
+   N: 手写；结果以右侧大括号给出，γ 一行写“γ 为任意值”。
+
+P94-07 [medium] 合并与初始值 | a_n=b_n+c_n=(d/2)n²+(p-d/2)n+b₁+γ；代入初始值 n=1 得 a₁=d/2+p-d/2+b₁+γ，即 b₁+γ=a₁-p；故 a_n=(d/2)n²+(p-d/2)n+a₁-p。 | a_n=(d/2)n²+(p-d/2)n+a₁-p
+   F: a_n=b_n+c_n=\dfrac{d}{2}n^2+\left(p-\dfrac{d}{2}\right)n+b_1+\gamma
+   F: n=1:\quad a_1=\dfrac{d}{2}+p-\dfrac{d}{2}+b_1+\gamma\ \Rightarrow\ b_1+\gamma=a_1-p
+   F: a_n=\dfrac{d}{2}n^2+\left(p-\dfrac{d}{2}\right)n+a_1-p
+   N: 手写；初始值一行两个等号并列，末式写在下行居中。
+
+P94-08 [medium] 特值检验 | 当 a₁=p 时，a_n=pn+½dn(n-1)。 | a_n=pn+½dn(n-1)
+   F: a_1=p:\quad a_n=pn+\dfrac12 dn(n-1)
+   N: 手写；本行与 P94-02 的等差求和结论形式对应（p=a₁ 时两式一致）。
+
+P95-01 [medium] 拆分 | a_{n+1}=q a_n+dn+p：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=q b_n，c_{n+1}=q c_n+dn+p}，则 b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p，即 a_{n+1}=q a_n+dn+p。 | None
+   F: a_{n+1}=qa_n+dn+p\qquad a_n=b_n+c_n
+   F: \begin{cases}b_{n+1}=qb_n\\[2pt] c_{n+1}=qc_n+dn+p\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=q(b_n+c_n)+dn+p
+   N: 手写；页首一行即方程本体，下方接拆分式。
+
+P95-02 [medium] 通解 | 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。 | b_n=bq^n
+   F: b_{n+1}=qb_n\ \Rightarrow\ b_n=bq^n\quad b\ \text{为任意常数}
+   N: 手写；分栏书写。
+
+P95-03 [medium] 特解待定 | 特解 c_{n+1}=q c_n+dn+p，设 c_n=αn²+βn+γ 为二次多项式；代入得 α(n+1)²+β(n+1)+γ=q(αn²+βn+γ)+dn+p，整理得 α(1-q)n²+(2α-d+β(1-q))n+α+β-p+γ(1-q)=0。 | None
+   F: c_{n+1}=qc_n+dn+p\qquad c_n=\alpha n^2+\beta n+\gamma
+   F: c_{n+1}=\alpha(n+1)^2+\beta(n+1)+\gamma=qc_n+dn+p=q\left(\alpha n^2+\beta n+\gamma\right)+dn+p
+   F: \alpha(1-q)n^2+\left(2\alpha-d+\beta(1-q)\right)n+\alpha+\beta-p+\gamma(1-q)=0
+   N: 手写；整式一行的系数写法密集，但三项结构清楚。
+
+P95-04 [medium] 三条件 | 对 ∀n 成立则有 α(1-q)=0、2α-d+β(1-q)=0、α+β-p+γ(1-q)=0。 | None
+   F: \begin{cases}\alpha(1-q)=0\\[2pt] 2\alpha-d+\beta(1-q)=0\\[2pt] \alpha+\beta-p+\gamma(1-q)=0\end{cases}
+   N: 手写；三者用一个大括号并列。
+
+P95-05 [low] q=1 情形 | q=1 时 α=d/2、β=p-d/2（原稿写作 p-d²/4，笔画含混）、γ 为任意值，c_n 为二次多项式。 | None
+   F: q=1:\quad \alpha=\dfrac{d}{2}\quad \beta=p-\dfrac{d}{2}\quad \gamma\ \text{为任意值}
+   N: 手写；β 一行字形似“p-d²/4”或“p-d/4”，按三条件 α+β-p=0 应为 p-d/2，故正文取 p-d/2，原稿笔画存疑；右侧注“c_n 为二次多项式”。
+
+P95-06 [medium] q≠1 情形 | q≠1 时 α=0、β=d/(1-q)、γ=(p-d/(1-q))/(1-q)，c_n 为一次多项式，故 c_n=(d/(1-q))n+(p-d/(1-q))/(1-q)。 | c_n=(d/(1-q))n+(p-d/(1-q))/(1-q)
+   F: q\neq1:\quad \alpha=0\quad \beta=\dfrac{d}{1-q}\quad \gamma=\dfrac{p-\dfrac{d}{1-q}}{1-q}
+   F: c_n=\dfrac{d}{1-q}n+\dfrac{p-\dfrac{d}{1-q}}{1-q}
+   N: 手写；三值用大括号并列，右侧注“c_n 为一次多项式”。
+
+P95-07 [medium] 合并与定系数 | a_n=b_n+c_n=bq^n+(d/(1-q))n+(p-d/(1-q))/(1-q)；代入初始值 n=1 得 a₁=bq+d/(1-q)+(p-d/(1-q))/(1-q)，故 b=(a₁-d/(1-q)-(p-d/(1-q))/(1-q))/q。 | None
+   F: a_n=b_n+c_n=bq^n+\dfrac{d}{1-q}n+\dfrac{p-\dfrac{d}{1-q}}{1-q}
+   F: n=1:\quad a_1=bq+\dfrac{d}{1-q}+\dfrac{p-\dfrac{d}{1-q}}{1-q}
+   F: b=\dfrac{a_1-\dfrac{d}{1-q}-\dfrac{p-\dfrac{d}{1-q}}{1-q}}{q}
+   N: 手写；b 的表达式为三层繁分数，按可见笔画录入；页末未再写合并后的封闭式。
+
+P95-08 [high] 次数规律与命名 | 我们不难发现，当 q=1 时，需要设比 dn+p 高一个次数的二次多项式；q=0 时，可以设和 dn+p 同次数的一次多项式。通过以上方法可以求解所有 a_{n+1}=q a_n+P(n)（P(n) 为多项式）的差分方程，这类差分方程叫做一阶线性差分方程。 | None
+   F: a_{n+1}=qa_n+P(n)\qquad P(n)\ \text{为多项式}
+   N: 印刷体两段；末段给出命名“一阶线性差分方程”。
+
+P96-01 [medium] S_n 的差分方程与错位相减 | 等比数列求和：S_{n+1}=S_n+a_{n+1}=S_n+a₁q^n（q≠1）；错位相减法：S_n=a₁+a₁q+…+a_n，qS_n=a₁q+a₁q²+…+q a_{n-1}+q a_n=a₂+a₃+…+a_n+q a_n；相减得 S_n-qS_n=a₁-q a_n=a₁-a₁q^n，故 S_n=a₁(1-q^n)/(1-q)。 | S_n=a₁(1-q^n)/(1-q)
+   F: S_{n+1}=S_n+a_{n+1}=S_n+a_1q^n\quad q\neq1
+   F: S_n=a_1+a_1q+\cdots+a_n
+   F: qS_n=a_1q+a_1q^2+\cdots+qa_{n-1}+qa_n=a_2+a_3+\cdots+a_n+qa_n
+   F: S_n-qS_n=a_1-qa_n=a_1-a_1q^n
+   F: S_n=a_1\dfrac{1-q^n}{1-q}
+   N: 手写；qS_n 展开为两行（第二行把各项改写成 a₂…），中间用省略号对齐表示错位。
+
+P96-02 [medium] 新差分方程的拆分 | 设新差分方程 a_{n+1}=a_n+tq^n（q≠1）：令 a_n=b_n+c_n（通解 + 特解），{b_{n+1}=b_n，c_{n+1}=c_n+tq^n}，则 b_{n+1}+c_{n+1}=b_n+c_n+tq^n，即 a_{n+1}=a_n+tq^n。 | None
+   F: a_{n+1}=a_n+tq^n\quad q\neq1\qquad a_n=b_n+c_n
+   F: \begin{cases}b_{n+1}=b_n\\[2pt] c_{n+1}=c_n+tq^n\end{cases}\ \Rightarrow\ b_{n+1}+c_{n+1}=b_n+c_n+tq^n
+   N: 手写；a_n 下方标“通解”“特解”。
+
+P96-03 [medium] 通解 | 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。 | b_n=b₁
+   F: b_{n+1}=b_n\ \Rightarrow\ b_n=b_1\quad b_1\ \text{为任意常数}
+   N: 手写；分栏书写。
+
+P96-04 [low] 特解待定（幂次方） | 特解 c_{n+1}=c_n+tq^n，设 c_n=cq^n 为幂次方；代入得 cq^{n+1}=c_n+tq^n=cq^n+tq^n，整理得 (c+t-cq)q^n=0（按代数应为 (cq-c+t)q^n）。 | None
+   F: c_{n+1}=c_n+tq^n\qquad c_n=cq^n
+   F: c_{n+1}=cq^{n+1}=c_n+tq^n=cq^n+tq^n
+   F: (c+t-cq)q^n=0
+   N: 手写；括号式原稿写作 (c+t-cq)q^n，按 cq^{n+1}-cq^n-tq^n 应为 (cq-c-t)q^n 的相反数，符号存疑，照录。
+
+P96-05 [medium] 定系数 | 对 ∀n 成立则有 c(1-q)+t=0，故 c=t/(q-1)；于是 c_n=(t/(q-1))q^n。 | c_n=(t/(q-1))q^n
+   F: c(1-q)+t=0\ \Rightarrow\ c=\dfrac{t}{q-1}
+   F: c_n=\dfrac{t}{q-1}q^n
+   N: 手写；c 的分式分母写作 q-1。
+
+P96-06 [medium] 合并与初始值 | a_n=b_n+c_n=(t/(q-1))q^n+b₁；代入初始值 n=1 得 a₁=(t/(q-1))q+b₁，即 b₁=a₁-(t/(q-1))q；故 a_n=t(q^n-q)/(q-1)+a₁。 | a_n=t(q^n-q)/(q-1)+a₁
+   F: a_n=b_n+c_n=\dfrac{t}{q-1}q^n+b_1
+   F: n=1:\quad a_1=\dfrac{t}{q-1}q+b_1\ \Rightarrow\ b_1=a_1-\dfrac{t}{q-1}q
+   F: a_n=\dfrac{t}{q-1}q^n+a_1-\dfrac{t}{q-1}q=t\dfrac{q^n-q}{q-1}+a_1
+   N: 手写；末行三步连等，最后写成 t(q^n-q)/(q-1)+a₁。
+
+P96-07 [medium] 特值检验 | 当 a₁=t 时，a_n=t(q^n-q)/(q-1)+t/(q-1)·(q-1)=t(q^n-1)/(q-1)。 | a_n=t(q^n-1)/(q-1)
+   F: a_1=t:\quad a_n=t\dfrac{q^n-q}{q-1}+\dfrac{t}{q-1}=\dfrac{q^n-1}{q-1}t
+   N: 手写；中间把 a₁=t 写成 t(q-1)/(q-1) 便于合并，末式即等比求和公式。
+
+P97-01 [medium] 拆分：通解 + 特解 | a_{n+1}=p a_n+t q^n，设 a_n=b_n+c_n，且 {b_{n+1}=p b_n, c_{n+1}=p c_n+t q^n}，则 b_{n+1}+c_{n+1}=p(b_n+c_n)+t q^n，即 a_{n+1}=p a_n+t q^n。 | None
+   F: a_{n+1}=p a_n+t q^n
+   F: a_n=b_n+c_n
+   F: \begin{cases}b_{n+1}=p b_n\\[2pt] c_{n+1}=p c_n+t q^n\end{cases}
+   F: b_{n+1}+c_{n+1}=p(b_n+c_n)+t q^n\ \Rightarrow\ a_{n+1}=p a_n+t q^n
+   N: 手写；右上角用双线大括号把两个分解式括在一起，箭头指向左侧原式。
+
+P97-02 [medium] 通解与特解 | 通解 b_{n+1}=p b_n，b_n=b p^n，b 为任意常数；特解 c_{n+1}=p c_n+t q^n。 | None
+   F: b_{n+1}=p b_n,\qquad b_n=b\,p^n\quad (b\ \text{为任意常数})
+   F: c_{n+1}=p c_n+t q^n
+   N: 手写；左侧竖排标注“通解”“特解”两行。b 与 6 字形接近，按上下文读作常数 b。
+
+P97-03 [medium] p≠q：设特解 | p≠q 时，设 c_n=C q^n 为幂次方；c_{n+1}=C q^{n+1}=p C q^n+t q^n=C p q^n+t q^n，得 (C(q-p)-t) q^n=0。 | None
+   F: p\neq q\ \text{时，设}\ c_n=C q^n\ \text{为幂次方}
+   F: c_{n+1}=C q^{n+1}=p C q^n+t q^n=C p q^n+t q^n
+   F: \bigl(C(q-p)-t\bigr)q^n=0
+   N: 手写；中间一步把 Cq^{n+1} 拆成 Cq^n·q 再与 pCq^n 合并。
+
+P97-04 [medium] p≠q：求 C | 对任意 n 成立则有 C(q-p)-t=0，C=t/(q-p)，故 c_n=(t/(q-p)) q^n。 | C=t/(q-p)，c_n=(t/(q-p))q^n
+   F: \text{对}\ \forall n\ \text{成立则有}\quad C(q-p)-t=0,\qquad C=\dfrac{t}{q-p}
+   F: c_n=\dfrac{t}{q-p}q^n
+   N: 手写；等号右侧单独写 C 的值，下一行写特解 c_n。
+
+P97-05 [medium] p≠q：合并并代初值 | a_n=b_n+c_n=(t/(q-p)) q^n+b_1；代入初始值 n=1 时 a_1=(t/(q-p))q+b_1，b_1=a_1-(q/(q-p))t；故 a_n=(t/(q-p))q^n+a_1-(q/(q-p))t=t(q^n-q)/(q-p)+a_1。 | a_n=t(q^n-q)/(q-p)+a_1
+   F: a_n=b_n+c_n=\dfrac{t}{q-p}q^n+b_1
+   F: \text{代入初始值}\ n=1\ \text{时：}\quad a_1=\dfrac{t}{q-p}q+b_1,\qquad b_1=a_1-\dfrac{q}{q-p}t
+   F: a_n=\dfrac{t}{q-p}q^n+a_1-\dfrac{q}{q-p}t=t\dfrac{q^n-q}{q-p}+a_1
+   N: 手写；中间一行末尾写“代入初始值 n=1 时”，两个结果并列。右下被页脚二维码贴上一点，末式右侧 a_1 仍可辨。
+
+P97-06 [medium] p=q：设特解 | p=q 时，设 c_n=C n q^n；c_{n+1}=C(n+1)q^{n+1}=p C n q^n+t q^n=C p n q^n+t q^n，得 (Cq-t) q^n=0。 | None
+   F: p=q\ \text{时，设}\ c_n=C n q^n
+   F: c_{n+1}=C(n+1)q^{n+1}=p C n q^n+t q^n=C p n q^n+t q^n
+   F: (Cq-t)q^n=0
+   N: 手写；本段与上段结构完全对称，字号略大。
+
+P97-07 [medium] p=q：求 C | 对任意 n 成立时有 Cq-t=0，C=t/q，故 c_n=(t/q) n q^n。 | C=t/q，c_n=(t/q)n q^n
+   F: \text{对}\ \forall n\ \text{成立时有}\quad Cq-t=0,\qquad C=\dfrac{t}{q}
+   F: c_n=\dfrac{t}{q}\,n q^n
+   N: 手写；C 的取值写在等式右端单独一行。
+
+P97-08 [medium] p=q：合并并代初值 | a_n=b_n+c_n=(t/q)n q^n+b_1；代入初始值 n=1 时 a_1=t+b_1，b_1=a_1-t；故 a_n=t n q^{n-1}+a_1-t。 | a_n=t n q^{n-1}+a_1-t
+   F: a_n=b_n+c_n=\dfrac{t}{q}\,n q^n+b_1
+   F: \text{代入初始值}\ n=1\ \text{时：}\quad a_1=t+b_1,\qquad b_1=a_1-t
+   F: a_n=t\,n q^{n-1}+a_1-t
+   N: 手写；末式 n q^n/q 化简成 n q^{n-1}，指数处笔画略挤。
+
+P97-09 [high] 页脚结论（印刷体） | 通过以上方法我们可以求解所有 a_{n+1}=p a_n+t q^n（P(n) 为多项式）的差分方程，这类差分方程叫做一阶线性差分方程。 | None
+   F: a_{n+1}=p a_n+t q^n\quad (P(n)\ \text{为多项式})
+   N: 页脚印刷体；括号内原文写作“P(n) 为多项式”，与前文的 t q^n 形式略有出入，照录。右下二维码未压到正文。
+
+P98-01 [medium] 方程形式 | 二阶线性差分方程：a_{n+2}+α a_{n+1}+β a_n=0。 | None
+   F: a_{n+2}+\alpha a_{n+1}+\beta a_n=0
+   N: 手写；标题“二阶线性差分方程”写在页首左侧，公式紧随其下。α、β 连笔，β 下伸部分较长。
+
+P98-02 [high] 梦言说（降阶思路） | 梦言说，所有的线性差分方程，都可以通过降阶得到一阶差分方程，二阶差分方程也可以使用待定系数法求解通项公式，但是一般考试不会考察过难内容，所以我们以常系数得二阶线性差分方程为例求解。 | None
+   N: 印刷体；原文“常系数得”写作“得”（应为“的”），照录。
+
+P98-03 [low] 降阶变换 | a_{n+2}+α a_{n+1}+β a_n=0 ⇒ a_{n+2}-p a_{n+1}=q(a_{n+1}-p a_n)，展开得 a_{n+2}+(p+q)a_{n+1}+pq a_{n+2}=0。 | None
+   F: a_{n+2}+\alpha a_{n+1}+\beta a_n=0\ \Rightarrow\ a_{n+2}-p a_{n+1}=q(a_{n+1}-p a_n)
+   F: a_{n+2}+(p+q)a_{n+1}+pq\,a_{n+2}=0
+   N: 手写；第二行末项原件下标写作 a_{n+2}（应为 a_n），且对照关系需为 -(p+q) 才自洽，此处按原件照录，疑为笔误。
+
+P98-04 [medium] 待定系数与特征根方程 | 对照得 {p+q=α, pq=β}；λ²+αλ+β=0 俗称特征根方程，是为了求解 p 和 q；λ=(-α±√(α²-4β))/2。 | λ=(-α±√(α²-4β))/2
+   F: \begin{cases}p+q=\alpha\\[2pt] pq=\beta\end{cases}
+   F: \lambda^2+\alpha\lambda+\beta=0\quad \text{俗称特征根方程，是为了求解}\ p\ \text{和}\ q
+   F: \lambda=\dfrac{-\alpha\pm\sqrt{\alpha^2-4\beta}}{2}
+   N: 手写；特征根公式分母 2 写在分数线下方中间，根号覆盖 α²-4β。
+
+P98-05 [medium] 解的形式 | 二阶线性差分方程降阶的过程中，我们发现一阶差分方程式成比例的等比数列方程，所以结果为幂次方；所以设二阶线性差分方程的解为 a_n=c_1 p^n+c_2 q^n，c_1、c_2 为常数。 | a_n=c_1p^n+c_2q^n
+   F: a_n=c_1p^n+c_2q^n\qquad c_1,c_2\ \text{为常数}
+   N: 印刷体说明 + 手写结论式；说明文字原写作“成比例的等比数列方程”，照录。
+
+P98-06 [medium] 代初值定常数 | 代入初始值：n=1 时 a_1=c_1p+c_2q，n=2 时 a_2=c_1p²+c_2q²；解得 c_1=(a_1q²-a_2q)/(pq²-p²q)，c_2=(a_2p-a_1p²)/(pq²-p²q)。 | c_1=(a_1q²-a_2q)/(pq²-p²q)，c_2=(a_2p-a_1p²)/(pq²-p²q)
+   F: \begin{cases}n=1\ \text{时}\quad a_1=c_1p+c_2q\\[2pt] n=2\ \text{时}\quad a_2=c_1p^2+c_2q^2\end{cases}
+   F: c_1=\dfrac{a_1q^2-a_2q}{pq^2-p^2q},\qquad c_2=\dfrac{a_2p-a_1p^2}{pq^2-p^2q}
+   N: 手写；两个 c 的表达式分列，分母相同。分母原件写作 pq²-p²q，字迹清楚。
+
+P98-07 [high] 线性与非线性的理论说明 | 不难发现上述所有差分方程都是线性的，或者说对于 a_n、a_{n+1}、a_{n+2} 都是一次的；所有的线性差分方程有一般性理论可以求解，如果各位接着学习数学，这类问题都可以使用常系数变易法解决。 | None
+   N: 印刷体；原文“a_n a_{n+1} a_{n+2} 都是一次的”，三个下标间无标点，照录并加顿号便于阅读。
+
+P98-08 [high] 非线性差分方程举例 | 除线性差分方程以外是非线性差分方程，例如 a_{n+1}=a_n²+1、a_{n+1}=a_n²-a_{n-2}、a_{n+1}=f(a_n)。 | None
+   F: a_{n+1}=a_n^2+1,\qquad a_{n+1}=a_n^2-a_{n-2},\qquad a_{n+1}=f(a_n)
+   N: 印刷体；第二个例子下标写作 n-2，与常规 n-1 不同，照录。
+
+P98-09 [high] 非线性的可解类型与备考说明 | 非线性差分方程基本都没有解析解，可解的非线性差分方程基本两种：第一种可以转化成线性差分方程，第二种是纯粹的构造性问题；类似问题可以构造出无数种非线性差分方程，但本质上就是猜解、总结，并没有一般性方法学习。高考并不考察。 | None
+   N: 印刷体；原文“基本两种，第一种……第二种，纯粹的”断句较松，照录。
+
+P99-01 [medium] 适用范围 | 非线性差分转线性差分：高中唯一需要掌握的非线性差分是 a_n a_{n+1}+p a_n+q a_{n+1}+m=0。 | None
+   F: a_n a_{n+1}+p a_n+q a_{n+1}+m=0
+   N: 标题手写 + 下一行说明手写；页首左对齐。
+
+P99-02 [medium] (p+q)²≠4m：化为比值递推 | (p+q)²≠4m 时，a_n a_{n+1}+p a_n+q a_{n+1}+m=0 转化为 (a_n+a)/(a_n+b)=k(a_{n+1}+a)/(a_{n+1}+b)。 | None
+   F: (p+q)^2\neq 4m\ \text{时}
+   F: a_n a_{n+1}+p a_n+q a_{n+1}+m=0\quad \text{转化为}\quad \dfrac{a_n+a}{a_n+b}=k\dfrac{a_{n+1}+a}{a_{n+1}+b}
+   N: 手写；条件 (p+q)²≠4m 写在行首括号内，右侧接“转化为”。
+
+P99-03 [medium] 待定系数法 | 待定系数法：(a_n-a)/(a_n-b)=k(a_{n-1}-a)/(a_{n-1}-b)。 | None
+   F: \text{待定系数法}\quad \dfrac{a_n-a}{a_n-b}=k\dfrac{a_{n-1}-a}{a_{n-1}-b}
+   N: 手写；注意由 n 型改写为 n-1 型后再交叉相乘，与上一式的下标不同。
+
+P99-04 [medium] 交叉相乘与整理 | a_n a_{n-1}-b a_n-a a_{n-1}+ab=k a_n a_{n-1}-k a a_n-k b a_{n-1}+k ab；整理得 (1-k)a_n a_{n-1}+(ka-b)a_n+(kb-a)a_{n-1}+(1-k)ab=0。 | None
+   F: a_n a_{n-1}-b a_n-a a_{n-1}+ab=k a_n a_{n-1}-k a a_n-k b a_{n-1}+k ab
+   F: (1-k)a_n a_{n-1}+(ka-b)a_n+(kb-a)a_{n-1}+(1-k)ab=0
+   N: 手写；第一行左右各四项，项数多、字距紧。
+
+P99-05 [medium] 归一化与系数对应 | 两边同除 (1-k) 得 a_n a_{n-1}+((ka-b)/(1-k))a_n+((kb-a)/(1-k))a_{n-1}+ab=0；与原式对照得 (ka-b)/(1-k)=p，(kb-a)/(1-k)=q，ab=m。 | None
+   F: a_n a_{n-1}+\dfrac{ka-b}{1-k}a_n+\dfrac{kb-a}{1-k}a_{n-1}+ab=0
+   F: \begin{cases}\dfrac{ka-b}{1-k}=p\\[6pt] \dfrac{kb-a}{1-k}=q\end{cases}\qquad ab=m
+   N: 手写；左侧大括号括两个分式，右边单独写 ab=m。
+
+P99-06 [medium] 和与积的关系 | p+q=(ka-b)/(1-k)+(kb-a)/(1-k)=-(a+b)，故 {a+b=-(p+q), ab=m}。 | {a+b=-(p+q), ab=m}
+   F: p+q=\dfrac{ka-b}{1-k}+\dfrac{kb-a}{1-k}=-(a+b)
+   F: \begin{cases}a+b=-(p+q)\\[2pt] ab=m\end{cases}
+   N: 手写；等式右端“-(a+b)”外有圈注，下一行用大括号写成方程组。
+
+P99-07 [medium] 特征根方程 | 特征根方程 λ²+(p+q)λ+m=0，特征根为了求出 a 和 b 的值；(p+q)²≠4m 即 Δ≠0 时，λ=(-(p+q)±√((p+q)²-4m))/2。 | λ=(-(p+q)±√((p+q)²-4m))/2
+   F: \lambda^2+(p+q)\lambda+m=0
+   F: \Delta\neq 0\ (\text{即}\ (p+q)^2\neq 4m)\ \text{时}\quad \lambda=\dfrac{-(p+q)\pm\sqrt{(p+q)^2-4m}}{2}
+   N: 手写；根号内写作 (p+q)²-4m，下划长横贯穿整个分式。
+
+P99-08 [medium] 求 k | 由 p/q=(ka-b)/(kb-a)，两边乘 (kb-a) 得 (p/q)(kb-a)=ka-b，即 ((p/q)b-a)k=(p/q)a-b，故 k=((p/q)a-b)/((p/q)b-a)=(pa-qb)/(pb-qa)。 | k=(pa-qb)/(pb-qa)
+   F: \dfrac{p}{q}=\dfrac{ka-b}{kb-a}
+   F: \dfrac{p}{q}(kb-a)=ka-b\qquad \left(\dfrac{p}{q}b-a\right)k=\dfrac{p}{q}a-b
+   F: k=\dfrac{\dfrac{p}{q}a-b}{\dfrac{p}{q}b-a}=\dfrac{pa-qb}{pb-qa}
+   N: 手写；三层分式处字迹密，p/q 的 q 与 9 形近，按上下文读作 q。末行被页脚二维码贴近但未遮挡。
+
+P100-01 [medium] (p+q)²=4m：化为倒数等差 | (p+q)²=4m 时，转化为 1/(a_n+a)=1/(a_{n+1}+a)+d。 | None
+   F: (p+q)^2=4m\ \text{时}
+   F: \dfrac{1}{a_n+a}=\dfrac{1}{a_{n+1}+a}+d
+   N: 手写；本页页首承接前页，未重复写原方程，只写条件与转化式。
+
+P100-02 [medium] 待定系数法 | 待定系数法：1/(a_n-a)=1/(a_{n-1}-a)+d。 | None
+   F: \text{待定系数法}\quad \dfrac{1}{a_n-a}=\dfrac{1}{a_{n-1}-a}+d
+   N: 手写；与 P99-03 同样先改下标为 n-1 再交叉相乘。
+
+P100-03 [medium] 去分母 | 交叉相乘：a_{n+1}-a=a_n-a+d(a_n-a)(a_{n+1}-a)。 | None
+   F: a_{n+1}-a=a_n-a+d(a_n-a)(a_{n+1}-a)
+   N: 手写；已放大复核（4.5×），下标 a_{n+1} 与 a_n 清楚，d 后的两个括号相连。
+
+P100-04 [medium] 展开整理 | 展开得 d a_n a_{n+1}-d a a_n-d a a_{n+1}+d a²+a_n-a_{n+1}=0。 | None
+   F: d\,a_n a_{n+1}-d a\,a_n-d a\,a_{n+1}+d a^2+a_n-a_{n+1}=0
+   N: 手写；已放大复核，五项依次为 da_na_{n+1}、-daa_n、-daa_{n+1}、+da²、+a_n、-a_{n+1}（共六项），末两项与前式移项对应。
+
+P100-05 [medium] 归一化对照与特征根 | 两边同除 d 与原式对照得-(a-1/d)=p，-(a+1/d)=q，a²=m；故 p+q=-2a，p-q=2/d，即 {2a=-(p+q), a²=m}。 | {2a=-(p+q), a²=m}，d=2/(p-q)
+   F: -\left(a-\dfrac{1}{d}\right)=p,\qquad -\left(a+\dfrac{1}{d}\right)=q,\qquad a^2=m
+   F: p+q=-2a,\qquad p-q=\dfrac{2}{d}
+   F: \begin{cases}2a=-(p+q)\\[2pt] a^2=m\end{cases}
+   N: 手写；三组结果自上而下排列，最后用大括号写方程组。
+
+P100-06 [medium] 重根与 d 的值 | 此时特征方程 Δ=0，λ=-(p+q)/2，且 d=2/(p-q)。 | λ=-(p+q)/2，d=2/(p-q)
+   F: \Delta=0\ \text{时}\quad \lambda=-\dfrac{p+q}{2},\qquad d=\dfrac{2}{p-q}
+   N: 手写；λ 与 d 写在同一行左右并列，中间用逗号隔开。
+
+P100-07 [medium] 页末附注 | 非线性数列的一般性分析方法详见 140 体系课程，需要使用到函数分析、迭代、稳定性分析；对于 a_{n+1}=f(a_n) 型，数列不等式可以先求数列方程等式，再进行放缩。 | None
+   F: a_{n+1}=f(a_n)
+   N: 手写小字，位于页面下部空白处；原文“在进行放缩”写作“在进行”，照录并保留原措辞。
+
+P101-01 [high] 页首说明（印刷体） | 常微分（超纲内容，平时考试偶尔出现所谓函数构造问题，但是高考不考察）。 | None
+   N: 页首印刷体小字，居中。
+
+P101-02 [medium] f'(x)=f(x) 的分离变量解法 | f'(x)=f(x)，即 dy/dx=y，dy/y=dx，d ln y=dx，ln y=x+C，故 y=Ce^x，f(x)e^{-x}=C。 | y=Ce^x，即 f(x)e^{-x}=C
+   F: f'(x)=f(x)\qquad f(x)=Ce^x
+   F: \dfrac{dy}{dx}=y
+   F: \dfrac{dy}{y}=dx
+   F: d\ln y=dx
+   F: \ln y=x+C
+   F: y=Ce^x
+   F: f(x)e^{-x}=C
+   N: 手写；左栏自上而下竖排推导链，最上方一行并写“f(x)=f(x)  f(x)=Ce^x”作为纲目。
+
+P101-03 [medium] f'(x)+kf(x)=0 的分离变量解法 | f'(x)+kf(x)=0，f'(x)=-kf(x)，dy/dx=-ky，(1/y)dy=-k dx，d ln y=dy/y，d ln y=-k dx，ln y=-kx+C，故 y=Ce^{-kx}，f(x)e^{kx}=C。 | y=Ce^{-kx}，即 f(x)e^{kx}=C
+   F: f'(x)+kf(x)=0
+   F: f'(x)=-kf(x)
+   F: \dfrac{dy}{dx}=-ky
+   F: \dfrac{1}{y}\,dy=-k\,dx
+   F: d\ln y=\dfrac{dy}{y}
+   F: d\ln y=-k\,dx
+   F: \ln y=-kx+C
+   F: y=Ce^{-kx}
+   F: f(x)e^{kx}=C
+   N: 手写；其中“d ln y=1/y”一行分子似写作“1”，按推导脉络（应为 dy/y）判读并照录为 dy/y，此处存疑。
+
+P101-04 [medium] f'(x)-f(x)>0：不等式转等式 | f'(x)-f(x)>0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))>0，F(x)↑。 | F(x)=f(x)e^{-x}，F'(x)>0，F 递增
+   F: f'(x)-f(x)>0
+   F: \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C
+   F: \text{构造函数}\quad F(x)=f(x)e^{-x}
+   F: F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)>0\qquad F(x)\uparrow
+   N: 手写；右栏分四块，此为其一。末箭头写作 ↑ 表示单调递增。
+
+P101-05 [medium] f'(x)-f(x)<0：不等式转等式 | f'(x)-f(x)<0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))<0，F(x)↓。 | F(x)=f(x)e^{-x}，F'(x)<0，F 递减
+   F: f'(x)-f(x)<0
+   F: \text{不等式转等式}\quad f'(x)-f(x)=0\ \text{解得}\ f(x)e^{-x}=C
+   F: \text{构造函数}\quad F(x)=f(x)e^{-x}
+   F: F'(x)=e^{-x}\bigl(f'(x)-f(x)\bigr)<0\qquad F(x)\downarrow
+   N: 手写；与上一块结构相同，仅不等号与箭头方向相反。
+
+P101-06 [medium] f'(x)+kf(x)>0：不等式转等式 | f'(x)+kf(x)>0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))>0，F(x)↑。 | F(x)=f(x)e^{kx}，F'(x)>0，F 递增
+   F: f'(x)+kf(x)>0
+   F: \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C
+   F: \text{构造函数}\quad F(x)=f(x)e^{kx}
+   F: F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)>0\qquad F(x)\uparrow
+   N: 手写；右栏第三块，指数由 -x 变为 kx。
+
+P101-07 [medium] f'(x)+kf(x)<0：不等式转等式 | f'(x)+kf(x)<0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))<0，F(x)↓。 | F(x)=f(x)e^{kx}，F'(x)<0，F 递减
+   F: f'(x)+kf(x)<0
+   F: \text{不等式转等式}\quad f'(x)+kf(x)=0\ \text{解得}\ f(x)e^{kx}=C
+   F: \text{构造函数}\quad F(x)=f(x)e^{kx}
+   F: F'(x)=e^{kx}\bigl(f'(x)+kf(x)\bigr)<0\qquad F(x)\downarrow
+   N: 手写；右栏第四块，位于页面最下，右端与页脚二维码相邻但未被遮挡。
+
+P102-01 [medium] f'(x)=ax²+bx+c 的积分求 f | f'(x)=ax²+bx+c，dy/dx=ax²+bx+c，dy=(ax²+bx+c)dx，故 y=(1/3)ax³+(1/2)bx²+cx+C'，即 f(x)-(1/3)ax³-(1/2)bx²-cx=C'。 | f(x)-(1/3)ax³-(1/2)bx²-cx=C'
+   F: f'(x)=ax^2+bx+c
+   F: \dfrac{dy}{dx}=ax^2+bx+c
+   F: dy=(ax^2+bx+c)\,dx
+   F: y=\dfrac{1}{3}ax^3+\dfrac{1}{2}bx^2+cx+C'
+   F: f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx=C'
+   N: 手写；左栏竖排推导链，最上方一行并写“f(x)=ax²+bx+c”作为纲目。常数写作 C'。
+
+P102-02 [medium] f'(x)>ax²+bx+c：不等式转等式 | f'(x)>ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构造函数 F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)=f'(x)-(ax²+bx+c)>0，F(x)↑。 | F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)>0，F 递增
+   F: f'(x)>ax^2+bx+c
+   F: \text{不等式转等式}\quad f'(x)=ax^2+bx+c\ \text{解得}\ f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx=C'
+   F: \text{构造函数}\quad F(x)=f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx
+   F: F'(x)=f'(x)-(ax^2+bx+c)>0\qquad F(x)\uparrow
+   N: 手写；右栏第一块，三项依次缩进书写。
+
+P102-03 [medium] f'(x)<ax²+bx+c：不等式转等式 | f'(x)<ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构造函数 F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)=f'(x)-(ax²+bx+c)<0，F(x)↓。 | F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)<0，F 递减
+   F: f'(x)<ax^2+bx+c
+   F: \text{不等式转等式}\quad f'(x)=ax^2+bx+c\ \text{解得}\ f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx=C'
+   F: \text{构造函数}\quad F(x)=f(x)-\dfrac{1}{3}ax^3-\dfrac{1}{2}bx^2-cx
+   F: F'(x)=f'(x)-(ax^2+bx+c)<0\qquad F(x)\downarrow
+   N: 手写；右栏第二块，与上一块仅不等号与箭头方向相反。
+
+P102-04 [medium] x f'(x)+f(x)=0 的解法 | x f'(x)+f(x)=0，x f'(x)=-f(x)，x dy/dx=-y，-dy/y=dx/x，-ln y=ln x+C，故 ln(xy)=C，x f(x)=C。 | x f(x)=C，即 ln(xy)=C
+   F: x f'(x)+f(x)=0
+   F: x f'(x)=-f(x)
+   F: x\dfrac{dy}{dx}=-y
+   F: -\dfrac{dy}{y}=\dfrac{dx}{x}
+   F: -\ln y=\ln x+C
+   F: \ln(xy)=C
+   F: x f(x)=C
+   N: 手写；左栏下段竖排。原件“ln(xy)=C”处括号写得极淡、似 ln^xy，按前式合并对数判读；末行 x f(x)=C 为最终形式。
+
+P102-05 [medium] x f'(x)+f(x)>0：不等式转等式 | x f'(x)+f(x)>0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x)=x f'(x)+f(x)>0，F(x)↑。 | F(x)=x f(x)，F'(x)>0，F 递增
+   F: x f'(x)+f(x)>0
+   F: \text{不等式转等式}\quad x f'(x)+f(x)=0\ \text{解得}\ x f(x)=C
+   F: \text{构造函数}\quad F(x)=x f(x)
+   F: F'(x)=x f'(x)+f(x)>0\qquad F(x)\uparrow
+   N: 手写；右栏下半第一块，F 的写法与 f 形近，按“构造函数”上下文区分。
+
+P102-06 [medium] x f'(x)+f(x)<0：不等式转等式 | x f'(x)+f(x)<0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x)=x f'(x)+f(x)<0，F(x)↓。 | F(x)=x f(x)，F'(x)<0，F 递减
+   F: x f'(x)+f(x)<0
+   F: \text{不等式转等式}\quad x f'(x)+f(x)=0\ \text{解得}\ x f(x)=C
+   F: \text{构造函数}\quad F(x)=x f(x)
+   F: F'(x)=x f'(x)+f(x)<0\qquad F(x)\downarrow
+   N: 手写；位于页面右下，紧邻页脚二维码，末箭头与二维码边框相交但仍可辨。
+

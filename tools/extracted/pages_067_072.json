@@ -1,0 +1,785 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "generated_at": "2026-11-11",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：原图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 6,
+    "numbered_exercises": 3,
+    "knowledge_items": 33,
+    "formulas": 69,
+    "confidence": {
+      "high": 4,
+      "medium": 24,
+      "low": 5
+    }
+  },
+  "pages": [
+    {
+      "page": 67,
+      "type": "content",
+      "header": "超越函数（不能转化成多项式函数和初等函数的函数）",
+      "title": "超越函数 分块叠加作图",
+      "text_blocks": [
+        "在高中超越函数超越方程，一般由以下三个部分构成，偶尔加入ab参量，一般ab参量是一次的高次的参量必然有巧合结构可解，因为在高中我们分析二元二次的一般函数方程为超纲内容分析一般的二元函数方程，乃至更难的二元超越方程，都属于严重超纲内容。"
+      ],
+      "items": [
+        {
+          "page": 67,
+          "index": "P67-01",
+          "section": "超越函数作图 > 三个构成部分（复述）",
+          "stem": "高中超越函数一般由三个部分构成（乘除组合、基本超越函数、幂函数组合）",
+          "formulas": [
+            {
+              "latex": "y=\\left[xe^x,\\ \\dfrac{e^x}{x},\\ x\\ln x,\\ \\dfrac{\\ln x}{x}\\right]+\\left[e^x,\\ \\ln x,\\ \\sin x,\\ \\cos x,\\ \\tan x\\right]+\\left[x^2\\times\\dfrac1x\\right]",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "与第 60、66 页同一图示的第三次复述，用于引出本页的“分块叠加”作图法；三个方框下标 a、b、c。",
+          "confidence": "medium"
+        },
+        {
+          "page": 67,
+          "index": "P67-02",
+          "section": "超越函数作图 > 例 y=xe^x+e^x-x+1/x",
+          "stem": "y=xe^x+e^x-x+1/x 在 x→-∞ 时逐项比较，主导项为 -x",
+          "formulas": [
+            {
+              "latex": "y=xe^x+e^x-x+\\dfrac1x",
+              "display": true
+            },
+            {
+              "latex": "x\\to-\\infty:\\ xe^x=-\\infty e^{-\\infty}\\to-0,\\quad e^x=e^{-\\infty}\\to+0,\\quad -x\\to+\\infty,\\quad \\dfrac1x\\to+0",
+              "display": true
+            },
+            {
+              "latex": "\\Rightarrow y\\sim -x\\ \\text{（斜渐近线）}",
+              "display": true
+            }
+          ],
+          "answer": "x→-∞ 时 y～-x",
+          "answer_kind": "提示",
+          "notes": "手写四列逐项分析，横向排列“x→-∞”“-∞e^{-∞}→-0”“e^{-∞}→+0”“-x→+∞”“+1/x→+0”，页边注“y=-x”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 67,
+          "index": "P67-03",
+          "section": "超越函数作图 > 分块叠加",
+          "stem": "把 y 拆成 (x+1)e^x、-x、1/x 三块分别作图，再叠加成整体图像",
+          "formulas": [
+            {
+              "latex": "f(x)=(x+1)e^x-x+\\dfrac1x",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写三幅小图：e^x(x+1)、-x、1/x，右侧为叠加后的整体曲线；“分块叠加”为小标题。",
+          "confidence": "medium"
+        },
+        {
+          "page": 67,
+          "index": "P67-04",
+          "section": "超越函数作图 > 导数与符号分析",
+          "stem": "求 f'(x)，并按 x<0、0<x<x₁、x>x₁ 判号",
+          "formulas": [
+            {
+              "latex": "f'(x)=(x+2)e^x-1-\\dfrac{1}{x^2}",
+              "display": true
+            },
+            {
+              "latex": "x<0:\\ -\\dfrac{1}{x^2}<0,\\ (x+1)e^x+1<0\\Rightarrow f'(x)<0",
+              "display": true
+            },
+            {
+              "latex": "x\\in(0,x_1):\\ f'(x)<0;\\qquad x\\in(x_1,+\\infty):\\ f'(x)>0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；x<0 一行的辅助不等式“(x+1)e^x+1<0”与 f'(x) 的 (x+2)e^x 不完全对应，疑为估号时的粗略写法，照录存疑。",
+          "confidence": "medium"
+        },
+        {
+          "page": 67,
+          "index": "P67-05",
+          "section": "超越函数作图 > 导数三步列表",
+          "stem": "导数三步：求 f'(x)=0 得 x₁；按 (-∞,0)、(0,x₁)、(x₁,+∞) 分区间；定符号 - - 0 +",
+          "formulas": [
+            {
+              "latex": "f'(x)=0\\Rightarrow x=x_1",
+              "display": true
+            },
+            {
+              "latex": "\\text{分区间：}(-\\infty,0),\\ (0,x_1),\\ (x_1,+\\infty)",
+              "display": true
+            },
+            {
+              "latex": "\\text{符号：}-\\quad -\\quad 0\\quad +",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写编号“1. 2. 3.”；x=0 为间断点，故区间在 0 处断开。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页用“分块叠加”法完整作 y=xe^x+e^x-x+1/x 的图像，并给出导数分区间与符号。"
+    },
+    {
+      "page": 68,
+      "type": "content",
+      "header": "超越函数（不能转化成多项式函数和初等函数的函数）",
+      "title": "超越函数作图：xlnx-lnx+x",
+      "text_blocks": [
+        "f(x)=xlnx-lnx+x\n分块叠加"
+      ],
+      "items": [
+        {
+          "page": 68,
+          "index": "P68-01",
+          "section": "超越函数作图 > f(x)=xlnx-lnx+x 的导数",
+          "stem": "f(x)=xlnx-lnx+x，求导得 f'(x)=lnx-1/x+2",
+          "formulas": [
+            {
+              "latex": "f(x)=x\\ln x-\\ln x+x",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=\\ln x+1-\\dfrac1x+1=\\ln x-\\dfrac1x+2=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；中间项为 -lnx（笔画末端上挑，易误读为 -ln²x），由 f'(x) 与下一行 f'' 的写法可确认。",
+          "confidence": "medium"
+        },
+        {
+          "page": 68,
+          "index": "P68-02",
+          "section": "超越函数作图 > 二阶导与单调表",
+          "stem": "f''(x)=1/x+1/x²>0，故 f' 单调递增；f'(x₀)=0 后分区间列单调表",
+          "formulas": [
+            {
+              "latex": "f''(x)=\\dfrac1x+\\dfrac{1}{x^2}>0\\Rightarrow f'(x)\\ \\text{单调递增}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{array}{c|ccc} x & (0,x_0) & x_0 & (x_0,+\\infty)\\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{极小} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；表格用方框圈出，三行两区间；右侧另有一幅“分块叠加”的示意图。",
+          "confidence": "medium"
+        },
+        {
+          "page": 68,
+          "index": "P68-03",
+          "section": "超越函数作图 > 两端极限",
+          "stem": "x→0 与 x→+∞ 时 f(x) 的极限",
+          "formulas": [
+            {
+              "latex": "x\\to0:\\ x\\ln x\\to0,\\ -\\ln x\\to+\\infty\\Rightarrow f(x)\\to+\\infty",
+              "display": true
+            },
+            {
+              "latex": "x\\to+\\infty:\\ (x-1)\\ln x\\to+\\infty\\Rightarrow f(x)\\to+\\infty",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；x→0 一行把“xlnx→0”与“-lnx→+∞”并列，箭头指向 +∞；x→+∞ 一行把 f 整理为 (x-1)lnx+x，写作“(x-1)ln²x→+∞+∞”，指数 2 疑为笔误。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页以 f(x)=xlnx-lnx+x 为例，演示“求导—二阶导定 f' 单调—表格—两端极限”的完整作图流程。"
+    },
+    {
+      "page": 69,
+      "type": "content",
+      "header": null,
+      "title": "二分法求超越方程的解",
+      "text_blocks": [
+        "{y₀=f(x₀), y₀已知, 求x₀, x₀=f⁻¹(y₀)} 二方法\n{y₀=f(x₀), x₀已知, 求y₀, y₀=f(x₀)} 多项式拟合"
+      ],
+      "items": [
+        {
+          "page": 69,
+          "index": "P69-01",
+          "section": "二分法 > 两条路径",
+          "stem": "数值逼近两条路径：已知 y₀ 求 x₀（解方程）、已知 x₀ 求 y₀（多项式拟合）",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}y_0=f(x_0),\\ y_0\\ \\text{已知},\\ \\text{求}\\ x_0,\\ x_0=f^{-1}(y_0)\\end{cases}\\quad\\text{二方法}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}y_0=f(x_0),\\ x_0\\ \\text{已知},\\ \\text{求}\\ y_0,\\ y_0=f(x_0)\\end{cases}\\quad\\text{多项式拟合}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；两组大括号并列，右侧分别注“二方法”“多项式拟合”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 69,
+          "index": "P69-02",
+          "section": "二分法 > 待解的超越方程",
+          "stem": "由 f'(x₀)=0 得超越方程 lnx₀-1/x₀+2=0，再求 f(x₀)=x₀lnx₀-lnx₀+x₀>0",
+          "formulas": [
+            {
+              "latex": "\\ln x_0-\\dfrac{1}{x_0}+2=0\\quad\\text{（超越方程）}",
+              "display": true
+            },
+            {
+              "latex": "f(x_0)=x_0\\ln x_0-\\ln x_0+x_0\\quad\\text{（超越函数）}>0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；两式右侧分别注“超越方程 x₀→二方法”“超越函数 >0”，表示前者用二分法、后者用多项式拟合。",
+          "confidence": "medium"
+        },
+        {
+          "page": 69,
+          "index": "P69-03",
+          "section": "二分法 > 试值定号",
+          "stem": "分别代入 x=1 与 x=1/2，判断 g(x)=lnx-1/x+2 的符号",
+          "formulas": [
+            {
+              "latex": "x=1:\\ \\ln1-\\dfrac11+2=0-1+2=1>0",
+              "display": true
+            },
+            {
+              "latex": "x=\\dfrac12:\\ \\ln\\dfrac12-2+2=-\\ln2<0",
+              "display": true
+            }
+          ],
+          "answer": "零点在 (1/2, 1) 内",
+          "answer_kind": "提示",
+          "notes": "手写；x=1 一行中间项写作“-1”，即 -1/x；x=1/2 一行末步化简为 -ln2。",
+          "confidence": "medium"
+        },
+        {
+          "page": 69,
+          "index": "P69-04",
+          "section": "二分法 > 取中点",
+          "stem": "取区间中点 x=(1+1/2)/2=3/4，继续缩小区间",
+          "formulas": [
+            {
+              "latex": "x=\\dfrac{1+\\frac12}{2}=\\dfrac34",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧配一幅“曲线与 x 轴交点、中心对称”的示意图，箭头指向交点。",
+          "confidence": "medium"
+        },
+        {
+          "page": 69,
+          "index": "P69-05",
+          "section": "二分法 > f(x₀) 的化简",
+          "stem": "利用 lnx₀=1/x₀-2 把 f(x₀) 化为 3-1/x₀-x₀",
+          "formulas": [
+            {
+              "latex": "f(x_0)=(x_0-1)\\ln x_0+x_0=(x_0-1)\\left(\\dfrac{1}{x_0}-2\\right)+x_0",
+              "display": true
+            },
+            {
+              "latex": "=1-2x_0-\\dfrac{1}{x_0}+2+x_0=3-\\dfrac{1}{x_0}-x_0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；由 lnx₀=1/x₀-2 代入，展开后合并同类项。",
+          "confidence": "medium"
+        },
+        {
+          "page": 69,
+          "index": "P69-06",
+          "section": "二分法 > 端点取值与结论",
+          "stem": "算 f(1/2) 与 f(1)，说明 f(x₀)>0",
+          "formulas": [
+            {
+              "latex": "f\\left(\\dfrac12\\right)=3-2-\\dfrac12=\\dfrac12",
+              "display": true
+            },
+            {
+              "latex": "f(1)=3-1-1=1>0\\Rightarrow f(x_0)>0",
+              "display": true
+            }
+          ],
+          "answer": "f(x₀)>0",
+          "answer_kind": "答案",
+          "notes": "手写；两行代入值上下并列，末行箭头指向结论 f(x₀)>0。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把第 68 页的驻点方程用二分法试值（1、1/2、3/4），再把驻点代回原函数并用 lnx₀=1/x₀-2 化简。"
+    },
+    {
+      "page": 70,
+      "type": "content",
+      "header": null,
+      "title": "二分法与多项式拟合（含参数版）",
+      "text_blocks": [
+        "f(x)=xlnx-lnx+1/x"
+      ],
+      "items": [
+        {
+          "page": 70,
+          "index": "P70-01",
+          "section": "二分法（续） > 函数与导数",
+          "stem": "f(x)=xlnx-lnx+1/x，求 f'(x)=lnx+1-1/x-1/x²",
+          "formulas": [
+            {
+              "latex": "f(x)=x\\ln x-\\ln x+\\dfrac1x",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=\\ln x+1-\\dfrac1x-\\dfrac{1}{x^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；页眉无标题，紧接第 69 页的另一支函数。",
+          "confidence": "medium"
+        },
+        {
+          "page": 70,
+          "index": "P70-02",
+          "section": "二分法（续） > 二阶导与单调表",
+          "stem": "f''(x)=1/x+1/x²+2/x³>0，f'(x)=0 得 x₀，列表判单调",
+          "formulas": [
+            {
+              "latex": "f''(x)=\\dfrac1x+\\dfrac{1}{x^2}+\\dfrac{2}{x^3}>0\\Rightarrow f'(x)\\ \\text{单调递增}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{array}{c|ccc} x & (0,x_0) & x_0 & (x_0,+\\infty)\\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{极值} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；表格中极值一格写“极值”并加圈，未分极大/极小，按 f' 由负变正应为极小。",
+          "confidence": "medium"
+        },
+        {
+          "page": 70,
+          "index": "P70-03",
+          "section": "二分法（续） > 驻点方程与两条路线",
+          "stem": "f'(x₀)=0 得 lnx₀+1-1/x₀-1/x₀²=0，用二分法；f(x₀) 用多项式拟合求值",
+          "formulas": [
+            {
+              "latex": "f'(x_0)=0:\\quad \\ln x_0+1-\\dfrac{1}{x_0}-\\dfrac{1}{x_0^2}=0",
+              "display": true
+            },
+            {
+              "latex": "f(x_0)=x_0\\ln x_0-\\ln x_0+\\dfrac{1}{x_0}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；绿笔在方程右侧注“数值逼近（下划线）零点定理-二分法”，在 f(x₀) 右侧注“数值求解 多项式拟合”；另配一幅标 (2,□)、(1,-1) 的曲线草图。",
+          "confidence": "medium"
+        },
+        {
+          "page": 70,
+          "index": "P70-04",
+          "section": "二分法（续） > f(x₀) 化简与符号",
+          "stem": "用 lnx₀=1/x₀+1/x₀²-1 把 f(x₀) 化简，并判断 f(x₀)>0",
+          "formulas": [
+            {
+              "latex": "f(x_0)=(x_0-1)\\ln x_0+\\dfrac{1}{x_0}=(x_0-1)\\left(\\dfrac{1}{x_0^2}+\\dfrac{1}{x_0}-1\\right)+\\dfrac{1}{x_0}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{1}{x_0}+1-x_0-\\dfrac{1}{x_0^2}-\\dfrac{1}{x_0}+1+\\dfrac{1}{x_0}",
+              "display": true
+            },
+            {
+              "latex": "=-\\dfrac{1}{x_0^2}+\\dfrac{1}{x_0}-x_0+1=\\Box>0",
+              "display": true
+            }
+          ],
+          "answer": "f(x₀)>0",
+          "answer_kind": "答案",
+          "notes": "手写；按前一式展开应为 2-x₀-1/x₀²+1/x₀，末行常数项写作 1（疑漏 1），照录存疑；末行右侧红笔写“命题人”，方框为原文留白。",
+          "confidence": "low"
+        },
+        {
+          "page": 70,
+          "index": "P70-05",
+          "section": "二分法（续） > 试值锁区间",
+          "stem": "分别代入 x₀=1、3/2、2，由 f' 的符号锁定 x₀∈(1,2)",
+          "formulas": [
+            {
+              "latex": "x_0=1:\\ f'(x_0)=0+1-1-1=-1",
+              "display": true
+            },
+            {
+              "latex": "x_0=\\dfrac32:\\ f'(x_0)=\\ln\\dfrac32+1-\\dfrac23-\\dfrac49>0",
+              "display": true
+            },
+            {
+              "latex": "x_0=2:\\ f'(x_0)=\\ln2+1-\\dfrac12-\\dfrac14>0",
+              "display": true
+            }
+          ],
+          "answer": "x₀∈(1,2)",
+          "answer_kind": "答案",
+          "notes": "手写；三行值左侧用大括号括起，右侧写“x₀∈(1,2)”“x₀∈( )”；红笔另注“巧合 x₀=1/2”，所指不明，标 low。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把“二分法求驻点 + 多项式拟合求函数值”两条线并排演示，并再次用代数化简证明 f(x₀)>0。"
+    },
+    {
+      "page": 71,
+      "type": "exercise",
+      "header": "二元函数分析",
+      "title": "二元函数分析 不等式",
+      "text_blocks": [
+        "二元函数分析\n不等式\n默写均值不等式、柯西不等式，\n会二元函数分析的同学，从二元函数的角度分析不等式\n通过一元二次函数分析一下问题",
+        "9.若a>0，b>0，且2a+b=1，则下列说法正确的是（BCD）\nA. ab有最大值1/4\nB. √(2a)+√b有最大值√2\nC. 1/a+2/b有最小值4\nD. a²+b²有最小值1/3"
+      ],
+      "items": [
+        {
+          "page": 71,
+          "index": "P71-01",
+          "section": "二元函数分析 > 章节导语",
+          "stem": "二元函数分析、不等式：默写均值不等式、柯西不等式；从二元函数的角度分析不等式",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首印刷体四行；“通过一元二次函数分析一下问题”为过渡句。",
+          "confidence": "high"
+        },
+        {
+          "page": 71,
+          "index": "P71-02",
+          "section": "二元函数分析 > 第 9 题",
+          "stem": "9.若a>0，b>0，且2a+b=1，则下列说法正确的是（BCD）A. ab有最大值1/4　B. √(2a)+√b有最大值√2　C. 1/a+2/b有最小值4　D. a²+b²有最小值1/3",
+          "formulas": [
+            {
+              "latex": "a>0,\\ b>0,\\quad 2a+b=1",
+              "display": true
+            },
+            {
+              "latex": "ab\\le\\dfrac14,\\quad \\sqrt{2a}+\\sqrt b\\le\\sqrt2,\\quad \\dfrac1a+\\dfrac2b\\ge4,\\quad a^2+b^2\\ge\\dfrac13",
+              "display": true
+            }
+          ],
+          "answer": "BCD（红笔标注）",
+          "answer_kind": "答案",
+          "notes": "印刷题，选项 A–D 两列排布；题号后红笔写“BCD”。公式栏四式为四个选项的结论摘录，非页面推导。",
+          "confidence": "high"
+        },
+        {
+          "page": 71,
+          "index": "P71-03",
+          "section": "二元函数分析 > 三列表",
+          "stem": "设未知数 a、b，条件 2a+b=1，四个目标函数 ab、√(2a)+√b、1/a+2/b、a²+b²",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{c|c|c} \\text{未知数} & \\text{方程} & \\text{目标函数}\\\\ \\hline a,\\ b & 2a+b=1 & ab,\\ \\sqrt{2a}+\\sqrt b,\\ \\dfrac1a+\\dfrac2b,\\ a^2+b^2 \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写三列；“数”字潦草，按上下文判为“未知数”；表右侧竖排“求导 单/双函数”“不等式 ------”“二元函数数形结合 几何 换元”三条方法提示。",
+          "confidence": "medium"
+        },
+        {
+          "page": 71,
+          "index": "P71-04",
+          "section": "二元函数分析 > 方法 1：消元",
+          "stem": "1. 用 b=1-2a 消元，目标 ab 化为 a(1-2a)",
+          "formulas": [
+            {
+              "latex": "f(a,b)=a(1-2a)\\ \\checkmark",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；句末打勾表示这一路径可行，右侧配 a-b 平面上的直线约束草图。",
+          "confidence": "medium"
+        },
+        {
+          "page": 71,
+          "index": "P71-05",
+          "section": "二元函数分析 > 方法 2：三角换元",
+          "stem": "令 √(2a)=u、√b=v，则 a=u²、b=v²，条件化为 2u²+v²=1，再令 √2u=cosθ、v=sinθ",
+          "formulas": [
+            {
+              "latex": "\\sqrt{2a}=u,\\quad \\sqrt b=v,\\quad a=u^2,\\quad b=v^2",
+              "display": true
+            },
+            {
+              "latex": "2u^2+v^2=1",
+              "display": true
+            },
+            {
+              "latex": "\\sqrt2u=\\cos\\theta,\\quad v=\\sin\\theta",
+              "display": true
+            },
+            {
+              "latex": "\\cos\\theta+\\sin\\theta=\\sqrt2\\sin\\left(\\theta+\\dfrac{\\pi}{4}\\right)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第二行右侧另写“√2u+v=□”（方框未填），第三行把椭圆参数化，第四行用辅助角合并；右侧配椭圆与切线示意图。",
+          "confidence": "medium"
+        },
+        {
+          "page": 71,
+          "index": "P71-06",
+          "section": "二元函数分析 > 方法 3：分式拆分",
+          "stem": "把 1/a+2/b 中的 b 换成 1-2a，再拆项",
+          "formulas": [
+            {
+              "latex": "\\dfrac1a+\\dfrac2b=\\dfrac1a+\\dfrac{2}{1-2a}=\\dfrac1a+\\dfrac{\\frac12(1-2a)-\\frac12}{1-2a}=\\dfrac1a+\\dfrac12-\\dfrac{1}{2(1-2a)}=\\dfrac1a-\\dfrac{1}{2(1-2a)}+\\dfrac12",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写五行连环等式；中间拆项分子写作 ½(1-2a)-½，代回后并不等于 2/(1-2a)，原式代数有误（疑分子漏系数 4），按笔画照录并标 low。",
+          "confidence": "low"
+        },
+        {
+          "page": 71,
+          "index": "P71-07",
+          "section": "二元函数分析 > 方法 4：二次函数",
+          "stem": "4. 由 2a+b=1 消去 b，a²+b² 化为 a²+(1-2a)²，用抛物线求最小值",
+          "formulas": [
+            {
+              "latex": "2a+b=1,\\quad g=a^2+(1-2a)^2",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧配开口向上的抛物线草图，标最低点与 a、b 轴。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是“二元函数分析”开篇：一道多选不等式题，配四种目标函数与四条解法（消元、三角换元、分式拆分、二次函数）。"
+    },
+    {
+      "page": 72,
+      "type": "exercise",
+      "header": "二元函数分析",
+      "title": "二元函数分析 习题",
+      "text_blocks": [
+        "10. 已知x,y>0，且 8/x²+1/y=1，则x+y的最小值为（6）",
+        "2.若a，b均为正实数，且满足a²+b²=2。（3）\n(1)求2a+3b的最大值；",
+        "2.若x+2y+2z=3√3，求x²+y²+z²的最小值。3"
+      ],
+      "items": [
+        {
+          "page": 72,
+          "index": "P72-01",
+          "section": "二元函数分析 > 第 10 题：条件与代换",
+          "stem": "10. 已知 x,y>0，且 8/x²+1/y=1，则 x+y 的最小值为（　）；先由条件解出 y",
+          "formulas": [
+            {
+              "latex": "x,y>0,\\quad \\dfrac{8}{x^2}+\\dfrac1y=1",
+              "display": true
+            },
+            {
+              "latex": "y=\\dfrac{1}{1-\\frac{8}{x^2}}=\\dfrac{x^2}{x^2-8},\\quad x^2-8>0",
+              "display": true
+            }
+          ],
+          "answer": "x+y 的最小值为 6",
+          "answer_kind": "答案",
+          "notes": "印刷题 + 手写代换；题后括号内手写“6”；右上角注“x>0  x>2√2”，右侧竖写“x²-8>0”。",
+          "confidence": "high"
+        },
+        {
+          "page": 72,
+          "index": "P72-02",
+          "section": "二元函数分析 > 第 10 题：x+y 的变形",
+          "stem": "把 y=x²/(x²-8) 代入 x+y，凑出 x²-8 的项",
+          "formulas": [
+            {
+              "latex": "x+y=\\dfrac{x^2}{x^2-8}+x=\\dfrac{x^2-8+8}{x^2-8}+x=\\dfrac{8}{x^2-8}+x+1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写三行等号递推；前半用拆分 (x²-8+8)/(x²-8)。",
+          "confidence": "medium"
+        },
+        {
+          "page": 72,
+          "index": "P72-03",
+          "section": "二元函数分析 > 第 10 题：部分分式",
+          "stem": "把 8/(x²-8) 拆成两个一次分式之差，再用基本不等式",
+          "formulas": [
+            {
+              "latex": "\\dfrac{8}{(x+2\\sqrt2)(x-2\\sqrt2)}+x+1=\\sqrt2\\left(\\dfrac{1}{x-2\\sqrt2}-\\dfrac{1}{x+2\\sqrt2}\\right)+x+1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；8/((x+2√2)(x-2√2)) 拆为 √2[1/(x-2√2)-1/(x+2√2)]，因 √2·(4√2)=8；后续用不等式的步骤未写出。",
+          "confidence": "medium"
+        },
+        {
+          "page": 72,
+          "index": "P72-04",
+          "section": "二元函数分析 > 第 2 题(1)：三角换元",
+          "stem": "若 a,b 均为正实数，满足 a²+b²=2，求 2a+3b 的最大值",
+          "formulas": [
+            {
+              "latex": "a^2+b^2=2",
+              "display": true
+            },
+            {
+              "latex": "a=\\sqrt2\\cos\\theta,\\quad b=\\sqrt2\\sin\\theta",
+              "display": true
+            },
+            {
+              "latex": "2a+3b=2\\sqrt2\\cos\\theta+3\\sqrt2\\sin\\theta=\\sqrt{26}\\sin(\\theta+\\varphi)",
+              "display": true
+            }
+          ],
+          "answer": "最大值为 √26",
+          "answer_kind": "提示",
+          "notes": "印刷题干 + 手写换元；末行振幅手写形似“2b/26”，按 √((2√2)²+(3√2)²)=√26 判读为 √26，标 medium。",
+          "confidence": "medium"
+        },
+        {
+          "page": 72,
+          "index": "P72-05",
+          "section": "二元函数分析 > 方程的标准形与三种代换",
+          "stem": "由 a²+ab+b²=3 引出方程标准形，以及圆、双曲线、抛物线的参数化",
+          "formulas": [
+            {
+              "latex": "a^2+ab+b^2=3\\ \\longrightarrow\\ \\begin{cases}a^2+b^2=1\\\\ a^2-b^2=1\\\\ ab=1\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\Rightarrow x=a\\cos\\theta,\\ y=b\\sin\\theta",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\Rightarrow x=a\\sec\\theta,\\ y=b\\tan\\theta",
+              "display": true
+            },
+            {
+              "latex": "x^2=2py",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；大括号内三行字迹拥挤（a²+b²=1、a²-b²=1、ab=1 为判读结果），与左侧 a²+ab+b²=3 无直接等价关系，疑为“标准形清单”，标 low。",
+          "confidence": "low"
+        },
+        {
+          "page": 72,
+          "index": "P72-06",
+          "section": "二元函数分析 > 目标函数与万能公式",
+          "stem": "目标函数 f(a,b)=a²+b²+ab+a+b 为多项式；再用 sinθ、cosθ、tanθ 的 t 表示化为一元分式方程",
+          "formulas": [
+            {
+              "latex": "f(a,b)=a^2+b^2+ab+a+b\\quad\\text{多项式}",
+              "display": true
+            },
+            {
+              "latex": "\\tan\\dfrac{\\theta}{2}=t,\\quad \\sin\\theta=\\dfrac{2t}{1+t^2},\\quad \\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\quad \\tan\\theta=\\dfrac{2t}{1-t^2}",
+              "display": true
+            },
+            {
+              "latex": "f(\\sin\\theta,\\cos\\theta,\\tan\\theta)=f\\left(\\dfrac{2t}{1+t^2},\\ \\dfrac{1-t^2}{1+t^2},\\ \\dfrac{2t}{1-t^2}\\right)\\quad\\text{单元分式方程}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；三个万能公式竖排在右侧，最后一行“单元分式方程”为结论；中间 f 的自变量写法略乱，按上下文整理。",
+          "confidence": "low"
+        },
+        {
+          "page": 72,
+          "index": "P72-07",
+          "section": "二元函数分析 > 柯西不等式题",
+          "stem": "2. 若 x+2y+2z=3√3，求 x²+y²+z² 的最小值",
+          "formulas": [
+            {
+              "latex": "x+2y+2z=3\\sqrt3",
+              "display": true
+            },
+            {
+              "latex": "\\vec a=(x,y,z),\\quad \\vec b=(1,2,2)",
+              "display": true
+            },
+            {
+              "latex": "\\vec a\\cdot\\vec b\\le|\\vec a||\\vec b|",
+              "display": true
+            },
+            {
+              "latex": "(x_1x_2+y_1y_2+z_1z_2)^2\\le(x_1^2+y_1^2+z_1^2)(x_2^2+y_2^2+z_2^2)",
+              "display": true
+            },
+            {
+              "latex": "(x\\cdot1+y\\cdot2+z\\cdot2)^2\\le(x^2+y^2+z^2)(1^2+2^2+2^2)",
+              "display": true
+            }
+          ],
+          "answer": "最小值为 3",
+          "answer_kind": "答案",
+          "notes": "印刷题 + 手写柯西不等式推导；题末手写“3”即答案；末行代入 (1,2,2) 后 (3√3)²≤9(x²+y²+z²) 得最小值 3。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页集中三道二元最值题（分式型、圆上线性型、柯西型），中间穿插“标准形→参数化→万能公式”的方法笔记。"
+    }
+  ]
+}

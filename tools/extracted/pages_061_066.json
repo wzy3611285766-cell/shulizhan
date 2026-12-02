@@ -1,0 +1,785 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+  ],
+  "generated_at": "2026-11-11",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：原图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 6,
+    "numbered_exercises": 0,
+    "knowledge_items": 38,
+    "formulas": 56,
+    "confidence": {
+      "high": 1,
+      "medium": 31,
+      "low": 6
+    }
+  },
+  "pages": [
+    {
+      "page": 61,
+      "type": "content",
+      "header": "超越函数（不能转化成多项式函数和初等函数的函数）",
+      "title": "超越函数 画出函数图像",
+      "text_blocks": [
+        "超越函数（不能转化成多项式函数和初等函数的函数）\n画出函数图像"
+      ],
+      "items": [
+        {
+          "page": 61,
+          "index": "P61-01",
+          "section": "超越函数作图 > 总述",
+          "stem": "超越函数（不能转化成多项式函数和初等函数的函数），画出函数图像",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首两行手写，为整页四幅作图的总标题。",
+          "confidence": "medium"
+        },
+        {
+          "page": 61,
+          "index": "P61-02",
+          "section": "超越函数作图 > f(x)=xe^x",
+          "stem": "f(x)=xe^x 的求导、特值、两端极限与单调性表",
+          "formulas": [
+            {
+              "latex": "f(x)=xe^x,\\quad f'(x)=(x+1)e^x,\\quad f(0)=0",
+              "display": true
+            },
+            {
+              "latex": "x\\to+\\infty:\\ xe^x\\to+\\infty;\\qquad x\\to-\\infty:\\ xe^x=\\dfrac{x}{e^{-x}}\\to0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{array}{c|ccc} x & (-\\infty,-1) & -1 & (-1,+\\infty)\\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{极小} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；x→-∞ 一行写作“-∞·e^{-∞}=-∞·0=-0”，以 0/∞ 型说明极限为 0；右侧配图像，极小点在 x=-1。",
+          "confidence": "medium"
+        },
+        {
+          "page": 61,
+          "index": "P61-03",
+          "section": "超越函数作图 > f(x)=e^x/x",
+          "stem": "f(x)=e^x/x 的求导、两侧极限与单调性表",
+          "formulas": [
+            {
+              "latex": "f(x)=\\dfrac{e^x}{x},\\quad f'(x)=e^x\\left(\\dfrac1x-\\dfrac1{x^2}\\right)=e^x\\cdot\\dfrac{x-1}{x^2}",
+              "display": true
+            },
+            {
+              "latex": "x\\to0^+:\\dfrac{e^x}{x}\\to+\\infty;\\quad x\\to0^-:\\dfrac{e^x}{x}\\to-\\infty",
+              "display": true
+            },
+            {
+              "latex": "x\\to+\\infty:\\dfrac{e^x}{x}\\to+\\infty;\\quad x\\to-\\infty:\\dfrac{e^x}{x}\\to0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{array}{c|ccccc} x & (-\\infty,0) & (0,1) & 1 & (1,+\\infty)\\\\ \\hline f'(x) & - & - & 0 & +\\\\ f(x) & \\searrow & \\searrow & \\text{极小} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；表格把 (-∞,0) 与 (0,1) 分列，中间空出 x=0 的间断位置；右侧配图像，x=0 为竖直渐近线、y=0 为水平渐近线。",
+          "confidence": "medium"
+        },
+        {
+          "page": 61,
+          "index": "P61-04",
+          "section": "超越函数作图 > f(x)=xlnx",
+          "stem": "f(x)=xlnx 的求导、f(0) 与极小值",
+          "formulas": [
+            {
+              "latex": "f(x)=x\\ln x,\\quad f'(x)=\\ln x+1,\\quad f(0)=0\\cdot\\ln0=0",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=0\\Rightarrow x=\\dfrac1e",
+              "display": true
+            }
+          ],
+          "answer": "极小值 f(1/e)=-1/e",
+          "answer_kind": "提示",
+          "notes": "手写；右侧图像标出极小点 (1/e,-1/e) 与零点 (1,0)；本页未写表格，表格见第 63 页。",
+          "confidence": "medium"
+        },
+        {
+          "page": 61,
+          "index": "P61-05",
+          "section": "超越函数作图 > f(x)=lnx/x",
+          "stem": "f(x)=lnx/x 的求导与极大值位置",
+          "formulas": [
+            {
+              "latex": "f(x)=\\dfrac{\\ln x}{x},\\quad f'(x)=\\dfrac{1-\\ln x}{x^2}",
+              "display": true
+            }
+          ],
+          "answer": "极大值 f(e)=1/e",
+          "answer_kind": "提示",
+          "notes": "手写；右侧图像标出极大点 (e,1/e)；f(1)=0 未在此页写，见第 63 页。",
+          "confidence": "medium"
+        },
+        {
+          "page": 61,
+          "index": "P61-06",
+          "section": "超越函数作图 > 页末要求",
+          "stem": "写出零点定理，写出二分法过程",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页末两行手写，为后续页（第 64–65 页）的写作提纲。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页用四幅手绘图给出四个经典超越函数的单调性与渐近行为：xe^x、e^x/x、xlnx、lnx/x。"
+    },
+    {
+      "page": 62,
+      "type": "content",
+      "header": "超越函数（不能转化成多项式函数和初等函数的函数）",
+      "title": "超越函数 画出函数图像（含表格版）",
+      "text_blocks": [
+        "超越函数（不能转化成多项式函数和初等函数的函数）\n画出函数图像"
+      ],
+      "items": [
+        {
+          "page": 62,
+          "index": "P62-01",
+          "section": "超越函数作图 > 方法流程图",
+          "stem": "超越函数/超越方程分流为“不可解、可解”，再经 +-×÷ 计算得到数值与图像，最终化为多项式或分式",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写流程图：左侧“超越函数/超越方程”，大括号分“不可解（下加波浪线，表示数值逼近）”与“可解”，箭头依次指向“+-×÷ 计算”“数值 图像”，双线箭头指向“多项式 分式”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 62,
+          "index": "P62-02",
+          "section": "超越函数作图 > 展开式预备",
+          "stem": "作图前先备好 e^x 与 ln(x+1) 的展开式",
+          "formulas": [
+            {
+              "latex": "e^x\\to1+x+\\dfrac12x^2+\\dfrac16x^3+\\cdots",
+              "display": true
+            },
+            {
+              "latex": "\\ln(x+1)\\to x-\\dfrac12x^2+\\dfrac13x^3",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；用大括号括住两式，“→”表示展开式逼近。",
+          "confidence": "medium"
+        },
+        {
+          "page": 62,
+          "index": "P62-03",
+          "section": "超越函数作图 > xe^x 的求导与特值",
+          "stem": "f(x)=xe^x，用 (g(x)e^x)'=e^x(g+g') 求导，取特值 f(0)、f(1)",
+          "formulas": [
+            {
+              "latex": "f(x)=xe^x,\\quad f(0)=0,\\quad f(1)=e",
+              "display": true
+            },
+            {
+              "latex": "\\left(g(x)e^x\\right)'=g'(x)e^x+g(x)e^x=e^x\\left(g(x)+g'(x)\\right)",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=e^x(x+1),\\quad f'(x)=0\\Rightarrow x=-1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧竖排“特值（间断点）/函数性质/渐进分析”，并用大括号括起，为本页三步法提纲。",
+          "confidence": "medium"
+        },
+        {
+          "page": 62,
+          "index": "P62-04",
+          "section": "超越函数作图 > xe^x 的表格与两端极限",
+          "stem": "xe^x 的单调性表，以及 x→±∞ 时的极限",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{c|ccc} x & (-\\infty,-1) & -1 & (-1,+\\infty)\\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{极小} & \\nearrow \\end{array}",
+              "display": true
+            },
+            {
+              "latex": "x\\to+\\infty:\\ xe^x=+\\infty\\cdot e^{+\\infty}\\to+\\infty",
+              "display": true
+            },
+            {
+              "latex": "x\\to-\\infty:\\ xe^x=-\\infty\\cdot e^{-\\infty}=-\\infty\\cdot0=-0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；表格用方框圈出；右侧配图像，极小点标 -1。",
+          "confidence": "medium"
+        },
+        {
+          "page": 62,
+          "index": "P62-05",
+          "section": "超越函数作图 > e^x/x 的求导",
+          "stem": "f(x)=e^x/x 的导数化简为 e^x(x-1)/x²",
+          "formulas": [
+            {
+              "latex": "f(x)=\\dfrac{e^x}{x},\\quad f'(x)=e^x\\left(\\dfrac1x-\\dfrac1{x^2}\\right)=e^x\\cdot\\dfrac{x-1}{x^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 62,
+          "index": "P62-06",
+          "section": "超越函数作图 > e^x/x 的表格",
+          "stem": "e^x/x 在 (-∞,0)、(0,1)、(1,+∞) 上的单调性表",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{c|ccccc} x & (-\\infty,0) & 0 & (0,1) & 1 & (1,+\\infty)\\\\ \\hline f'(x) & - & & - & 0 & +\\\\ f(x) & \\searrow & & \\searrow & \\text{极小} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；x=0 一列在下两行留空，表示间断点；表格用方框圈出。",
+          "confidence": "medium"
+        },
+        {
+          "page": 62,
+          "index": "P62-07",
+          "section": "超越函数作图 > e^x/x 的四个极限",
+          "stem": "e^x/x 在 x→±∞ 与 x→0± 的四个极限",
+          "formulas": [
+            {
+              "latex": "f(1)=e",
+              "display": true
+            },
+            {
+              "latex": "x\\to+\\infty:\\dfrac{e^{+\\infty}}{+\\infty}\\to+\\infty;\\quad x\\to-\\infty:\\dfrac{e^{-\\infty}}{-\\infty}=\\dfrac{0}{-\\infty}=-0",
+              "display": true
+            },
+            {
+              "latex": "x\\to0^+:\\dfrac{e^{0^+}}{0^+}=\\dfrac{1}{0^+}=+\\infty;\\quad x\\to0^-:\\dfrac{e^{0^-}}{0^-}=\\dfrac{1}{0^-}=-\\infty",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写四行极限；图像标出极小点 (1,e)，页脚二维码压住图像右下角。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是第 61 页四图的前两图（xe^x、e^x/x）的详版：补上表格、特值与四端极限。"
+    },
+    {
+      "page": 63,
+      "type": "content",
+      "header": null,
+      "title": "xlnx 与 lnx/x 的表格版",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 63,
+          "index": "P63-01",
+          "section": "超越函数作图（续） > xlnx 的求导",
+          "stem": "f(x)=xlnx 的导数、f(0) 与零点",
+          "formulas": [
+            {
+              "latex": "f(x)=x\\ln x,\\quad f'(x)=\\ln x+x\\cdot\\dfrac1x=\\ln x+1",
+              "display": true
+            },
+            {
+              "latex": "f(0)=0\\cdot\\ln0=0,\\quad f'(x)=0\\Rightarrow x=\\dfrac1e",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；页首即此函数，无标题。",
+          "confidence": "medium"
+        },
+        {
+          "page": 63,
+          "index": "P63-02",
+          "section": "超越函数作图（续） > xlnx 在 0 端的极限",
+          "stem": "令 x=e^t，计算 x→0⁺ 时 xlnx 的极限",
+          "formulas": [
+            {
+              "latex": "x=e^t,\\quad x\\ln x=e^t\\ln e^t=t e^t=-\\infty\\cdot e^{-\\infty}=0",
+              "display": true
+            },
+            {
+              "latex": "x\\to0,\\quad t=-\\infty",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；换元行下方对应写“x→0，t=-∞”；e^t·t 在 t→-∞ 时为 0，原式以“-∞·e^{-∞}”表述。",
+          "confidence": "medium"
+        },
+        {
+          "page": 63,
+          "index": "P63-03",
+          "section": "超越函数作图（续） > xlnx 的表格与图像",
+          "stem": "xlnx 的单调性表与图像（极小点、零点）",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{c|ccc} x & \\left(0,\\frac1e\\right) & \\dfrac1e & \\left(\\dfrac1e,+\\infty\\right)\\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{极小值} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": "极小值 f(1/e)=-1/e，零点 x=1",
+          "answer_kind": "提示",
+          "notes": "手写；表格用方框圈出，表头 x 用分式 1/e；右侧图像下标极小点 (1/e,-1/e)、零点 (1,0)。",
+          "confidence": "medium"
+        },
+        {
+          "page": 63,
+          "index": "P63-04",
+          "section": "超越函数作图（续） > lnx/x 的求导",
+          "stem": "f(x)=lnx/x 的导数与 f(1)、驻点",
+          "formulas": [
+            {
+              "latex": "f(x)=\\dfrac{\\ln x}{x},\\quad f'(x)=\\dfrac{\\frac1x\\cdot x-\\ln x}{x^2}=\\dfrac{1-\\ln x}{x^2}",
+              "display": true
+            },
+            {
+              "latex": "f(1)=\\dfrac{\\ln1}{1}=0,\\quad f'(x)=0\\Rightarrow1-\\ln x=0\\Rightarrow x=e",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；f'(x) 的分子写作“1/x·x-lnx”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 63,
+          "index": "P63-05",
+          "section": "超越函数作图（续） > lnx/x 的表格",
+          "stem": "lnx/x 在 (0,e) 与 (e,+∞) 上的单调性表",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{c|ccc} x & (0,e) & e & (e,+\\infty)\\\\ \\hline f'(x) & + & 0 & -\\\\ f(x) & \\nearrow & & \\searrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；表格 e 列的 f(x) 一格留空（未写“极大值”），照录；表格用方框圈出。",
+          "confidence": "medium"
+        },
+        {
+          "page": 63,
+          "index": "P63-06",
+          "section": "超越函数作图（续） > lnx/x 的两端极限与图像",
+          "stem": "lnx/x 在 x→0⁺ 与 x→+∞ 的极限",
+          "formulas": [
+            {
+              "latex": "x\\to0:\\dfrac{\\ln0}{0}=\\dfrac{-\\infty}{0}=-\\infty",
+              "display": true
+            },
+            {
+              "latex": "x\\to+\\infty:\\dfrac{\\ln(+\\infty)}{+\\infty}=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧图像标极大点 (e,1/e) 与零点 1；页脚二维码在右下。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页无页眉标题，续第 61–62 页，补齐 xlnx 与 lnx/x 的表格、端点极限和图像。"
+    },
+    {
+      "page": 64,
+      "type": "content",
+      "header": null,
+      "title": "图像模拟与数值逼近、多项式拟合、零点定理",
+      "text_blocks": [
+        "y=f(x) 的两条路线：图像模拟、数值逼近（正向求值 x₀→y₀，反向解方程 y₀→x₀）",
+        "写出零点定理\n写出二分法过程"
+      ],
+      "items": [
+        {
+          "page": 64,
+          "index": "P64-01",
+          "section": "图像模拟与数值逼近 > 总体框架",
+          "stem": "y=f(x) 分为图像模拟与数值逼近；数值逼近含正向求值与反向解方程两条路径",
+          "formulas": [
+            {
+              "latex": "x_0\\xrightarrow{f}y_0,\\qquad y_0=f(x_0)",
+              "display": true
+            },
+            {
+              "latex": "y_0\\xrightarrow{f^{-1}}x_0,\\qquad f(x)=y_0\\ \\text{解方程}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；正向例标“e^{1.001}…多项式拟合”，反向例标“e^x=3，x=?”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 64,
+          "index": "P64-02",
+          "section": "图像模拟与数值逼近 > 多项式拟合与 e^1.001",
+          "stem": "用多项式拟合 f(x)，并以 e^1.001 为例演示",
+          "formulas": [
+            {
+              "latex": "f(x)=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4+\\cdots+a_nx^n+\\cdots+\\dfrac{a_1}{x}+\\dfrac{a_2}{x^2}",
+              "display": true
+            },
+            {
+              "latex": "e^x=1+x+\\dfrac12x^2+\\dfrac{1}{3!}x^3",
+              "display": true
+            },
+            {
+              "latex": "e^{1.001}=e^{1+0.001}=e\\cdot e^{0.001}=e\\left(1+0.001+\\dfrac12(0.001)^2+\\cdots\\right)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第一式尾部混入负幂项 a₁/x、a₂/x²，表示“多项式+分式”的通式，照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 64,
+          "index": "P64-03",
+          "section": "图像模拟与数值逼近 > 一般展开式",
+          "stem": "在 x₀ 处写出 f(x) 的各阶导数展开式",
+          "formulas": [
+            {
+              "latex": "f(x)=f(x_0)+f'(x_0)(x-x_0)+\\dfrac{1}{2!}f''(x_0)(x-x_0)^2+\\cdots+\\dfrac{1}{n!}f^{(n)}(x_0)(x-x_0)^n+\\cdots",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧配两幅“曲线与切线”的示意图，横轴标 x₀。",
+          "confidence": "medium"
+        },
+        {
+          "page": 64,
+          "index": "P64-04",
+          "section": "图像模拟与数值逼近 > 求零点图示",
+          "stem": "f(x)=y₀ 求零点；f(x)=0 时三个零点 x₁、x₂、x₃",
+          "formulas": [
+            {
+              "latex": "f(x)=y_0\\ \\text{求零点}",
+              "display": true
+            },
+            {
+              "latex": "f(x)=0:\\quad x_1,\\ x_2,\\ x_3\\ \\text{求零点}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧配一幅多零点曲线图，标 x₁、x₂、x₃ 与各段正负号。",
+          "confidence": "medium"
+        },
+        {
+          "page": 64,
+          "index": "P64-05",
+          "section": "图像模拟与数值逼近 > 零点定理（连续）",
+          "stem": "y=f(x) 在 x∈(a,b) 连续，f(a)f(b)<0，则存在零点，且有奇数个零点",
+          "formulas": [
+            {
+              "latex": "y=f(x),\\ x\\in(a,b)\\ \\text{连续},\\quad f(a)f(b)<0\\Rightarrow\\exists\\,x_0\\ \\text{s.t.}\\ f(x_0)=0",
+              "display": true
+            }
+          ],
+          "answer": "有奇数个零点",
+          "answer_kind": "提示",
+          "notes": "手写；句末注“有奇数个零点”，为作者对结论的补充说明。",
+          "confidence": "medium"
+        },
+        {
+          "page": 64,
+          "index": "P64-06",
+          "section": "图像模拟与数值逼近 > 零点定理（连续+单调）",
+          "stem": "y=f(x) 在 (a,b) 连续且单调，f(a)f(b)<0，则存在唯一零点",
+          "formulas": [
+            {
+              "latex": "y=f(x),\\ x\\in(a,b)\\ \\text{连续},\\ f(x)\\ \\text{单调},\\ f(a)f(b)<0\\Rightarrow\\exists!\\,x_0\\ \\text{s.t.}\\ f(x_0)=0",
+              "display": true
+            }
+          ],
+          "answer": "唯一零点",
+          "answer_kind": "提示",
+          "notes": "手写；句末注“唯一零点”；两处“∃”手写形似“Ǝ”，按存在量词录。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页为“图像模拟/数值逼近”的总览：多项式拟合、泰勒展开、零点定理两版本，并配四幅示意图。"
+    },
+    {
+      "page": 65,
+      "type": "content",
+      "header": null,
+      "title": "数值逼近、二分法与图像模拟四步",
+      "text_blocks": [
+        "数值逼近 x₀∈(a,b)\n二分法"
+      ],
+      "items": [
+        {
+          "page": 65,
+          "index": "P65-01",
+          "section": "数值逼近 > 二分法示意",
+          "stem": "二分法：在区间端点 a、b 与中点之间不断缩小区间",
+          "formulas": [
+            {
+              "latex": "x_0\\in(a,b),\\qquad a<\\dfrac{a+b}{2}<b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；页首两条数轴：上图标 x₁、x₀、x₂，下图标 a、(a+b)/2、b，并以竖线表示反复取中点。",
+          "confidence": "medium"
+        },
+        {
+          "page": 65,
+          "index": "P65-02",
+          "section": "数值逼近 > 例 xe^x=1",
+          "stem": "用 xe^x=1 演示逼近：先估 (1/3)e^{1/3}<1",
+          "formulas": [
+            {
+              "latex": "xe^x=1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac13e^{\\frac13}<1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧配一条单峰曲线与若干竖虚线，示意用特值夹逼零点；数值只能辨到 (1/3)e^{1/3}，其余竖线无数值标注。",
+          "confidence": "medium"
+        },
+        {
+          "page": 65,
+          "index": "P65-03",
+          "section": "图像模拟 > 四个步骤",
+          "stem": "图像模拟四步：不等式/导数、画图像、画出图像、分5段",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写四个带序号的小标题，纵向排列，左侧用大竖线贯穿；第 4 步原文“分5段能力”，字迹潦草，标 low。",
+          "confidence": "low"
+        },
+        {
+          "page": 65,
+          "index": "P65-04",
+          "section": "图像模拟 > 第 1 步：不等式与导数",
+          "stem": "1. 不等式、导数：求零点、分区间判大小",
+          "formulas": [
+            {
+              "latex": "f'(x),\\qquad f(x)\\ge0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；标题行写“不等式 导数 求零点 分区间判大小”，下方只列 f'(x) 与 f(x)≥0 两个记号。",
+          "confidence": "medium"
+        },
+        {
+          "page": 65,
+          "index": "P65-05",
+          "section": "图像模拟 > 第 2 步：特值、性质、渐进",
+          "stem": "2. 画图像：特值（间断点）、函数性质（单调性、奇偶性）、渐进分析",
+          "formulas": [
+            {
+              "latex": "f(x)=y?\\qquad \\dfrac1x,\\ \\ln x\\qquad x\\to+\\infty:\\dfrac1x\\to0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；“函数性质”右侧用大括号分“单调性/奇偶性”两项；示例函数列 1/x、lnx，渐进例写 x→+∞ 时 1/x→0。",
+          "confidence": "medium"
+        },
+        {
+          "page": 65,
+          "index": "P65-06",
+          "section": "图像模拟 > 第 3 步：基准线与分区间",
+          "stem": "3. 画出图像：基准线、分区间、画图像",
+          "formulas": [
+            {
+              "latex": "f(x)=x^3+ax,\\quad a>0,\\quad a=0:\\ (-\\infty,0),(0,+\\infty),\\quad a\\uparrow\\downarrow",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；以 x³+ax 为例，注“a=0”时按 (-∞,0)、(0,+∞) 分区间，右下写“a↑↓”表示参数变化对图形的影响。",
+          "confidence": "medium"
+        },
+        {
+          "page": 65,
+          "index": "P65-07",
+          "section": "图像模拟 > 第 4 步：分段讨论",
+          "stem": "4. 分5段能力（规则），以 x²+ax 为例",
+          "formulas": [
+            {
+              "latex": "x^2+ax",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；标题“分5段能力”字形潦草，可能为“分5段区间”，存疑；右侧配三条过原点的抛物线草图。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "low",
+      "notes": "本页是第 64 页“图像模拟”提纲的展开，字迹潦草、多为短语，按可见内容照录并多处标 low。"
+    },
+    {
+      "page": 66,
+      "type": "content",
+      "header": "超越函数（不能转化成多项式函数和初等函数的函数）",
+      "title": "超越函数 画出函数图像（换元归约）",
+      "text_blocks": [
+        "超越函数（不能转化成多项式函数和初等函数的函数）\n超越函数一般是选填题目压轴，和导数大题，占高考卷25分左右\n画出函数图像（不会的同学使用desmos进行图像模拟）\n以下为高考考过的类似函数",
+        "在高中超越函数超越方程，一般由以下三个部分构成，偶尔加入ab参量，一般ab参量是一次的高次的参量必然有巧合结构可解，因为在高中我们分析二元二次的一般函数方程为超纲内容分析一般的二元函数方程，乃至更难的二元超越方程，都属于严重超纲内容。"
+      ],
+      "items": [
+        {
+          "page": 66,
+          "index": "P66-01",
+          "section": "超越函数作图 > 高考定位",
+          "stem": "超越函数一般是选填题目压轴，和导数大题，占高考卷25分左右；不会的同学使用 desmos 进行图像模拟",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首四行印刷体；“desmos”为原文小写。",
+          "confidence": "high"
+        },
+        {
+          "page": 66,
+          "index": "P66-02",
+          "section": "超越函数作图 > 三个构成部分",
+          "stem": "高中超越函数一般由三个部分构成，偶尔加入 ab 参量；高次参量必然有巧合结构可解",
+          "formulas": [
+            {
+              "latex": "y=\\left[xe^x,\\ \\dfrac{e^x}{x},\\ x\\ln x,\\ \\dfrac{\\ln x}{x}\\right]+\\left[e^x,\\ \\ln x,\\ \\sin x,\\ \\cos x,\\ \\tan x\\right]+\\left[x^2\\times\\dfrac1x\\right]",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；三个方框下依次标注 a、b、c，与第 60 页同图（本页补上第三框的 c）。",
+          "confidence": "medium"
+        },
+        {
+          "page": 66,
+          "index": "P66-03",
+          "section": "超越函数作图 > 图像模拟四步（复述）",
+          "stem": "图像模拟四步：不等式/导数、画图像、画出图像、分5段",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "与第 65 页完全重复的四步提纲，左侧大竖线贯穿；第 4 步仍写“分5段能力”。",
+          "confidence": "low"
+        },
+        {
+          "page": 66,
+          "index": "P66-04",
+          "section": "超越函数作图 > 换元规则（指数型）",
+          "stem": "把 (x+a)e^x、a(x+a)e^x 平移伸缩归约为 xe^x",
+          "formulas": [
+            {
+              "latex": "(x+a)e^x\\ \\longleftrightarrow\\ xe^x",
+              "display": true
+            },
+            {
+              "latex": "a(x+a)e^x\\to (x+a)x+a\\to ue^u\\to xe^x",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第二行中间“(x+a)x+a”笔画凌乱，疑为换元后的中间形（u=x+a），按可见内容照录，标 low。",
+          "confidence": "low"
+        },
+        {
+          "page": 66,
+          "index": "P66-05",
+          "section": "超越函数作图 > 换元规则（分式型）",
+          "stem": "把 e^x/(x+a) 平移归约为 e^x/x",
+          "formulas": [
+            {
+              "latex": "\\dfrac{e^0e^x}{x+a}\\to\\dfrac{e^{x+a}}{x+a}\\to\\dfrac{e^u}{u}\\to\\dfrac{e^x}{x}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；首项分子写作“e^0 e^x”，疑为凑 e^{x+a} 的写法；中间“e^{x+a}/(x+a)”按可辨笔画录。",
+          "confidence": "low"
+        },
+        {
+          "page": 66,
+          "index": "P66-06",
+          "section": "超越函数作图 > 换元规则（对数型）",
+          "stem": "把 ln(x+a)/x、xln(x+a) 平移归约为 lnx/x 与 xlnx",
+          "formulas": [
+            {
+              "latex": "\\dfrac{\\ln(x+a)}{x}\\to\\dfrac{\\ln(x+a)}{x+a}\\to\\dfrac{\\ln u}{u}\\to\\dfrac{\\ln x}{x}",
+              "display": true
+            },
+            {
+              "latex": "x\\ln(x+a)\\to x\\ln x\\to x\\ln x",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第一行第二个分式分母是否也为 x+a 笔画模糊，按换元 u=x+a 判读；第二行末两式重复，照录。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把第 60 页“三个构成部分”与第 65 页“图像模拟四步”合并复述，并给出把带参函数平移伸缩归约为四个标准超越函数的换元链。"
+    }
+  ]
+}

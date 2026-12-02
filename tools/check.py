@@ -1,0 +1,472 @@
+# -*- coding: utf-8 -*-
+"""数理斩 2.0 · 无头浏览器自检
+
+把产物复制成临时测试页，注入一段脚本自动跑：
+  首页两道 → 单题接龙（全对 / 反序）→ 提示 → 重考 → 斩 + 庆祝
+  → 打卡图 → 曲线 / 搜索 / 详情 / 我的
+用 Chrome/Edge 的 --dump-dom 取回结果。
+
+用法：python tools/check.py
+"""
+import os
+import re
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, '数理斩2.0.0.html')
+
+CHROME_CANDIDATES = [
+    r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+    r'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe',
+    r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
+    r'C:\Program Files\Microsoft\Edge\Application\msedge.exe',
+]
+
+TEST_JS = r"""
+<script>
+(function(){
+  var LOG=[];
+  function L(s){ LOG.push(s); }
+  window.addEventListener('error', function(e){ L('JS-ERROR: '+e.message+' @'+e.lineno); });
+  var oe=console.error; console.error=function(){ L('CONSOLE-ERROR: '+Array.prototype.join.call(arguments,' ')); oe.apply(console,arguments); };
+  var ow=console.warn; console.warn=function(){ var m=Array.prototype.join.call(arguments,' '); if(m.indexOf('数据自检')>=0) L(m); ow.apply(console,arguments); };
+  function q(s){ return document.querySelector(s); }
+  function qa(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function T(el){ return el ? (el.textContent||'').trim() : ''; }
+  function clickTok(t){
+    var b=qa('#pool .tok').filter(function(x){ return x.getAttribute('data-txt')===t || T(x)===t; })[0];
+    if(!b){ L('MISS-TOKEN: '+t); return false; }
+    b.click(); return true;
+  }
+  function report(){
+    var pre=document.createElement('pre');
+    pre.id='TESTOUT';
+    pre.textContent=LOG.join('\n');
+    document.body.innerHTML='';
+    document.body.appendChild(pre);
+  }
+  function phase1(){
+    var all=window.DATA_MATH.concat(window.DATA_PHYSICS);
+    var ids={}; var dup=0; var badWhy=0; var min=99;
+    all.forEach(function(x){
+      if(ids[x.id]) dup++;
+      ids[x.id]=1;
+      if(x.a.length<min) min=x.a.length;
+      if(!x.y || x.y.length!==x.a.length) badWhy++;
+    });
+    L('data='+window.DATA_MATH.length+'+'+window.DATA_PHYSICS.length);
+    L('dup='+dup);
+    L('min-steps='+min);
+    L('why-mismatch='+badWhy);
+    L('books='+qa('#bookGrid .book').length);
+    L('daily-cards='+qa('#dailyList .dcard').length);
+    L('toolstrip='+(q('#dailyTool')?1:0));
+    L('tool-text='+T(q('#toolToday')).length);
+    L('plan='+T(q('#planNum')));
+    var d=window.__SLZ.state().daily;
+    L('daily-subj='+((d && d.math && d.math.indexOf('m-')===0 && d.phy && d.phy.indexOf('p-')===0)?'ok':'bad'));
+    var set=window.__SLZ.build('today');
+    L('today-queue='+set.ids.length);
+    L('today-back='+set.back);
+    L('today-first='+((set.ids[0]===d.math && set.ids[1]===d.phy)?'ok':'bad'));
+    var nb=window.__SLZ.build('newBase');
+    L('newbase='+nb.ids.length+'/'+nb.ids.filter(function(x){return x.indexOf('m-')===0;}).length);
+
+    var it=window.DATA_MATH.filter(function(x){ return x.id==='m-alg-01'; })[0];
+    window.__SLZ.start(window.__SLZ.build('one','m-alg-01'),'one','m-alg-01');
+    L('open='+(q('#study').classList.contains('on')?1:0));
+    L('slots='+qa('#chain .step').length+' pool='+qa('#pool .tok').length+' extra='+(qa('#pool .tok').length-qa('#chain .step').length));
+    q('#btnFav').click();
+    L('fav-on='+(window.__SLZ.state().fav['m-alg-01']?1:0));
+    q('#btnFav').click();
+    it.a.forEach(function(s){ clickTok(s); });
+    setTimeout(phase2, 650);
+  }
+  function phase2(){
+    L('ok-verdict='+q('#verdict').className);
+    L('ok-steps='+qa('#detail .deriv li').length);
+    L('ok-why='+qa('#detail .why').length);
+    L('ok-next='+T(q('#btnNext')));
+    L('rec='+JSON.stringify(window.__SLZ.state().per['m-alg-01']));
+    /* 今天刚练过的题不该当天回炉 */
+    L('back-same-day='+window.__SLZ.build('due').back);
+    q('#btnNext').click();
+    setTimeout(phase3, 320);
+  }
+  function phase3(){
+    L('finish='+(q('.finish')?1:0));
+    L('finish-rows='+qa('#stBody .fl-row').length);
+    L('finish-row-st='+T(q('#stBody .fl-st')));
+    L('punch-btn='+(q('#btnPunch')?1:0));
+    q('#btnPunch').click();
+    setTimeout(function(){
+      var im=q('#sheetBody img');
+      L('punch-img='+(im && im.src.indexOf('data:image/png')===0?1:0));
+      if(q('#sheetX')) q('#sheetX').click();
+      var rndBtn=q('#btnRandom');
+      L('random-btn='+(rndBtn?1:0));
+      if(rndBtn) rndBtn.click();
+      setTimeout(function(){
+        var rs=window.__SLZ.session();
+        L('random-n='+(rs?rs.ids.length:0));
+        L('random-study='+(q('#study').classList.contains('on')?1:0));
+        q('#btnClose').click();
+        setTimeout(phase4, 220);
+      }, 320);
+    }, 650);
+  }
+  function phase4(){
+    var it=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-04'; })[0];
+    window.__SLZ.start(window.__SLZ.build('one','m-tri-04'),'one','m-tri-04');
+    q('#btnHint').click();
+    q('#btnHint').click();
+    it.a.slice().reverse().forEach(function(s){ clickTok(s); });
+    setTimeout(phase5, 650);
+  }
+  function phase5(){
+    L('bad-verdict='+q('#verdict').className);
+    L('bad-break='+(q('#detail .break')?1:0));
+    L('bad-steps='+qa('#detail .deriv li').length);
+    L('requeue='+window.__SLZ.session().order.length);
+    q('#btnNext').click();
+    setTimeout(phase6, 320);
+  }
+  function phase6(){
+    L('retry-empty='+qa('#chain .step.empty').length);
+    L('retry-pool='+qa('#pool .tok').length);
+    L('retry-hint='+T(q('#btnHint')));
+    L('retry-hintbox='+(q('#hintBox').classList.contains('hidden')?1:0));
+    L('retry-tag='+T(q('#stBody .qtag.retry')));
+    window.__SLZ.start(window.__SLZ.build('one','m-fn-01'),'one','m-fn-01');
+    q('#btnHint').click();
+    L('hint-why='+(q('#hintBox') && !q('#hintBox').classList.contains('hidden')?1:0));
+    L('hint-why-text='+(T(q('#hintBox')).indexOf('依据')>=0?1:0));
+    L('hint-first='+window.__SLZ.session().hintCount);
+    L('hint-highlight-1='+(q('#pool .tok.hint')?1:0));
+    q('#btnHint').click();
+    L('hint='+(q('#pool .tok.hint')?1:0));
+    L('hint-count='+window.__SLZ.session().hintCount);
+    q('#btnHint').click();
+    L('hint-cap='+window.__SLZ.session().hintCount);
+    q('#btnClose').click();
+
+    /* 坐标数量积与定义数量积是并列支路：先定义、后坐标也应当算对 */
+    var it3=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-01'; })[0];
+    window.__SLZ.start(window.__SLZ.build('one','m-tri-01'),'one','m-tri-01');
+    [0,2,1,3].forEach(function(k){ clickTok(it3.a[k]); });
+    L('vec-tags='+qa('#chain .vec').length);
+    L('vec-raw='+(T(q('#chain')).indexOf('→')<0?1:0));
+    setTimeout(phase6b, 650);
+  }
+  function phase6b(){
+    L('alt-verdict='+q('#verdict').className);
+    L('alt-steps='+qa('#detail .deriv li').length);
+    L('detail-vec='+qa('#detail .vec').length);
+    L('detail-raw='+(T(q('#detail')).indexOf('→')<0?1:0));
+    q('#btnClose').click();
+
+    var sy=window.DATA_MATH.filter(function(x){ return x.id==='m-syn-01'; })[0];
+    window.__SLZ.start(window.__SLZ.build('one','m-syn-01'),'one','m-syn-01');
+    L('syn-toolpre='+qa('.toolpre span').length);
+    sy.a.forEach(function(s){ clickTok(s); });
+    setTimeout(phase6c, 650);
+  }
+  function phase6c(){
+    L('syn-verdict='+q('#verdict').className);
+    L('syn-steps='+qa('#detail .deriv li').length);
+    L('syn-utags='+qa('#detail .utag').length);
+    L('syn-toolbox='+(q('#detail .toolbox')?1:0));
+    L('syn-tools='+qa('#detail .toolrow').length);
+    q('#btnClose').click();
+
+    /* 工具分工里的向量也要走头顶箭头，不能残留 →AB */
+    var sy7=window.DATA_MATH.filter(function(x){ return x.id==='m-syn-07'; })[0];
+    window.__SLZ.start(window.__SLZ.build('one','m-syn-07'),'one','m-syn-07');
+    sy7.a.forEach(function(s){ clickTok(s); });
+    setTimeout(phase6d, 650);
+  }
+  function phase6d(){
+    L('tool-verdict='+q('#verdict').className);
+    L('tool-vec='+qa('#detail .toolbox .vec').length);
+    L('tool-raw='+(T(q('#detail .toolbox')).indexOf('→')<0?1:0));
+    q('#btnClose').click();
+
+    var d=window.__SLZ.state().daily;
+    window.__SLZ.start(window.__SLZ.build('one',d.math),'one',d.math);
+    q('#btnChop').click();
+    setTimeout(function(){
+      L('chop-box='+window.__SLZ.state().per[d.math].b);
+      window.__SLZ.start(window.__SLZ.build('one',d.phy),'one',d.phy);
+      q('#btnChop').click();
+      setTimeout(function(){
+        L('chop-box2='+window.__SLZ.state().per[d.phy].b);
+        L('celebrate='+(q('#celebrate').classList.contains('on')?1:0));
+        q('#btnClose').click();
+        var tb=q('#btnToday');
+        L('today-label='+T(tb));
+        if(tb) tb.click();
+        L('review-sheet='+(q('#mask').classList.contains('on')?1:0));
+        L('review-go='+(q('#reviewAgain')?1:0));
+        L('review-blocks='+qa('#sheetBody .drv').length);
+        if(q('#sheetX')) q('#sheetX').click();
+        setTimeout(phase7, 220);
+      }, 950);
+    }, 950);
+  }
+  function phase7(){
+    document.querySelector('[data-tab="curve"]').click();
+    L('curve='+(q('#pg-curve').classList.contains('on')?1:0));
+    L('bars='+qa('#bookBars .bar-row').length);
+    L('break-rows='+qa('#breakBox .break-row').length);
+    L('break-name='+T(q('#breakBox .break-name')));
+    L('break-cap='+T(q('#breakCap')));
+    var brow=q('#breakBox .break-row');
+    if(brow) brow.click();
+    L('break-open='+(q('#study').classList.contains('on')?1:0));
+    L('break-title='+T(q('#stTitle')));
+    if(q('#btnClose')) q('#btnClose').click();
+    document.querySelector('[data-tab="list"]').click();
+    var s=q('#searchInput');
+    s.value='导数';
+    s.dispatchEvent(new Event('input'));
+    setTimeout(function(){
+      L('search-rows='+qa('#itemList .row').length);
+      var row=q('#itemList .row');
+      if(row) row.click();
+      setTimeout(function(){
+        L('sheet='+(q('#mask').classList.contains('on')?1:0));
+        L('sheet-steps='+qa('#sheetBody .deriv li').length);
+        L('sheet-why='+qa('#sheetBody .why').length);
+        if(q('#sheetX')) q('#sheetX').click();
+        document.querySelector('[data-tab="me"]').click();
+        setTimeout(function(){
+          L('me-total='+T(q('#meTotal')));
+          L('heat-cells='+qa('#heatGrid .heat-cell').length);
+          L('heat-today='+(q('#heatGrid .heat-cell.today')?1:0));
+          L('heat-cap='+(T(q('#heatCap')).indexOf('天有推导')>=0?1:0));
+          var fwb=q('#btnFrameworkMe');
+          if(fwb) fwb.click();
+          L('fw-sheet='+(q('#mask').classList.contains('on')?1:0));
+          L('fw-rows='+qa('#sheetBody .fw-list > div').length);
+          L('fw-go='+(q('#fwGo')?1:0));
+          if(q('#sheetX')) q('#sheetX').click();
+          var tc=q('#dailyTool');
+          if(tc) tc.click();
+          L('tool-sheet='+(q('#mask').classList.contains('on')?1:0));
+          L('tool-ex='+(q('#toolGo')?1:0));
+          if(q('#sheetX')) q('#sheetX').click();
+          L('social-items='+qa('.me-social .social-item').length);
+          L('social-svg='+qa('.me-social .social-item svg').length);
+          L('social-douyin='+(T(q('.me-social')).indexOf('王振宇-')>=0?1:0));
+          L('social-github='+(T(q('.me-social')).indexOf('wzy3611285766-cell')>=0?1:0));
+          L('watermark='+T(q('#wm')));
+
+          /* 模拟“昨天新学、今天到期”：应该出现在待复习、今日队列里 */
+          var st=window.__SLZ.state();
+          var now=Math.floor((Date.now()-new Date(2020,0,1).getTime())/86400000);
+          var cand=['m-tri-02','m-tri-03','m-tri-05','m-tri-06'];
+          var dueId=cand.filter(function(x){ return x!==st.daily.math && x!==st.daily.phy; })[0];
+          st.per[dueId]={b:1,n:now,r:1,w:0,f:now-1};
+          document.querySelector('[data-tab="home"]').click();
+          L('due-hero='+T(q('#revToday')));
+          L('due-done='+T(q('#revDone')));
+          L('due-btn='+T(q('#btnToday')));
+          L('due-link='+(q('#btnReviewToday') && !q('#btnReviewToday').classList.contains('hidden')?1:0));
+          var ts=window.__SLZ.build('today');
+          L('due-in-today='+(ts.ids.indexOf(dueId)>=0?1:0));
+          L('due-title='+ts.title);
+          q('#btnToday').click();
+          L('due-open='+(q('#study').classList.contains('on')?1:0));
+          L('due-tag='+(T(q('#stBody .qmeta')).indexOf('昨日复习')>=0?1:0));
+          q('#btnClose').click();
+
+          L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
+          L('theme='+document.documentElement.getAttribute('data-theme'));
+          report();
+        }, 220);
+      }, 260);
+    }, 320);
+  }
+  setTimeout(phase1, 300);
+})();
+</script>
+"""
+
+
+def find_browser():
+    for p in CHROME_CANDIDATES:
+        if os.path.exists(p):
+            return p
+    return None
+
+
+def main():
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+    except Exception:
+        pass
+    if not os.path.exists(SRC):
+        print('[check] 缺少产物，先运行 python tools/build.py')
+        return 2
+    with open(SRC, 'r', encoding='utf-8') as f:
+        html = f.read()
+    html = html.replace('</body>', TEST_JS + '\n</body>')
+    tmpdir = tempfile.mkdtemp(prefix='slz_check_')
+    page = os.path.join(tmpdir, 'test.html')
+    with open(page, 'w', encoding='utf-8') as f:
+        f.write(html)
+
+    browser = find_browser()
+    if not browser:
+        print('[check] 没找到 Chrome/Edge')
+        return 2
+
+    cmd = [
+        browser,
+        '--headless=new',
+        '--disable-gpu',
+        '--no-first-run',
+        '--no-default-browser-check',
+        '--user-data-dir=' + os.path.join(tmpdir, 'profile'),
+        '--virtual-time-budget=16000',
+        '--dump-dom',
+        'file:///' + page.replace('\\', '/'),
+    ]
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    dom = r.stdout
+    m = re.search(r'<pre id="TESTOUT">(.*?)</pre>', dom, re.S)
+    if not m:
+        print('[check] 没拿到测试结果，可能是脚本崩溃')
+        print((r.stderr or '')[-1500:])
+        print('临时页面：', page)
+        return 1
+    out = m.group(1)
+    print(out)
+
+    bad = [ln for ln in out.splitlines()
+           if 'JS-ERROR' in ln or 'CONSOLE-ERROR' in ln or 'MISS-TOKEN' in ln or '数据自检' in ln]
+
+    def need(text, msg):
+        if text not in out:
+            bad.append(msg)
+
+    need('data=40+32', '题库条数不是 40+32')
+    need('dup=0', '有重复 id')
+    need('why-mismatch=0', '有题目的依据条数与步骤不一致')
+    need('min-steps=3', '有推导少于 3 步')
+    need('books=11', '章节卡数量不对')
+    need('daily-cards=2', '首页今日推导卡不是 2 张')
+    need('toolstrip=1', '首页没有今天的工具条')
+    need('plan=2', '今日目标不是 2')
+    need('daily-subj=ok', '每日两道不是一数学一物理')
+    need('today-first=ok', '今日队列没有把两道推导排在前面')
+    need('today-back=0', '全新存档不应该有回炉题')
+    need('newbase=6/3', '补基础没有按 3 数学 3 物理取题')
+    need('back-same-day=0', '今天刚练过的题被当天回炉了')
+    need('extra=0', '候补区混进了非答案步骤')
+    need('ok-verdict=verdict ok', '正确路径未通过')
+    need('ok-steps=6', '正确后推导链没有 6 步')
+    need('ok-why=6', '正确后依据没有展开 6 条')
+    need('fav-on=1', '收藏开关不对')
+    need('finish-rows=1', '结算页逐题清单数量不对')
+    need('finish-row-st=推对', '结算页逐题状态不对')
+    need('punch-img=1', '打卡图没有生成 PNG')
+    need('random-btn=1', '结算页没有随机换一组')
+    need('random-n=5', '随机换一组数量不对')
+    need('random-study=1', '随机换一组没有进入练习')
+    need('bad-verdict=verdict bad', '错误路径未通过')
+    need('bad-break=1', '断链没有指出断点')
+    need('bad-steps=6', '正确推导没有展开 6 步')
+    need('retry-empty=6', '断链后重考没有重置')
+    need('retry-pool=6', '断链后候补步骤数量不对')
+    need('retry-hint=提示', '重考没有清掉上一次的提示状态')
+    need('retry-hintbox=1', '重考还留着上一次的依据框')
+    need('retry-tag=重考', '重考位没有标出「重考」')
+    need('hint-why=1', '第一次提示没有给依据')
+    need('hint-why-text=1', '提示框里没有「依据」二字')
+    need('hint-first=1', '第一次提示的计数不对')
+    need('hint-highlight-1=0', '第一次提示就把答案高亮了')
+    need('hint=1', '第二次提示没有高亮可接步骤')
+    need('hint-count=2', '提示次数超过两层')
+    need('hint-cap=2', '提示用完后还能继续加次数')
+    need('alt-verdict=verdict ok', '并列分支换顺序后被误判为错')
+    need('alt-steps=4', '并列分支的推导链没有展开 4 步')
+    need('vec-tags=4', '步骤里的向量没有画成头顶箭头')
+    need('vec-raw=1', '链条里还残留 →OP 的旧写法')
+    need('detail-vec=4', '正确推导里的向量没有画成头顶箭头')
+    need('detail-raw=1', '正确推导里还残留 →OP 的旧写法')
+    need('syn-toolpre=4', '综合串联题作答前没有列出 4 个工具')
+    need('syn-verdict=verdict ok', '综合串联题的正确链没有判定通过')
+    need('syn-steps=7', '综合串联题的推导链没有 7 步')
+    need('syn-utags=7', '综合串联题的步骤没有工具标签')
+    need('syn-toolbox=1', '综合串联题没有出现工具分工卡')
+    need('syn-tools=4', '工具分工卡的工具数量不对')
+    need('tool-verdict=verdict ok', '向量综合题的链没有判对')
+    need('tool-vec=2', '工具分工里的向量没有画成头顶箭头')
+    need('tool-raw=1', '工具分工里还残留 →AB 的旧写法')
+    need('chop-box=6', '数学那道斩没有拉到最高档')
+    need('chop-box2=6', '物理那道斩没有拉到最高档')
+    need('celebrate=1', '今日两道完成没有庆祝')
+    need('today-label=复盘今日两道', '两道完成后按钮没有变成复盘')
+    need('review-sheet=1', '今日复盘弹层没打开')
+    need('review-go=1', '今日复盘缺少再推一遍')
+    need('review-blocks=2', '今日复盘不是两道推导')
+    need('curve=1', '曲线页没打开')
+    need('bars=11', '各章掌握度不是 11 行')
+    need('break-rows=1', '断链统计没有记下断的那一步')
+    need('break-name=三角函数', '断链统计没有落到对应章节')
+    need('break-cap=共 1 次', '断链统计的总数不对')
+    need('break-open=1', '点断点排行没有打开重推')
+    need('break-title=断点重推', '断点重推的标题不对')
+    need('sheet=1', '题库详情没打开')
+
+    mtool = re.search(r'tool-text=(\d+)', out)
+    if not mtool or int(mtool.group(1)) < 1:
+        bad.append('今天的工具没有名字')
+
+    mrows = re.search(r'search-rows=(\d+)', out)
+    if not mrows or int(mrows.group(1)) < 1:
+        bad.append('搜索没有返回结果')
+
+    msteps = re.search(r'sheet-steps=(\d+)', out)
+    mwhy = re.search(r'sheet-why=(\d+)', out)
+    if not msteps or not mwhy or int(msteps.group(1)) < 3 or msteps.group(1) != mwhy.group(1):
+        bad.append('详情里的步骤与依据数量不一致')
+
+    me = re.search(r'me-total=(\d+)', out)
+    if not me or int(me.group(1)) < 1:
+        bad.append('我的页累计推导没有增加')
+    need('heat-cells=14', '最近 14 天的格子数量不对')
+    need('heat-today=1', '今天没有在热力图上标出来')
+    need('heat-cap=1', '热力图没有统计文案')
+    need('fw-sheet=1', '知识框架弹层没打开')
+    need('fw-rows=16', '知识框架的条目数量不对')
+    need('fw-go=1', '知识框架缺少去练习的入口')
+    need('tool-sheet=1', '今天的工具弹层没打开')
+    need('tool-ex=1', '今天的工具缺少示例入口')
+    need('social-items=2', '作者名片不是两个账号')
+    need('social-svg=2', '作者名片图标没有渲染成 SVG')
+    need('social-douyin=1', '抖音账号没有进名片')
+    need('social-github=1', 'GitHub 账号没有进名片')
+    need('watermark=王振宇', '页面水印没有显示作者名')
+    need('due-hero=1', '首页没有显示待复习数量')
+    need('due-btn=继续复习（1）', '有到期复习时按钮没有切到继续复习')
+    need('due-link=1', '有到期复习时没有复盘入口')
+    need('due-in-today=1', '到期的旧题没有进入今日队列')
+    need('due-open=1', '点继续复习没有打开')
+    need('due-tag=1', '昨日新学的题没有昨日复习标记')
+    need('foot=1', '我的页页脚没有题库统计')
+
+    if bad:
+        print('\n[check] FAIL')
+        for b in bad:
+            print(' -', b)
+        return 1
+    print('\n[check] PASS')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

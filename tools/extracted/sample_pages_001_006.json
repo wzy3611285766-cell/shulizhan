@@ -1,0 +1,814 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "generated_at": "2026-11-08",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：3× 渲染图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages_sampled": 6,
+    "numbered_exercises": 0,
+    "knowledge_items": 32,
+    "formulas": 82
+  },
+  "pages": [
+    {
+      "page": 1,
+      "type": "cover",
+      "header": null,
+      "title": "梦言数学 / 初高中方程运算表",
+      "text_blocks": [
+        "梦言数学",
+        "初高中方程运算表"
+      ],
+      "items": [],
+      "page_confidence": "high",
+      "notes": "封面页，无公式、无题目。"
+    },
+    {
+      "page": 2,
+      "type": "preface",
+      "header": null,
+      "title": "前言：",
+      "text_blocks": [
+        "前言：\n各位家长、同学大家好\n简单介绍一下自己，我叫梦言，高考数学146，665分提前批进入香港中文大学，作为一名数学和物理的双科目老师，我出的课程从初升高到高中再到大学和竞赛以及考研内容。我的课程每年保底有30人进到清华和北大，考研去到985/211院校的同学每年会向我报喜。目前很多数学教师来和我学习高中数学，学如何教好孩子。所以我和大家平时见过的高中老师，讲的内容本质不同。\n市面上很少有老师系统总结方程表，部分老师也不重视方程运算。但方程运算等同于知识吸收速度。孩子方程熟练，自然听课速度快。平时听课能跟上，下课做练习题轻松，也就不用再去补课班补课。市面上很少有老师系统总结方程表，部分老师也不重视方程运算。但方程运算等同于知识吸收速度。孩子方程熟练，自然听课速度快。平时听课能跟上，下课做练习题轻松，也就不用再去补课班补课。这个道理说起来轻松简单，但是不会有老师为孩子真正的去总结从初中开始到高中结束的全部方程内容。所以这份方程表是我多年计算总结的全部内容，不管你是怎么拿到手的，它都格外的珍贵。不要用价格去定义他的价值。\n方程表如何使用：\n方程表当中，孩子觉得很简单的方程，可以默写一遍。孩子完全没学过的方程，可以暂时跳过。孩子感觉能学会的方程，可以抄写三遍。\n孩子实在看不懂可以直接问助教老师找课（梦言通解私教营），课程中我详细推导了所有方程运算。孩子对于方程运算每个人的弱点和算理的学习都是个性化的，如果不能自学，就请不要浪费时间咨询老师如何一对一诊断问题\n高考数学的四种能力：\n平时的数学老师只会告诉你，学不明白，就补课补基础知识，分数有瓶颈，就多刷题。\n但实际高考数学学习有四项能力。方程运算、基础知识、分析方法，应试能力四项能力是递进关系。数学的学习应该是先掌握方程运算，再学习基础知识，掌握分析方法，最后刷题积累应试能力。孩子学不明白数学往往是弄反了数学学习的顺序，或者缺少某个数学环节。只要孩子补上了每个环节，就会很快的提升。\n方程运算是数学学习的根本，如果孩子高中数学上课听不懂，听的慢，需要补课，一定要先补代数函数方程这两个大块是决定孩子学习速度的运算工具。分析方法是数学做题的根本，如果孩子刷题刷不明白，一定要先学分析方法。\n我的课程：\n我所有的课程就是按照方程运算、基础知识、分析方法、习题实战的方式设计的。\n数学通解私教营：梦言和助教老师团队全程跟进以培养孩子自己的学习节奏为主。通过考试知道孩子本身弱点，做针对性的一对一学习，先补速度再补弱，最后做拔高。而很多基础好的孩子要拼的也是自己的节奏能否领先学校，以便拉长最后高考综合内容的总训练时间。培养同学高考数学的更高上限。\n如果各位家长同学有需要可以联系我们的助教老师，了解课程。\n你想让你的孩子真的学明白数学，现在就让他从方程运算练起，我可以很明确的说，你想让孩子数学翻盘，这是必须要学的内容，孩子如果知识机械的拉时长，会学的又累又痛苦。效率是永远涨不上去的，一定要从根源上去改孩子的学习路径。"
+      ],
+      "items": [],
+      "page_confidence": "high",
+      "notes": "全文由 PDF 文本层直接取得，非图片识别，正文无数学公式；原文存在重复段落（“市面上很少有老师……补课班补课”整段重复一次），照原样保留未删改。"
+    },
+    {
+      "page": 3,
+      "type": "promo",
+      "header": null,
+      "title": "右侧助教老师二维码 / 咨询课程内容",
+      "text_blocks": [
+        "右侧助教老师二维码\n咨询课程内容\n\n方程运算表使用方式：\n全程参考梦言的方程运算表，抄写方程运算表目录，背诵目录，并且流利的复述目录，按照方程运算表的目录顺序整理方程，会的方程记到笔记本当中，不会的方程抄写三遍整理到笔记本当中，实在不会的暂时跳过，写一本属于自己的简化版运算表。写出第一个版本，命名为1.0版本，在接下来的学习中，做题使用到运算时，查表，遇到考试不会的运算时，查表，遇到新的运算总结到方程运算表当中。不断迭代2.0版本，3.0版本。考试之前翻看即可。\n写方程运算表的同时，观看梦言课程，课程详细讲述了各类方程的求解方法，同学可以总结求解方法。"
+      ],
+      "items": [],
+      "page_confidence": "high",
+      "notes": "含二维码图片一张（已忽略图像内容），正文无数学公式。"
+    },
+    {
+      "page": 4,
+      "type": "mindmap",
+      "header": "解方程　小学初中高中全部方程总结　例子",
+      "title": "小学初中高中全部方程总结",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 4,
+          "index": "P4-01",
+          "section": "代数方程 > 多项式方程",
+          "stem": "一元一次",
+          "formulas": [
+            {
+              "latex": "kx+b=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "总览图左列为分类，中列为方程形式，右列为例子。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-02",
+          "section": "代数方程 > 多项式方程",
+          "stem": "一元二次",
+          "formulas": [
+            {
+              "latex": "ax^2+bx+c=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-03",
+          "section": "代数方程 > 多项式方程",
+          "stem": "一元高次",
+          "formulas": [
+            {
+              "latex": "a_n x^n+a_{n-1}x^{n-1}+\\cdots+a_1 x+a_0=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图以 a_n、a_{n-1} 表示系数；右列例子：(a+b)^n、(a+b+c)^n（见 P4-04）。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-04",
+          "section": "代数方程 > 多项式方程 > 一元高次（例子）",
+          "stem": "一元高次的例子",
+          "formulas": [
+            {
+              "latex": "(a+b)^n",
+              "display": true
+            },
+            {
+              "latex": "(a+b+c)^n",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "属于图中“例子”列，非独立方程。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-05",
+          "section": "代数方程 > 多项式方程",
+          "stem": "二元一次",
+          "formulas": [
+            {
+              "latex": "\\begin{cases} a_{11}x+a_{12}y=b_1 \\\\ a_{21}x+a_{22}y=b_2 \\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "Ax+By+C=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第二式为该类的直线一般式例子。下标写法为手写 a_{11}、a_{12} 等。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-06",
+          "section": "代数方程 > 多项式方程",
+          "stem": "二元二次 / 等价代换方程",
+          "formulas": [
+            {
+              "latex": "\\{x_1+x_2,\\ x_1x_2,\\ x_1^2\\pm x_2^2,\\ x_1/x_2\\}\\ \\text{任取两个}\\ \\Rightarrow\\ \\{x_1,\\ x_2\\}",
+              "display": false
+            },
+            {
+              "latex": "\\begin{cases} \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 \\\\[4pt] y=kx+h \\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases} \\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2} \\\\[4pt] x=ty+m \\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "Ax^2+Bxy+Cy^2+Dx+Ey+F=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“任取两个”为手写中文夹在公式中，按原样保留；箭头符号写法近似 ⇒/⇔，存疑。第二组只写了双曲线左端，未写 =1。y=kx+h 的 h 与 x=ty+m 的 m 为手写字母。",
+          "confidence": "medium"
+        },
+        {
+          "page": 4,
+          "index": "P4-07",
+          "section": "代数方程",
+          "stem": "绝对值方程",
+          "formulas": [
+            {
+              "latex": "y=|x+1|-|x+3|",
+              "display": true
+            },
+            {
+              "latex": "|x^2-2x+3|+|x^2-4|=2",
+              "display": true
+            },
+            {
+              "latex": "||a|-|b||\\le|a\\pm b|\\le|a|+|b|",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-08",
+          "section": "代数方程",
+          "stem": "分式方程",
+          "formulas": [
+            {
+              "latex": "y=x\\pm\\dfrac{1}{x}",
+              "display": true
+            },
+            {
+              "latex": "y=\\dfrac{t^3-2t^2+3t-4}{(t-1)(t^2+1)}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{2t}{1+t^2}-3\\dfrac{1-t^2}{1+t^2}+t=2",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第三式中间的 3 与分式相乘，按“-3·(1-t²)/(1+t²)”录入；t 为正切半角代换参数。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-09",
+          "section": "代数方程",
+          "stem": "根式方程",
+          "formulas": [
+            {
+              "latex": "y=\\sqrt{1-x^2}+\\lambda",
+              "display": true
+            },
+            {
+              "latex": "\\sqrt{(a-c)^2+y^2}+\\sqrt{(x+c)^2+y^2}=2a",
+              "display": true
+            },
+            {
+              "latex": "y=\\dfrac{1+t}{\\sqrt{t^2+3t+2}}",
+              "display": true
+            },
+            {
+              "latex": "\\sqrt{x^2-2x+3}+\\sqrt{x+4}=3",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第二式两个根号内分别为 (a-c)² 与 (x+c)²，字母 a/x 不一致，按原图照录，疑为手写笔误。",
+          "confidence": "medium"
+        },
+        {
+          "page": 4,
+          "index": "P4-10",
+          "section": "函数方程 > 六种初等函数",
+          "stem": "常函数 / 幂函数 / 指数函数 / 对数函数 / 三角函数",
+          "formulas": [
+            {
+              "latex": "y=c",
+              "display": true
+            },
+            {
+              "latex": "y=x^a",
+              "display": true
+            },
+            {
+              "latex": "y=a^x",
+              "display": true
+            },
+            {
+              "latex": "y=\\log_a x",
+              "display": true
+            },
+            {
+              "latex": "y=\\sin x,\\quad y=\\cos x,\\quad y=\\tan x",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“六种初等函数”含反三角函数（见 P4-11）。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-11",
+          "section": "函数方程 > 六种初等函数（例子）",
+          "stem": "三角函数的例子",
+          "formulas": [
+            {
+              "latex": "\\sin x=\\cos\\left(3x+\\dfrac{\\pi}{6}\\right)",
+              "display": true
+            },
+            {
+              "latex": "\\sin A=\\sin B",
+              "display": true
+            },
+            {
+              "latex": "\\sin(wx+\\varphi)=1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "属“例子”列。φ 手写形似 f。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-12",
+          "section": "函数方程 > 六种初等函数",
+          "stem": "反三角函数（超纲内容）",
+          "formulas": [
+            {
+              "latex": "y=\\sin^{-1}x,\\quad y=\\cos^{-1}x,\\quad y=\\tan^{-1}x",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图把 -1 写在函数名右上角，按反三角函数记号录入。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-13",
+          "section": "超越函数 / 超越方程",
+          "stem": "超越方程（无法转化成多项式的方程）",
+          "formulas": [
+            {
+              "latex": "x e^x,\\quad \\dfrac{e^x}{x},\\quad x\\ln x,\\quad \\dfrac{\\ln x}{x}",
+              "display": true
+            },
+            {
+              "latex": "e^x+x",
+              "display": true
+            },
+            {
+              "latex": "e^x,\\quad \\ln x,\\quad \\sin x,\\quad \\cos x,\\quad \\tan x",
+              "display": true
+            },
+            {
+              "latex": "x^2,\\quad x,\\quad \\dfrac{1}{x}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图是三个方框内的函数清单相加，表示“由这些函数组合而成”，并非一个等式；第一框下方另写 e^x+x。方框内各项为并列，非乘法。",
+          "confidence": "medium"
+        },
+        {
+          "page": 4,
+          "index": "P4-14",
+          "section": "超越函数 / 超越方程",
+          "stem": "二元函数分析（超纲内容）",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "仅有分类文字，未写公式。",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-15",
+          "section": "超越函数 / 超越方程",
+          "stem": "参数方程 极坐标方程",
+          "formulas": [
+            {
+              "latex": "\\begin{cases} x=f(t) \\\\ y=g(t) \\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases} x=\\rho\\cos\\theta \\\\ y=\\rho\\sin\\theta \\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "high"
+        },
+        {
+          "page": 4,
+          "index": "P4-16",
+          "section": "代数方程",
+          "stem": "复数方程",
+          "formulas": [
+            {
+              "latex": "z=a+bi",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{z}{z-1}=i",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写的 z 带一撇/斜杠以区别数字 2，图中分子分母的 z 均有此笔画，按 z（非共轭 z̄）录入。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "整页为“解方程”总体分类图（左列分类、中列方程形式、右列例子），并非编号练习题。中文标签印刷体清晰；公式全部为手写体风格，个别字母/符号需按上下文判断，逐条见 items.notes。"
+    },
+    {
+      "page": 5,
+      "type": "mindmap",
+      "header": null,
+      "title": "抽象函数方程 / 解方程方法的四个方向",
+      "text_blocks": [
+        "以上方程求解，小学初中学习三分之一，高中学习三分之一，超纲内容三分之一",
+        "解方程方法大体分成四个方向，四个方向基本可以用到研究生，方程运算，数值逼近，图像模拟，算法优化",
+        "方程运算：我们已知的可解的方程，解存在唯一，通过代数运算体系、导数运算体系得到方程的解。",
+        "数值求解：使用数值方法，估算方程的解，或逼近方程的解，例如二分法、牛顿法",
+        "图像模拟：描点强行画出函数图像，或者通过多项式拟合，函数性质，得到大致的函数图像，也可以使用desmo、geogebra做模拟图像",
+        "算法优化：在有限的时间，有限的算力下，得到更优的解，画出问题的流程图，并对流程图的计算顺序，自由度，控制的复杂程度进行优化。",
+        "梦言小贴士：同学可以先了解具体方程如何求解，求解方程的最后，详细描述了四种方法求解方程的一般流程",
+        "主要从四个方面观察方程"
+      ],
+      "items": [
+        {
+          "page": 5,
+          "index": "P5-01",
+          "section": "抽象函数方程 > 函数性质方程",
+          "stem": "函数性质方程",
+          "formulas": [
+            {
+              "latex": "f(x)=f(-x)",
+              "display": true
+            },
+            {
+              "latex": "f(x)+f(-x)=0",
+              "display": true
+            },
+            {
+              "latex": "f(a-x)=f(a+x)",
+              "display": true
+            },
+            {
+              "latex": "f(a-x)+f(a+x)=2b",
+              "display": true
+            },
+            {
+              "latex": "f(x+T)=f(x)",
+              "display": true
+            },
+            {
+              "latex": "A f(wx+\\varphi)+b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "最后一项开头的 A 为大写手写体；φ 手写形似 f，按常用记号录为 φ。",
+          "confidence": "high"
+        },
+        {
+          "page": 5,
+          "index": "P5-02",
+          "section": "抽象函数方程 > 抽象函数方程（超纲内容）",
+          "stem": "抽象函数方程（超纲内容）",
+          "formulas": [
+            {
+              "latex": "f(x+y)=f(x)+f(y)",
+              "display": true
+            },
+            {
+              "latex": "f(xy)=f(x)+f(y)",
+              "display": true
+            },
+            {
+              "latex": "f(x+y)=f(x)f(y)",
+              "display": true
+            },
+            {
+              "latex": "f(xy)=f(x)f(y)",
+              "display": true
+            },
+            {
+              "latex": "f(a-x)=x+f(a+x)",
+              "display": true
+            },
+            {
+              "latex": "2f(x)+f\\left(\\dfrac{1}{x}\\right)=3x",
+              "display": true
+            },
+            {
+              "latex": "f\\left(x-\\dfrac{1}{x}\\right)=x^2+\\dfrac{1}{x^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第三行 f(a-x)=x+f(a+x) 中的 x 写法较小且位置偏低，按 x 录，存疑。",
+          "confidence": "medium"
+        },
+        {
+          "page": 5,
+          "index": "P5-03",
+          "section": "微分方程（超纲内容）",
+          "stem": "微分方程（超纲内容）",
+          "formulas": [
+            {
+              "latex": "x f'(x)+k f(x)",
+              "display": true
+            },
+            {
+              "latex": "f(x)+k f'(x)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图只写了两段表达式（无等号），不是完整方程；撇号为手写小撇，位置按 f'(x) 录，存疑。",
+          "confidence": "low"
+        },
+        {
+          "page": 5,
+          "index": "P5-04",
+          "section": "数列方程 差分方程",
+          "stem": "数列方程 差分方程",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "仅有分类文字，未写公式。",
+          "confidence": "high"
+        },
+        {
+          "page": 5,
+          "index": "P5-05",
+          "section": "正文（说明）",
+          "stem": "解方程方法的四个方向",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "正文照录：解方程方法大体分成四个方向，四个方向基本可以用到研究生，方程运算，数值逼近，图像模拟，算法优化。后文分别解释：方程运算（已知的可解方程，解存在唯一，通过代数运算体系、导数运算体系得到解）；数值求解（数值方法估算或逼近，例如二分法、牛顿法）；图像模拟（描点画图或多多项式拟合，也可用 desmo、geogebra）；算法优化（有限时间与算力下求更优解，画流程图并优化计算顺序、自由度、复杂程度）。",
+          "confidence": "high"
+        },
+        {
+          "page": 5,
+          "index": "P5-06",
+          "section": "正文（说明）",
+          "stem": "以上方程求解，小学初中学习三分之一，高中学习三分之一，超纲内容三分之一",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原文照录。",
+          "confidence": "high"
+        },
+        {
+          "page": 5,
+          "index": "P5-07",
+          "section": "正文（说明）",
+          "stem": "梦言小贴士：同学可以先了解具体方程如何求解，求解方程的最后，详细描述了四种方法求解方程的一般流程",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原文照录。",
+          "confidence": "high"
+        },
+        {
+          "page": 5,
+          "index": "P5-08",
+          "section": "手写草图",
+          "stem": "主要从四个方面观察方程",
+          "formulas": [
+            {
+              "latex": "\\text{方程}\\begin{cases}\\text{运算}\\\\\\text{形式}\\\\\\text{解}\\\\\\text{解法}\\end{cases}",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "右下角为手写草图，另有“例如”“一元二次”“齐次”“存在唯一”“通解”“特解”“代数”“数值”等零散字迹，笔画连写难以逐字确认，未强行补全；□ 表示不可辨字。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "上半页延续第4页的分类图（抽象函数方程、微分方程、数列方程），下半页为印刷体正文（文本层取得）+ 右下角手写草图。文本层原始抽取顺序是乱的，此处已按版面阅读顺序重排。"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "header": "方程求解大全",
+      "title": "代数方程 多项式方程",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 6,
+          "index": "P6-01",
+          "section": "一元一次方程",
+          "stem": "一元一次方程 kx+b=0 的解",
+          "formulas": [
+            {
+              "latex": "kx+b=0",
+              "display": true
+            },
+            {
+              "latex": "kx=-b",
+              "display": true
+            },
+            {
+              "latex": "k\\ne 0:\\quad x=-\\dfrac{b}{k}",
+              "display": true
+            },
+            {
+              "latex": "k=0,\\ b=0:\\quad x\\in\\mathbb{R}\\ \\text{（无穷多解）}",
+              "display": true
+            },
+            {
+              "latex": "k=0,\\ b\\ne 0:\\quad \\text{无解}",
+              "display": true
+            }
+          ],
+          "answer": "k≠0 时唯一解 x=-b/k；k=0,b=0 时无穷多解；k=0,b≠0 时无解",
+          "answer_kind": "答案",
+          "notes": "右侧三种情形为页面上已给出的结论，不是练习题答案；“唯一解/无穷多解/无解”为图中原文。",
+          "confidence": "high"
+        },
+        {
+          "page": 6,
+          "index": "P6-02",
+          "section": "一元一次函数",
+          "stem": "一元一次函数 y=kx+b",
+          "formulas": [
+            {
+              "latex": "y=kx+b",
+              "display": true
+            },
+            {
+              "latex": "y'=k",
+              "display": true
+            },
+            {
+              "latex": "k=\\dfrac{\\Delta y}{\\Delta x}",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "配有坐标系示意图，标出与 y 轴交点 (0,b)；旁边手写“斜率: k=Δy/Δx”“截距: b”，并有 k、b 变化时直线旋转/平移的箭头示意图（k↑、k↓、b↑、b↓）。",
+          "confidence": "high"
+        },
+        {
+          "page": 6,
+          "index": "P6-03",
+          "section": "一元一次不等式",
+          "stem": "一元一次不等式 kx+b≥0（k≠0）",
+          "formulas": [
+            {
+              "latex": "kx+b\\ge 0\\quad(k\\ne 0)\\quad y=kx+b\\ \\text{连续函数}",
+              "display": true
+            },
+            {
+              "latex": "kx+b=0\\ \\Rightarrow\\ x=-\\dfrac{b}{k}",
+              "display": true
+            },
+            {
+              "latex": "\\left(-\\infty,\\ -\\dfrac{b}{k}\\right),\\quad \\left(-\\dfrac{b}{k},\\ +\\infty\\right)",
+              "display": true
+            },
+            {
+              "latex": "k>0:\\ \\left(-\\dfrac{b}{k},+\\infty\\right)+,\\quad \\left(-\\infty,-\\dfrac{b}{k}\\right)-",
+              "display": true
+            },
+            {
+              "latex": "k<0:\\ \\left(-\\dfrac{b}{k},+\\infty\\right)-,\\quad \\left(-\\infty,-\\dfrac{b}{k}\\right)+",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "图中“求零点”“分区间”“判大小”为解题步骤提示；正负号 +/− 表示该区间上函数值的符号。",
+          "confidence": "medium"
+        },
+        {
+          "page": 6,
+          "index": "P6-04",
+          "section": "一元二次方程",
+          "stem": "一元二次方程的配方过程",
+          "formulas": [
+            {
+              "latex": "ax^2+bx+c=0\\quad(a>0)",
+              "display": true
+            },
+            {
+              "latex": "a\\left(x^2+\\dfrac{b}{a}x+\\dfrac{b^2}{4a^2}\\right)-\\dfrac{b^2}{4a}+c=0",
+              "display": true
+            },
+            {
+              "latex": "a\\left(x+\\dfrac{b}{2a}\\right)^2=\\dfrac{b^2-4ac}{4a}",
+              "display": true
+            },
+            {
+              "latex": "\\left(x+\\dfrac{b}{2a}\\right)^2=\\dfrac{b^2-4ac}{4a^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第一行写给 a>0；四行为原图从左到右的配方推导链。",
+          "confidence": "high"
+        },
+        {
+          "page": 6,
+          "index": "P6-05",
+          "section": "一元二次方程",
+          "stem": "判别式与求根公式",
+          "formulas": [
+            {
+              "latex": "\\Delta=b^2-4ac",
+              "display": true
+            },
+            {
+              "latex": "\\Delta>0:\\quad x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+              "display": true
+            },
+            {
+              "latex": "\\Delta=0:\\quad x=-\\dfrac{b}{2a}",
+              "display": true
+            },
+            {
+              "latex": "\\Delta<0:\\quad x=\\dfrac{-b\\pm\\sqrt{4ac-b^2}\\,i}{2a}",
+              "display": true
+            }
+          ],
+          "answer": "Δ>0 两个实数解；Δ=0 一个实数解；Δ<0 两个复数解",
+          "answer_kind": "答案",
+          "notes": "三种情形后的中文为图中原文（“两个实数解/一个实数解/两个复数解”）。Δ<0 的根号内为 4ac-b²，注意与原求根公式的 b²-4ac 相反。",
+          "confidence": "high"
+        },
+        {
+          "page": 6,
+          "index": "P6-06",
+          "section": "一元二次方程",
+          "stem": "两根与因式分解",
+          "formulas": [
+            {
+              "latex": "ax^2+bx+c=a(x-x_1)(x-x_2)=ax^2-a(x_1+x_2)x+ax_1x_2",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图先写“ax²+bx+c=0 两个解为 x₁,x₂”，再写此恒等式。",
+          "confidence": "high"
+        },
+        {
+          "page": 6,
+          "index": "P6-07",
+          "section": "一元二次方程",
+          "stem": "韦达定理",
+          "formulas": [
+            {
+              "latex": "\\begin{cases} x_1+x_2=-\\dfrac{b}{a} \\\\[4pt] x_1x_2=\\dfrac{c}{a} \\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "high"
+        },
+        {
+          "page": 6,
+          "index": "P6-08",
+          "section": "一元二次方程",
+          "stem": "已知两根和 m 与积 n 时的常用变形",
+          "formulas": [
+            {
+              "latex": "\\text{已知}\\begin{cases} x_1+x_2=m \\\\ x_1x_2=n \\end{cases}",
+              "display": false
+            },
+            {
+              "latex": "|x_1-x_2|=\\sqrt{(x_1-x_2)^2}=\\sqrt{(x_1+x_2)^2-4x_1x_2}=\\sqrt{m^2-4n}",
+              "display": true
+            },
+            {
+              "latex": "x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=m^2-2n",
+              "display": true
+            },
+            {
+              "latex": "x_1^3+x_2^3=(x_1+x_2)(x_1^2-x_1x_2+x_2^2)=m(m^2-3n)=m^3-3mn",
+              "display": true
+            },
+            {
+              "latex": "|x_1^3-x_2^3|=|x_1-x_2|(x_1^2+x_1x_2+x_2^2)=\\sqrt{m^2-4n}\\,(m^2-n)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页脚有二维码贴图，右端被遮挡：m³-3mn 末尾与 (m²-n) 之后的字符不可见，按可见部分录入。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页开始进入具体方程逐类讲解（一元一次方程/函数/不等式、一元二次方程）。全部为手写公式 + 印刷体小标题；页脚二维码遮挡了右下角公式末端。"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数理斩 · 电路题样张</title>
+<style>
+:root{
+  --bg:#FFF8E9; --bg2:#FDF3DC; --card:#FFFFFF;
+  --ink:#2B2118; --ink2:#7A6857; --ink3:#8F7B67;
+  --brand:#FFC53D; --green:#22A05B; --greenBg:#E8F7EF;
+  --phy:#3A6FD5; --phyBg:#E9EFFC;
+  --line:#EFE2C6; --radius:18px; --sh:0 4px 0 rgba(43,33,24,.07);
+  --font-ui:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --font-num:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --font-kai:"Kaiti SC","STKaiti","KaiTi","楷体",serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-ui);font-size:15px;line-height:1.7;padding:20px 14px 60px}
+h1{font-size:17px;margin:0 0 4px}
+.sub{font-size:12px;color:var(--ink3);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--sh);padding:16px;margin:0 0 16px}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:var(--phy);background:var(--phyBg);border-radius:8px;padding:2px 8px;margin-bottom:8px}
+.q{font-family:var(--font-kai);font-size:16px}
+.q b{font-family:var(--font-num)}
+.ckt{display:block;width:100%;max-width:380px;margin:10px auto 6px;color:var(--ink)}
+.ckt text{font-family:var(--font-num);font-size:12px;fill:currentColor}
+.steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;font-family:var(--font-num);font-size:14.5px;padding:3px 0}
+.steps li::before{content:"第" counter(s) "步";font-family:var(--font-ui);font-size:11px;color:var(--ink3);background:var(--bg2);border-radius:6px;padding:1px 6px;margin-right:8px}
+.exp{margin-top:10px;font-size:13px;color:var(--ink2);background:var(--greenBg);border-radius:12px;padding:10px 12px}
+.exp b{color:var(--green)}
+</style>
+</head>
+<body>
+
+<h1>电路题样张 · 电压表 / 电流表</h1>
+<div class="sub">电路图全部为内联 SVG 手绘元件，无外部图片，跟随主题变色</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="c-cell">
+    <line x1="-4" y1="-15" x2="-4" y2="15" stroke="currentColor" stroke-width="2"/>
+    <line x1="4" y1="-8" x2="4" y2="8" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <g id="c-res">
+    <rect x="-22" y="-9" width="44" height="18" fill="var(--card)" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <g id="c-sw">
+    <circle cx="-16" cy="0" r="2.5" fill="currentColor"/>
+    <circle cx="16" cy="0" r="2.5" fill="currentColor"/>
+    <line x1="-15" y1="0" x2="10" y2="-12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="c-meter">
+    <circle cx="0" cy="0" r="13" fill="var(--card)" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <g id="c-rheo">
+    <rect x="-22" y="-9" width="44" height="18" fill="var(--card)" stroke="currentColor" stroke-width="2"/>
+    <line x1="0" y1="-9" x2="0" y2="-22" stroke="currentColor" stroke-width="2"/>
+    <path d="M-5,-16 L0,-8 L5,-16 Z" fill="currentColor"/>
+  </g>
+</defs></svg>
+
+<!-- 1 串联 -->
+<section class="card">
+  <span class="tag">串联 · 伏安法读数</span>
+  <div class="q">如图，电源电压 <b>6 V</b>，<b>R₁=10 Ω</b>，<b>R₂=20 Ω</b> 串联。求电流表和电压表的示数。</div>
+
+  <svg class="ckt" viewBox="0 0 300 200" role="img" aria-label="串联电路图">
+    <path d="M40,60 H260 V160 H40 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+    <use href="#c-sw" transform="translate(95,60)"/>
+    <use href="#c-res" transform="translate(175,60)"/>
+    <path d="M145,60 V20 H162" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M205,60 V20 H188" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="145" cy="60" r="3" fill="currentColor"/>
+    <circle cx="205" cy="60" r="3" fill="currentColor"/>
+    <g transform="translate(175,20)"><use href="#c-meter"/><text x="0" y="4.5" font-size="13" font-weight="700" text-anchor="middle">V</text></g>
+    <use href="#c-res" transform="translate(260,110) rotate(90)"/>
+    <g transform="translate(150,160)"><use href="#c-meter"/><text x="0" y="4.5" font-size="13" font-weight="700" text-anchor="middle">A</text></g>
+    <use href="#c-cell" transform="translate(40,110) rotate(90)"/>
+    <text x="175" y="47" text-anchor="middle" font-size="11">R₁</text>
+    <text x="238" y="114" text-anchor="end">R₂</text>
+    <text x="95" y="44" text-anchor="middle">S</text>
+    <text x="20" y="116" text-anchor="end" font-size="11">6 V</text>
+  </svg>
+
+  <ol class="steps">
+    <li>R = R₁ + R₂ = 10 + 20 = 30 Ω</li>
+    <li>I = U / R = 6 / 30 = 0.2 A　→ 电流表示数 0.2 A</li>
+    <li>U₁ = I·R₁ = 0.2 × 10 = 2 V　→ 电压表示数 2 V</li>
+  </ol>
+  <div class="exp"><b>易错：</b>串联电流处处相等，电压表测的是 R₁ 两端而不是电源电压；分压按电阻比例，U₁:U₂ = R₁:R₂ = 1:2。</div>
+</section>
+
+<!-- 2 并联 -->
+<section class="card">
+  <span class="tag">并联 · 干路与支路</span>
+  <div class="q">如图，电源电压 <b>3 V</b>，<b>R₁=10 Ω</b>，<b>R₂=15 Ω</b> 并联。干路电流表 A 测总电流，支路电流表 A₂ 测 R₂ 支路。求两只电流表的示数。</div>
+
+  <svg class="ckt" viewBox="0 0 300 200" role="img" aria-label="并联电路图">
+    <path d="M50,50 H250 V150 H50 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M130,50 V150" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M200,50 V150" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="130" cy="50" r="3" fill="currentColor"/>
+    <circle cx="200" cy="50" r="3" fill="currentColor"/>
+    <circle cx="130" cy="150" r="3" fill="currentColor"/>
+    <circle cx="200" cy="150" r="3" fill="currentColor"/>
+    <use href="#c-cell" transform="translate(50,100) rotate(90)"/>
+    <g transform="translate(85,50)"><use href="#c-meter"/><text x="0" y="4.5" font-size="13" font-weight="700" text-anchor="middle">A</text></g>
+    <use href="#c-res" transform="translate(130,100) rotate(90)"/>
+    <g transform="translate(200,78)"><use href="#c-meter"/><text x="0" y="4.5" font-size="11" font-weight="700" text-anchor="middle">A₂</text></g>
+    <use href="#c-res" transform="translate(200,124) rotate(90)"/>
+    <text x="106" y="104" text-anchor="end">R₁</text>
+    <text x="224" y="128" text-anchor="start">R₂</text>
+    <text x="30" y="106" text-anchor="end" font-size="11">3 V</text>
+  </svg>
+
+  <ol class="steps">
+    <li>I₂ = U / R₂ = 3 / 15 = 0.2 A　→ A₂ 示数 0.2 A</li>
+    <li>I₁ = U / R₁ = 3 / 10 = 0.3 A</li>
+    <li>I = I₁ + I₂ = 0.3 + 0.2 = 0.5 A　→ 干路 A 示数 0.5 A</li>
+  </ol>
+  <div class="exp"><b>易错：</b>并联各支路电压相等且等于电源电压；干路电流等于各支路之和，不能拿 R₁+R₂ 当总电阻。</div>
+</section>
+
+<!-- 3 伏安法测电阻 -->
+<section class="card">
+  <span class="tag">伏安法 · 滑动变阻器限流</span>
+  <div class="q">如图，电压表测未知电阻 <b>Rₓ</b> 两端电压，电流表测通过它的电流。某次读数 <b>U=2.4 V，I=0.4 A</b>，求 <b>Rₓ</b>。</div>
+
+  <svg class="ckt" viewBox="0 0 300 200" role="img" aria-label="伏安法测电阻电路图">
+    <path d="M40,60 H260 V160 H40 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+    <use href="#c-sw" transform="translate(95,60)"/>
+    <use href="#c-res" transform="translate(175,60)"/>
+    <path d="M145,60 V20 H162" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M205,60 V20 H188" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="145" cy="60" r="3" fill="currentColor"/>
+    <circle cx="205" cy="60" r="3" fill="currentColor"/>
+    <g transform="translate(175,20)"><use href="#c-meter"/><text x="0" y="4.5" font-size="13" font-weight="700" text-anchor="middle">V</text></g>
+    <g transform="translate(110,160)"><use href="#c-meter"/><text x="0" y="4.5" font-size="13" font-weight="700" text-anchor="middle">A</text></g>
+    <use href="#c-rheo" transform="translate(205,160)"/>
+    <use href="#c-cell" transform="translate(40,110) rotate(90)"/>
+    <text x="175" y="47" text-anchor="middle" font-size="11">Rₓ</text>
+    <text x="95" y="44" text-anchor="middle">S</text>
+    <text x="205" y="188" text-anchor="middle" font-size="11">R′（滑动变阻器）</text>
+    <text x="20" y="116" text-anchor="end" font-size="11">U</text>
+  </svg>
+
+  <ol class="steps">
+    <li>Rₓ = U / I（欧姆定律变形）</li>
+    <li>= 2.4 / 0.4 = 6 Ω</li>
+  </ol>
+  <div class="exp"><b>易错：</b>电流表串联在电路中，电压表并联在待测电阻两端；滑动变阻器在此起<b>限流</b>作用，改变电流以便多次测量。</div>
+</section>
+
+<!-- 4 滑片判断（沿用第3题电路） -->
+<section class="card">
+  <span class="tag">动态电路 · 定性判断</span>
+  <div class="q">沿用第 3 题电路，闭合开关后把滑动变阻器的滑片<b>向右移动</b>，接入电路的电阻变大。判断电流表和电压表示数如何变化。</div>
+
+  <ol class="steps">
+    <li>R′ 增大 → 电路总电阻增大</li>
+    <li>I = U总 / R总 → 电流表示数<b>变小</b></li>
+    <li>U_Rₓ = I·Rₓ，Rₓ 不变、I 变小 → 电压表示数<b>变小</b></li>
+  </ol>
+  <div class="exp"><b>易错：</b>先判断总电阻，再判断干路电流，最后回到被测量那一段；电压表测的是 Rₓ 而不是变阻器，两者变化方向相反。</div>
+</section>
+
+<!-- 5 开关短路 -->
+<section class="card">
+  <span class="tag">开关控制 · 短路判断</span>
+  <div class="q">如图，<b>R₁=10 Ω</b>，<b>R₂=10 Ω</b>，电源电压 <b>6 V</b>。S₁ 闭合后：<br>（1）S₂ 断开时电流表示数；（2）S₂ 闭合时电流表示数。</div>
+
+  <svg class="ckt" viewBox="0 0 330 200" role="img" aria-label="开关短路电路图">
+    <path d="M40,60 H250 V150 H40 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M250,70 H290 V79" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M290,111 V130 H250" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="250" cy="70" r="3" fill="currentColor"/>
+    <circle cx="250" cy="130" r="3" fill="currentColor"/>
+    <use href="#c-sw" transform="translate(80,60)"/>
+    <use href="#c-res" transform="translate(150,60)"/>
+    <use href="#c-res" transform="translate(250,100) rotate(90)"/>
+    <use href="#c-sw" transform="translate(290,95) rotate(90)"/>
+    <g transform="translate(130,150)"><use href="#c-meter"/><text x="0" y="4.5" font-size="13" font-weight="700" text-anchor="middle">A</text></g>
+    <use href="#c-cell" transform="translate(40,105) rotate(90)"/>
+    <text x="80" y="44" text-anchor="middle">S₁</text>
+    <text x="150" y="46" text-anchor="middle">R₁</text>
+    <text x="232" y="104" text-anchor="end">R₂</text>
+    <text x="306" y="100" font-size="11">S₂</text>
+    <text x="20" y="111" text-anchor="end" font-size="11">U</text>
+  </svg>
+
+  <ol class="steps">
+    <li>S₂ 断开：I = U / (R₁+R₂) = 6 / 20 = 0.3 A</li>
+    <li>S₂ 闭合：R₂ 被短路，I = U / R₁ = 6 / 10 = 0.6 A</li>
+  </ol>
+  <div class="exp"><b>易错：</b>与用电器并联的开关闭合后，用电器被<b>短路</b>而不是并联接入；此时总电阻变小、电流变大，电流表示数翻倍。</div>
+</section>
+
+</body>
+</html>

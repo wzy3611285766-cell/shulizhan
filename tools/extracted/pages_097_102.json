@@ -1,0 +1,1129 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102
+  ],
+  "generated_at": "2026-11-11",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：原图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上给出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 6,
+    "numbered_exercises": 0,
+    "knowledge_items": 46,
+    "formulas": 118,
+    "confidence": {
+      "high": 6,
+      "medium": 39,
+      "low": 1
+    }
+  },
+  "pages": [
+    {
+      "page": 97,
+      "type": "content",
+      "header": null,
+      "title": "一阶线性差分方程：a_{n+1}=p a_n+t q^n",
+      "text_blocks": [
+        "本页为 a_{n+1}=p a_n+t q^n 型差分方程的完整求解：先拆成通解 b_n 与特解 c_n，再按 p≠q / p=q 两种情形分别设 c_n=C q^n 与 c_n=C n q^n，最后代入初始值定常数。"
+      ],
+      "items": [
+        {
+          "page": 97,
+          "index": "P97-01",
+          "section": "拆分：通解 + 特解",
+          "stem": "a_{n+1}=p a_n+t q^n，设 a_n=b_n+c_n，且 {b_{n+1}=p b_n, c_{n+1}=p c_n+t q^n}，则 b_{n+1}+c_{n+1}=p(b_n+c_n)+t q^n，即 a_{n+1}=p a_n+t q^n。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=p a_n+t q^n",
+              "display": true
+            },
+            {
+              "latex": "a_n=b_n+c_n",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}b_{n+1}=p b_n\\\\[2pt] c_{n+1}=p c_n+t q^n\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "b_{n+1}+c_{n+1}=p(b_n+c_n)+t q^n\\ \\Rightarrow\\ a_{n+1}=p a_n+t q^n",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右上角用双线大括号把两个分解式括在一起，箭头指向左侧原式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-02",
+          "section": "通解与特解",
+          "stem": "通解 b_{n+1}=p b_n，b_n=b p^n，b 为任意常数；特解 c_{n+1}=p c_n+t q^n。",
+          "formulas": [
+            {
+              "latex": "b_{n+1}=p b_n,\\qquad b_n=b\\,p^n\\quad (b\\ \\text{为任意常数})",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=p c_n+t q^n",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；左侧竖排标注“通解”“特解”两行。b 与 6 字形接近，按上下文读作常数 b。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-03",
+          "section": "p≠q：设特解",
+          "stem": "p≠q 时，设 c_n=C q^n 为幂次方；c_{n+1}=C q^{n+1}=p C q^n+t q^n=C p q^n+t q^n，得 (C(q-p)-t) q^n=0。",
+          "formulas": [
+            {
+              "latex": "p\\neq q\\ \\text{时，设}\\ c_n=C q^n\\ \\text{为幂次方}",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=C q^{n+1}=p C q^n+t q^n=C p q^n+t q^n",
+              "display": true
+            },
+            {
+              "latex": "\\bigl(C(q-p)-t\\bigr)q^n=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；中间一步把 Cq^{n+1} 拆成 Cq^n·q 再与 pCq^n 合并。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-04",
+          "section": "p≠q：求 C",
+          "stem": "对任意 n 成立则有 C(q-p)-t=0，C=t/(q-p)，故 c_n=(t/(q-p)) q^n。",
+          "formulas": [
+            {
+              "latex": "\\text{对}\\ \\forall n\\ \\text{成立则有}\\quad C(q-p)-t=0,\\qquad C=\\dfrac{t}{q-p}",
+              "display": true
+            },
+            {
+              "latex": "c_n=\\dfrac{t}{q-p}q^n",
+              "display": true
+            }
+          ],
+          "answer": "C=t/(q-p)，c_n=(t/(q-p))q^n",
+          "answer_kind": "答案",
+          "notes": "手写；等号右侧单独写 C 的值，下一行写特解 c_n。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-05",
+          "section": "p≠q：合并并代初值",
+          "stem": "a_n=b_n+c_n=(t/(q-p)) q^n+b_1；代入初始值 n=1 时 a_1=(t/(q-p))q+b_1，b_1=a_1-(q/(q-p))t；故 a_n=(t/(q-p))q^n+a_1-(q/(q-p))t=t(q^n-q)/(q-p)+a_1。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=\\dfrac{t}{q-p}q^n+b_1",
+              "display": true
+            },
+            {
+              "latex": "\\text{代入初始值}\\ n=1\\ \\text{时：}\\quad a_1=\\dfrac{t}{q-p}q+b_1,\\qquad b_1=a_1-\\dfrac{q}{q-p}t",
+              "display": true
+            },
+            {
+              "latex": "a_n=\\dfrac{t}{q-p}q^n+a_1-\\dfrac{q}{q-p}t=t\\dfrac{q^n-q}{q-p}+a_1",
+              "display": true
+            }
+          ],
+          "answer": "a_n=t(q^n-q)/(q-p)+a_1",
+          "answer_kind": "答案",
+          "notes": "手写；中间一行末尾写“代入初始值 n=1 时”，两个结果并列。右下被页脚二维码贴上一点，末式右侧 a_1 仍可辨。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-06",
+          "section": "p=q：设特解",
+          "stem": "p=q 时，设 c_n=C n q^n；c_{n+1}=C(n+1)q^{n+1}=p C n q^n+t q^n=C p n q^n+t q^n，得 (Cq-t) q^n=0。",
+          "formulas": [
+            {
+              "latex": "p=q\\ \\text{时，设}\\ c_n=C n q^n",
+              "display": true
+            },
+            {
+              "latex": "c_{n+1}=C(n+1)q^{n+1}=p C n q^n+t q^n=C p n q^n+t q^n",
+              "display": true
+            },
+            {
+              "latex": "(Cq-t)q^n=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；本段与上段结构完全对称，字号略大。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-07",
+          "section": "p=q：求 C",
+          "stem": "对任意 n 成立时有 Cq-t=0，C=t/q，故 c_n=(t/q) n q^n。",
+          "formulas": [
+            {
+              "latex": "\\text{对}\\ \\forall n\\ \\text{成立时有}\\quad Cq-t=0,\\qquad C=\\dfrac{t}{q}",
+              "display": true
+            },
+            {
+              "latex": "c_n=\\dfrac{t}{q}\\,n q^n",
+              "display": true
+            }
+          ],
+          "answer": "C=t/q，c_n=(t/q)n q^n",
+          "answer_kind": "答案",
+          "notes": "手写；C 的取值写在等式右端单独一行。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-08",
+          "section": "p=q：合并并代初值",
+          "stem": "a_n=b_n+c_n=(t/q)n q^n+b_1；代入初始值 n=1 时 a_1=t+b_1，b_1=a_1-t；故 a_n=t n q^{n-1}+a_1-t。",
+          "formulas": [
+            {
+              "latex": "a_n=b_n+c_n=\\dfrac{t}{q}\\,n q^n+b_1",
+              "display": true
+            },
+            {
+              "latex": "\\text{代入初始值}\\ n=1\\ \\text{时：}\\quad a_1=t+b_1,\\qquad b_1=a_1-t",
+              "display": true
+            },
+            {
+              "latex": "a_n=t\\,n q^{n-1}+a_1-t",
+              "display": true
+            }
+          ],
+          "answer": "a_n=t n q^{n-1}+a_1-t",
+          "answer_kind": "答案",
+          "notes": "手写；末式 n q^n/q 化简成 n q^{n-1}，指数处笔画略挤。",
+          "confidence": "medium"
+        },
+        {
+          "page": 97,
+          "index": "P97-09",
+          "section": "页脚结论（印刷体）",
+          "stem": "通过以上方法我们可以求解所有 a_{n+1}=p a_n+t q^n（P(n) 为多项式）的差分方程，这类差分方程叫做一阶线性差分方程。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=p a_n+t q^n\\quad (P(n)\\ \\text{为多项式})",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页脚印刷体；括号内原文写作“P(n) 为多项式”，与前文的 t q^n 形式略有出入，照录。右下二维码未压到正文。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是 a_{n+1}=p a_n+t q^n 的完整推导，p≠q 与 p=q 两组式子上下同构，仅特解设法由 Cq^n 改为 Cnq^n。"
+    },
+    {
+      "page": 98,
+      "type": "content",
+      "header": "二阶线性差分方程",
+      "title": "常系数二阶线性差分方程的解法",
+      "text_blocks": [
+        "二阶线性差分方程依旧仅由加减乘运算组成，解必然是幂次方和多项式。"
+      ],
+      "items": [
+        {
+          "page": 98,
+          "index": "P98-01",
+          "section": "方程形式",
+          "stem": "二阶线性差分方程：a_{n+2}+α a_{n+1}+β a_n=0。",
+          "formulas": [
+            {
+              "latex": "a_{n+2}+\\alpha a_{n+1}+\\beta a_n=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；标题“二阶线性差分方程”写在页首左侧，公式紧随其下。α、β 连笔，β 下伸部分较长。",
+          "confidence": "medium"
+        },
+        {
+          "page": 98,
+          "index": "P98-02",
+          "section": "梦言说（降阶思路）",
+          "stem": "梦言说，所有的线性差分方程，都可以通过降阶得到一阶差分方程，二阶差分方程也可以使用待定系数法求解通项公式，但是一般考试不会考察过难内容，所以我们以常系数得二阶线性差分方程为例求解。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；原文“常系数得”写作“得”（应为“的”），照录。",
+          "confidence": "high"
+        },
+        {
+          "page": 98,
+          "index": "P98-03",
+          "section": "降阶变换",
+          "stem": "a_{n+2}+α a_{n+1}+β a_n=0 ⇒ a_{n+2}-p a_{n+1}=q(a_{n+1}-p a_n)，展开得 a_{n+2}+(p+q)a_{n+1}+pq a_{n+2}=0。",
+          "formulas": [
+            {
+              "latex": "a_{n+2}+\\alpha a_{n+1}+\\beta a_n=0\\ \\Rightarrow\\ a_{n+2}-p a_{n+1}=q(a_{n+1}-p a_n)",
+              "display": true
+            },
+            {
+              "latex": "a_{n+2}+(p+q)a_{n+1}+pq\\,a_{n+2}=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第二行末项原件下标写作 a_{n+2}（应为 a_n），且对照关系需为 -(p+q) 才自洽，此处按原件照录，疑为笔误。",
+          "confidence": "low"
+        },
+        {
+          "page": 98,
+          "index": "P98-04",
+          "section": "待定系数与特征根方程",
+          "stem": "对照得 {p+q=α, pq=β}；λ²+αλ+β=0 俗称特征根方程，是为了求解 p 和 q；λ=(-α±√(α²-4β))/2。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}p+q=\\alpha\\\\[2pt] pq=\\beta\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\lambda^2+\\alpha\\lambda+\\beta=0\\quad \\text{俗称特征根方程，是为了求解}\\ p\\ \\text{和}\\ q",
+              "display": true
+            },
+            {
+              "latex": "\\lambda=\\dfrac{-\\alpha\\pm\\sqrt{\\alpha^2-4\\beta}}{2}",
+              "display": true
+            }
+          ],
+          "answer": "λ=(-α±√(α²-4β))/2",
+          "answer_kind": "答案",
+          "notes": "手写；特征根公式分母 2 写在分数线下方中间，根号覆盖 α²-4β。",
+          "confidence": "medium"
+        },
+        {
+          "page": 98,
+          "index": "P98-05",
+          "section": "解的形式",
+          "stem": "二阶线性差分方程降阶的过程中，我们发现一阶差分方程式成比例的等比数列方程，所以结果为幂次方；所以设二阶线性差分方程的解为 a_n=c_1 p^n+c_2 q^n，c_1、c_2 为常数。",
+          "formulas": [
+            {
+              "latex": "a_n=c_1p^n+c_2q^n\\qquad c_1,c_2\\ \\text{为常数}",
+              "display": true
+            }
+          ],
+          "answer": "a_n=c_1p^n+c_2q^n",
+          "answer_kind": "答案",
+          "notes": "印刷体说明 + 手写结论式；说明文字原写作“成比例的等比数列方程”，照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 98,
+          "index": "P98-06",
+          "section": "代初值定常数",
+          "stem": "代入初始值：n=1 时 a_1=c_1p+c_2q，n=2 时 a_2=c_1p²+c_2q²；解得 c_1=(a_1q²-a_2q)/(pq²-p²q)，c_2=(a_2p-a_1p²)/(pq²-p²q)。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}n=1\\ \\text{时}\\quad a_1=c_1p+c_2q\\\\[2pt] n=2\\ \\text{时}\\quad a_2=c_1p^2+c_2q^2\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "c_1=\\dfrac{a_1q^2-a_2q}{pq^2-p^2q},\\qquad c_2=\\dfrac{a_2p-a_1p^2}{pq^2-p^2q}",
+              "display": true
+            }
+          ],
+          "answer": "c_1=(a_1q²-a_2q)/(pq²-p²q)，c_2=(a_2p-a_1p²)/(pq²-p²q)",
+          "answer_kind": "答案",
+          "notes": "手写；两个 c 的表达式分列，分母相同。分母原件写作 pq²-p²q，字迹清楚。",
+          "confidence": "medium"
+        },
+        {
+          "page": 98,
+          "index": "P98-07",
+          "section": "线性与非线性的理论说明",
+          "stem": "不难发现上述所有差分方程都是线性的，或者说对于 a_n、a_{n+1}、a_{n+2} 都是一次的；所有的线性差分方程有一般性理论可以求解，如果各位接着学习数学，这类问题都可以使用常系数变易法解决。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；原文“a_n a_{n+1} a_{n+2} 都是一次的”，三个下标间无标点，照录并加顿号便于阅读。",
+          "confidence": "high"
+        },
+        {
+          "page": 98,
+          "index": "P98-08",
+          "section": "非线性差分方程举例",
+          "stem": "除线性差分方程以外是非线性差分方程，例如 a_{n+1}=a_n²+1、a_{n+1}=a_n²-a_{n-2}、a_{n+1}=f(a_n)。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=a_n^2+1,\\qquad a_{n+1}=a_n^2-a_{n-2},\\qquad a_{n+1}=f(a_n)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；第二个例子下标写作 n-2，与常规 n-1 不同，照录。",
+          "confidence": "high"
+        },
+        {
+          "page": 98,
+          "index": "P98-09",
+          "section": "非线性的可解类型与备考说明",
+          "stem": "非线性差分方程基本都没有解析解，可解的非线性差分方程基本两种：第一种可以转化成线性差分方程，第二种是纯粹的构造性问题；类似问题可以构造出无数种非线性差分方程，但本质上就是猜解、总结，并没有一般性方法学习。高考并不考察。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；原文“基本两种，第一种……第二种，纯粹的”断句较松，照录。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页从降阶到特征根再到 c_1、c_2 的闭式结果完整推导，末尾附线性/非线性差分方程的理论与备考说明。P98-03 的展开行有下标与符号笔误，标 low。"
+    },
+    {
+      "page": 99,
+      "type": "content",
+      "header": "非线性差分转线性差分",
+      "title": "a_n a_{n+1}+p a_n+q a_{n+1}+m=0（(p+q)²≠4m）",
+      "text_blocks": [
+        "高中唯一需要掌握的非线性差分是 a_n a_{n+1}+p a_n+q a_{n+1}+m=0。"
+      ],
+      "items": [
+        {
+          "page": 99,
+          "index": "P99-01",
+          "section": "适用范围",
+          "stem": "非线性差分转线性差分：高中唯一需要掌握的非线性差分是 a_n a_{n+1}+p a_n+q a_{n+1}+m=0。",
+          "formulas": [
+            {
+              "latex": "a_n a_{n+1}+p a_n+q a_{n+1}+m=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "标题手写 + 下一行说明手写；页首左对齐。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-02",
+          "section": "(p+q)²≠4m：化为比值递推",
+          "stem": "(p+q)²≠4m 时，a_n a_{n+1}+p a_n+q a_{n+1}+m=0 转化为 (a_n+a)/(a_n+b)=k(a_{n+1}+a)/(a_{n+1}+b)。",
+          "formulas": [
+            {
+              "latex": "(p+q)^2\\neq 4m\\ \\text{时}",
+              "display": false
+            },
+            {
+              "latex": "a_n a_{n+1}+p a_n+q a_{n+1}+m=0\\quad \\text{转化为}\\quad \\dfrac{a_n+a}{a_n+b}=k\\dfrac{a_{n+1}+a}{a_{n+1}+b}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；条件 (p+q)²≠4m 写在行首括号内，右侧接“转化为”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-03",
+          "section": "待定系数法",
+          "stem": "待定系数法：(a_n-a)/(a_n-b)=k(a_{n-1}-a)/(a_{n-1}-b)。",
+          "formulas": [
+            {
+              "latex": "\\text{待定系数法}\\quad \\dfrac{a_n-a}{a_n-b}=k\\dfrac{a_{n-1}-a}{a_{n-1}-b}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；注意由 n 型改写为 n-1 型后再交叉相乘，与上一式的下标不同。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-04",
+          "section": "交叉相乘与整理",
+          "stem": "a_n a_{n-1}-b a_n-a a_{n-1}+ab=k a_n a_{n-1}-k a a_n-k b a_{n-1}+k ab；整理得 (1-k)a_n a_{n-1}+(ka-b)a_n+(kb-a)a_{n-1}+(1-k)ab=0。",
+          "formulas": [
+            {
+              "latex": "a_n a_{n-1}-b a_n-a a_{n-1}+ab=k a_n a_{n-1}-k a a_n-k b a_{n-1}+k ab",
+              "display": true
+            },
+            {
+              "latex": "(1-k)a_n a_{n-1}+(ka-b)a_n+(kb-a)a_{n-1}+(1-k)ab=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第一行左右各四项，项数多、字距紧。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-05",
+          "section": "归一化与系数对应",
+          "stem": "两边同除 (1-k) 得 a_n a_{n-1}+((ka-b)/(1-k))a_n+((kb-a)/(1-k))a_{n-1}+ab=0；与原式对照得 (ka-b)/(1-k)=p，(kb-a)/(1-k)=q，ab=m。",
+          "formulas": [
+            {
+              "latex": "a_n a_{n-1}+\\dfrac{ka-b}{1-k}a_n+\\dfrac{kb-a}{1-k}a_{n-1}+ab=0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}\\dfrac{ka-b}{1-k}=p\\\\[6pt] \\dfrac{kb-a}{1-k}=q\\end{cases}\\qquad ab=m",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；左侧大括号括两个分式，右边单独写 ab=m。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-06",
+          "section": "和与积的关系",
+          "stem": "p+q=(ka-b)/(1-k)+(kb-a)/(1-k)=-(a+b)，故 {a+b=-(p+q), ab=m}。",
+          "formulas": [
+            {
+              "latex": "p+q=\\dfrac{ka-b}{1-k}+\\dfrac{kb-a}{1-k}=-(a+b)",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}a+b=-(p+q)\\\\[2pt] ab=m\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": "{a+b=-(p+q), ab=m}",
+          "answer_kind": "答案",
+          "notes": "手写；等式右端“-(a+b)”外有圈注，下一行用大括号写成方程组。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-07",
+          "section": "特征根方程",
+          "stem": "特征根方程 λ²+(p+q)λ+m=0，特征根为了求出 a 和 b 的值；(p+q)²≠4m 即 Δ≠0 时，λ=(-(p+q)±√((p+q)²-4m))/2。",
+          "formulas": [
+            {
+              "latex": "\\lambda^2+(p+q)\\lambda+m=0",
+              "display": true
+            },
+            {
+              "latex": "\\Delta\\neq 0\\ (\\text{即}\\ (p+q)^2\\neq 4m)\\ \\text{时}\\quad \\lambda=\\dfrac{-(p+q)\\pm\\sqrt{(p+q)^2-4m}}{2}",
+              "display": true
+            }
+          ],
+          "answer": "λ=(-(p+q)±√((p+q)²-4m))/2",
+          "answer_kind": "答案",
+          "notes": "手写；根号内写作 (p+q)²-4m，下划长横贯穿整个分式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 99,
+          "index": "P99-08",
+          "section": "求 k",
+          "stem": "由 p/q=(ka-b)/(kb-a)，两边乘 (kb-a) 得 (p/q)(kb-a)=ka-b，即 ((p/q)b-a)k=(p/q)a-b，故 k=((p/q)a-b)/((p/q)b-a)=(pa-qb)/(pb-qa)。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{p}{q}=\\dfrac{ka-b}{kb-a}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{p}{q}(kb-a)=ka-b\\qquad \\left(\\dfrac{p}{q}b-a\\right)k=\\dfrac{p}{q}a-b",
+              "display": true
+            },
+            {
+              "latex": "k=\\dfrac{\\dfrac{p}{q}a-b}{\\dfrac{p}{q}b-a}=\\dfrac{pa-qb}{pb-qa}",
+              "display": true
+            }
+          ],
+          "answer": "k=(pa-qb)/(pb-qa)",
+          "answer_kind": "答案",
+          "notes": "手写；三层分式处字迹密，p/q 的 q 与 9 形近，按上下文读作 q。末行被页脚二维码贴近但未遮挡。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把 a_n a_{n+1}+p a_n+q a_{n+1}+m=0 在 (p+q)²≠4m 时化为等比比值递推，并推出 a、b 由特征方程决定、k=(pa-qb)/(pb-qa)。"
+    },
+    {
+      "page": 100,
+      "type": "content",
+      "header": "非线性差分转线性差分（续）",
+      "title": "(p+q)²=4m：倒数等差代换",
+      "text_blocks": [
+        "本页处理 P99 的临界情形 (p+q)²=4m，此时 a=b，比值递推退化为倒数式的等差递推。"
+      ],
+      "items": [
+        {
+          "page": 100,
+          "index": "P100-01",
+          "section": "(p+q)²=4m：化为倒数等差",
+          "stem": "(p+q)²=4m 时，转化为 1/(a_n+a)=1/(a_{n+1}+a)+d。",
+          "formulas": [
+            {
+              "latex": "(p+q)^2=4m\\ \\text{时}",
+              "display": false
+            },
+            {
+              "latex": "\\dfrac{1}{a_n+a}=\\dfrac{1}{a_{n+1}+a}+d",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；本页页首承接前页，未重复写原方程，只写条件与转化式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 100,
+          "index": "P100-02",
+          "section": "待定系数法",
+          "stem": "待定系数法：1/(a_n-a)=1/(a_{n-1}-a)+d。",
+          "formulas": [
+            {
+              "latex": "\\text{待定系数法}\\quad \\dfrac{1}{a_n-a}=\\dfrac{1}{a_{n-1}-a}+d",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；与 P99-03 同样先改下标为 n-1 再交叉相乘。",
+          "confidence": "medium"
+        },
+        {
+          "page": 100,
+          "index": "P100-03",
+          "section": "去分母",
+          "stem": "交叉相乘：a_{n+1}-a=a_n-a+d(a_n-a)(a_{n+1}-a)。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}-a=a_n-a+d(a_n-a)(a_{n+1}-a)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；已放大复核（4.5×），下标 a_{n+1} 与 a_n 清楚，d 后的两个括号相连。",
+          "confidence": "medium"
+        },
+        {
+          "page": 100,
+          "index": "P100-04",
+          "section": "展开整理",
+          "stem": "展开得 d a_n a_{n+1}-d a a_n-d a a_{n+1}+d a²+a_n-a_{n+1}=0。",
+          "formulas": [
+            {
+              "latex": "d\\,a_n a_{n+1}-d a\\,a_n-d a\\,a_{n+1}+d a^2+a_n-a_{n+1}=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；已放大复核，五项依次为 da_na_{n+1}、-daa_n、-daa_{n+1}、+da²、+a_n、-a_{n+1}（共六项），末两项与前式移项对应。",
+          "confidence": "medium"
+        },
+        {
+          "page": 100,
+          "index": "P100-05",
+          "section": "归一化对照与特征根",
+          "stem": "两边同除 d 与原式对照得-(a-1/d)=p，-(a+1/d)=q，a²=m；故 p+q=-2a，p-q=2/d，即 {2a=-(p+q), a²=m}。",
+          "formulas": [
+            {
+              "latex": "-\\left(a-\\dfrac{1}{d}\\right)=p,\\qquad -\\left(a+\\dfrac{1}{d}\\right)=q,\\qquad a^2=m",
+              "display": true
+            },
+            {
+              "latex": "p+q=-2a,\\qquad p-q=\\dfrac{2}{d}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}2a=-(p+q)\\\\[2pt] a^2=m\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": "{2a=-(p+q), a²=m}，d=2/(p-q)",
+          "answer_kind": "答案",
+          "notes": "手写；三组结果自上而下排列，最后用大括号写方程组。",
+          "confidence": "medium"
+        },
+        {
+          "page": 100,
+          "index": "P100-06",
+          "section": "重根与 d 的值",
+          "stem": "此时特征方程 Δ=0，λ=-(p+q)/2，且 d=2/(p-q)。",
+          "formulas": [
+            {
+              "latex": "\\Delta=0\\ \\text{时}\\quad \\lambda=-\\dfrac{p+q}{2},\\qquad d=\\dfrac{2}{p-q}",
+              "display": true
+            }
+          ],
+          "answer": "λ=-(p+q)/2，d=2/(p-q)",
+          "answer_kind": "答案",
+          "notes": "手写；λ 与 d 写在同一行左右并列，中间用逗号隔开。",
+          "confidence": "medium"
+        },
+        {
+          "page": 100,
+          "index": "P100-07",
+          "section": "页末附注",
+          "stem": "非线性数列的一般性分析方法详见 140 体系课程，需要使用到函数分析、迭代、稳定性分析；对于 a_{n+1}=f(a_n) 型，数列不等式可以先求数列方程等式，再进行放缩。",
+          "formulas": [
+            {
+              "latex": "a_{n+1}=f(a_n)",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写小字，位于页面下部空白处；原文“在进行放缩”写作“在进行”，照录并保留原措辞。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是 P99 的临界情形：(p+q)²=4m 时 a=b，比值递推化为 1/(a_n-a) 的等差递推，d=2/(p-q)。中段两行已用放大裁剪复核。"
+    },
+    {
+      "page": 101,
+      "type": "content",
+      "header": "常微分",
+      "title": "f'(x)=f(x) 与 f'(x)+kf(x)=0 的解法及构造函数",
+      "text_blocks": [
+        "常微分（超纲内容，平时考试偶尔出现所谓函数构造问题，但是高考不考察）"
+      ],
+      "items": [
+        {
+          "page": 101,
+          "index": "P101-01",
+          "section": "页首说明（印刷体）",
+          "stem": "常微分（超纲内容，平时考试偶尔出现所谓函数构造问题，但是高考不考察）。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首印刷体小字，居中。",
+          "confidence": "high"
+        },
+        {
+          "page": 101,
+          "index": "P101-02",
+          "section": "f'(x)=f(x) 的分离变量解法",
+          "stem": "f'(x)=f(x)，即 dy/dx=y，dy/y=dx，d ln y=dx，ln y=x+C，故 y=Ce^x，f(x)e^{-x}=C。",
+          "formulas": [
+            {
+              "latex": "f'(x)=f(x)\\qquad f(x)=Ce^x",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{dy}{dx}=y",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{dy}{y}=dx",
+              "display": true
+            },
+            {
+              "latex": "d\\ln y=dx",
+              "display": true
+            },
+            {
+              "latex": "\\ln y=x+C",
+              "display": true
+            },
+            {
+              "latex": "y=Ce^x",
+              "display": true
+            },
+            {
+              "latex": "f(x)e^{-x}=C",
+              "display": true
+            }
+          ],
+          "answer": "y=Ce^x，即 f(x)e^{-x}=C",
+          "answer_kind": "答案",
+          "notes": "手写；左栏自上而下竖排推导链，最上方一行并写“f(x)=f(x)  f(x)=Ce^x”作为纲目。",
+          "confidence": "medium"
+        },
+        {
+          "page": 101,
+          "index": "P101-03",
+          "section": "f'(x)+kf(x)=0 的分离变量解法",
+          "stem": "f'(x)+kf(x)=0，f'(x)=-kf(x)，dy/dx=-ky，(1/y)dy=-k dx，d ln y=dy/y，d ln y=-k dx，ln y=-kx+C，故 y=Ce^{-kx}，f(x)e^{kx}=C。",
+          "formulas": [
+            {
+              "latex": "f'(x)+kf(x)=0",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=-kf(x)",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{dy}{dx}=-ky",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{1}{y}\\,dy=-k\\,dx",
+              "display": true
+            },
+            {
+              "latex": "d\\ln y=\\dfrac{dy}{y}",
+              "display": true
+            },
+            {
+              "latex": "d\\ln y=-k\\,dx",
+              "display": true
+            },
+            {
+              "latex": "\\ln y=-kx+C",
+              "display": true
+            },
+            {
+              "latex": "y=Ce^{-kx}",
+              "display": true
+            },
+            {
+              "latex": "f(x)e^{kx}=C",
+              "display": true
+            }
+          ],
+          "answer": "y=Ce^{-kx}，即 f(x)e^{kx}=C",
+          "answer_kind": "答案",
+          "notes": "手写；其中“d ln y=1/y”一行分子似写作“1”，按推导脉络（应为 dy/y）判读并照录为 dy/y，此处存疑。",
+          "confidence": "medium"
+        },
+        {
+          "page": 101,
+          "index": "P101-04",
+          "section": "f'(x)-f(x)>0：不等式转等式",
+          "stem": "f'(x)-f(x)>0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))>0，F(x)↑。",
+          "formulas": [
+            {
+              "latex": "f'(x)-f(x)>0",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad f'(x)-f(x)=0\\ \\text{解得}\\ f(x)e^{-x}=C",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=f(x)e^{-x}",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=e^{-x}\\bigl(f'(x)-f(x)\\bigr)>0\\qquad F(x)\\uparrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=f(x)e^{-x}，F'(x)>0，F 递增",
+          "answer_kind": "提示",
+          "notes": "手写；右栏分四块，此为其一。末箭头写作 ↑ 表示单调递增。",
+          "confidence": "medium"
+        },
+        {
+          "page": 101,
+          "index": "P101-05",
+          "section": "f'(x)-f(x)<0：不等式转等式",
+          "stem": "f'(x)-f(x)<0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，F'(x)=e^{-x}(f'(x)-f(x))<0，F(x)↓。",
+          "formulas": [
+            {
+              "latex": "f'(x)-f(x)<0",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad f'(x)-f(x)=0\\ \\text{解得}\\ f(x)e^{-x}=C",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=f(x)e^{-x}",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=e^{-x}\\bigl(f'(x)-f(x)\\bigr)<0\\qquad F(x)\\downarrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=f(x)e^{-x}，F'(x)<0，F 递减",
+          "answer_kind": "提示",
+          "notes": "手写；与上一块结构相同，仅不等号与箭头方向相反。",
+          "confidence": "medium"
+        },
+        {
+          "page": 101,
+          "index": "P101-06",
+          "section": "f'(x)+kf(x)>0：不等式转等式",
+          "stem": "f'(x)+kf(x)>0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))>0，F(x)↑。",
+          "formulas": [
+            {
+              "latex": "f'(x)+kf(x)>0",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad f'(x)+kf(x)=0\\ \\text{解得}\\ f(x)e^{kx}=C",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=f(x)e^{kx}",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=e^{kx}\\bigl(f'(x)+kf(x)\\bigr)>0\\qquad F(x)\\uparrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=f(x)e^{kx}，F'(x)>0，F 递增",
+          "answer_kind": "提示",
+          "notes": "手写；右栏第三块，指数由 -x 变为 kx。",
+          "confidence": "medium"
+        },
+        {
+          "page": 101,
+          "index": "P101-07",
+          "section": "f'(x)+kf(x)<0：不等式转等式",
+          "stem": "f'(x)+kf(x)<0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx}，F'(x)=e^{kx}(f'(x)+kf(x))<0，F(x)↓。",
+          "formulas": [
+            {
+              "latex": "f'(x)+kf(x)<0",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad f'(x)+kf(x)=0\\ \\text{解得}\\ f(x)e^{kx}=C",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=f(x)e^{kx}",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=e^{kx}\\bigl(f'(x)+kf(x)\\bigr)<0\\qquad F(x)\\downarrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=f(x)e^{kx}，F'(x)<0，F 递减",
+          "answer_kind": "提示",
+          "notes": "手写；右栏第四块，位于页面最下，右端与页脚二维码相邻但未被遮挡。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页进入“常微分”超纲附录：左栏用分离变量解 f'=f 与 f'+kf=0，右栏把四个不等号情形统一转成等式、再构造 e^{-x} / e^{kx} 型辅助函数判断单调。"
+    },
+    {
+      "page": 102,
+      "type": "content",
+      "header": "常微分",
+      "title": "f'(x)=ax²+bx+c 与 x f'(x)+f(x)=0 型",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 102,
+          "index": "P102-01",
+          "section": "f'(x)=ax²+bx+c 的积分求 f",
+          "stem": "f'(x)=ax²+bx+c，dy/dx=ax²+bx+c，dy=(ax²+bx+c)dx，故 y=(1/3)ax³+(1/2)bx²+cx+C'，即 f(x)-(1/3)ax³-(1/2)bx²-cx=C'。",
+          "formulas": [
+            {
+              "latex": "f'(x)=ax^2+bx+c",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{dy}{dx}=ax^2+bx+c",
+              "display": true
+            },
+            {
+              "latex": "dy=(ax^2+bx+c)\\,dx",
+              "display": true
+            },
+            {
+              "latex": "y=\\dfrac{1}{3}ax^3+\\dfrac{1}{2}bx^2+cx+C'",
+              "display": true
+            },
+            {
+              "latex": "f(x)-\\dfrac{1}{3}ax^3-\\dfrac{1}{2}bx^2-cx=C'",
+              "display": true
+            }
+          ],
+          "answer": "f(x)-(1/3)ax³-(1/2)bx²-cx=C'",
+          "answer_kind": "答案",
+          "notes": "手写；左栏竖排推导链，最上方一行并写“f(x)=ax²+bx+c”作为纲目。常数写作 C'。",
+          "confidence": "medium"
+        },
+        {
+          "page": 102,
+          "index": "P102-02",
+          "section": "f'(x)>ax²+bx+c：不等式转等式",
+          "stem": "f'(x)>ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构造函数 F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)=f'(x)-(ax²+bx+c)>0，F(x)↑。",
+          "formulas": [
+            {
+              "latex": "f'(x)>ax^2+bx+c",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad f'(x)=ax^2+bx+c\\ \\text{解得}\\ f(x)-\\dfrac{1}{3}ax^3-\\dfrac{1}{2}bx^2-cx=C'",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=f(x)-\\dfrac{1}{3}ax^3-\\dfrac{1}{2}bx^2-cx",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=f'(x)-(ax^2+bx+c)>0\\qquad F(x)\\uparrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)>0，F 递增",
+          "answer_kind": "提示",
+          "notes": "手写；右栏第一块，三项依次缩进书写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 102,
+          "index": "P102-03",
+          "section": "f'(x)<ax²+bx+c：不等式转等式",
+          "stem": "f'(x)<ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构造函数 F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)=f'(x)-(ax²+bx+c)<0，F(x)↓。",
+          "formulas": [
+            {
+              "latex": "f'(x)<ax^2+bx+c",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad f'(x)=ax^2+bx+c\\ \\text{解得}\\ f(x)-\\dfrac{1}{3}ax^3-\\dfrac{1}{2}bx^2-cx=C'",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=f(x)-\\dfrac{1}{3}ax^3-\\dfrac{1}{2}bx^2-cx",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=f'(x)-(ax^2+bx+c)<0\\qquad F(x)\\downarrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=f(x)-(1/3)ax³-(1/2)bx²-cx，F'(x)<0，F 递减",
+          "answer_kind": "提示",
+          "notes": "手写；右栏第二块，与上一块仅不等号与箭头方向相反。",
+          "confidence": "medium"
+        },
+        {
+          "page": 102,
+          "index": "P102-04",
+          "section": "x f'(x)+f(x)=0 的解法",
+          "stem": "x f'(x)+f(x)=0，x f'(x)=-f(x)，x dy/dx=-y，-dy/y=dx/x，-ln y=ln x+C，故 ln(xy)=C，x f(x)=C。",
+          "formulas": [
+            {
+              "latex": "x f'(x)+f(x)=0",
+              "display": true
+            },
+            {
+              "latex": "x f'(x)=-f(x)",
+              "display": true
+            },
+            {
+              "latex": "x\\dfrac{dy}{dx}=-y",
+              "display": true
+            },
+            {
+              "latex": "-\\dfrac{dy}{y}=\\dfrac{dx}{x}",
+              "display": true
+            },
+            {
+              "latex": "-\\ln y=\\ln x+C",
+              "display": true
+            },
+            {
+              "latex": "\\ln(xy)=C",
+              "display": true
+            },
+            {
+              "latex": "x f(x)=C",
+              "display": true
+            }
+          ],
+          "answer": "x f(x)=C，即 ln(xy)=C",
+          "answer_kind": "答案",
+          "notes": "手写；左栏下段竖排。原件“ln(xy)=C”处括号写得极淡、似 ln^xy，按前式合并对数判读；末行 x f(x)=C 为最终形式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 102,
+          "index": "P102-05",
+          "section": "x f'(x)+f(x)>0：不等式转等式",
+          "stem": "x f'(x)+f(x)>0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x)=x f'(x)+f(x)>0，F(x)↑。",
+          "formulas": [
+            {
+              "latex": "x f'(x)+f(x)>0",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad x f'(x)+f(x)=0\\ \\text{解得}\\ x f(x)=C",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=x f(x)",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=x f'(x)+f(x)>0\\qquad F(x)\\uparrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=x f(x)，F'(x)>0，F 递增",
+          "answer_kind": "提示",
+          "notes": "手写；右栏下半第一块，F 的写法与 f 形近，按“构造函数”上下文区分。",
+          "confidence": "medium"
+        },
+        {
+          "page": 102,
+          "index": "P102-06",
+          "section": "x f'(x)+f(x)<0：不等式转等式",
+          "stem": "x f'(x)+f(x)<0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x)=x f'(x)+f(x)<0，F(x)↓。",
+          "formulas": [
+            {
+              "latex": "x f'(x)+f(x)<0",
+              "display": true
+            },
+            {
+              "latex": "\\text{不等式转等式}\\quad x f'(x)+f(x)=0\\ \\text{解得}\\ x f(x)=C",
+              "display": true
+            },
+            {
+              "latex": "\\text{构造函数}\\quad F(x)=x f(x)",
+              "display": true
+            },
+            {
+              "latex": "F'(x)=x f'(x)+f(x)<0\\qquad F(x)\\downarrow",
+              "display": true
+            }
+          ],
+          "answer": "F(x)=x f(x)，F'(x)<0，F 递减",
+          "answer_kind": "提示",
+          "notes": "手写；位于页面右下，紧邻页脚二维码，末箭头与二维码边框相交但仍可辨。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页延续前页结构：上半处理 f'(x)=ax²+bx+c 型（多项式积分），下半处理 x f'(x)+f(x)=0 型（乘积求导逆用），各配 >0 / <0 两个构造函数块。全书正文至此结束。"
+    }
+  ]
+}

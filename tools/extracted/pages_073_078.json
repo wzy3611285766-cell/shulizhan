@@ -1,0 +1,939 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
+  ],
+  "generated_at": "2026-11-11",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：原图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 6,
+    "numbered_exercises": 2,
+    "knowledge_items": 37,
+    "formulas": 98,
+    "confidence": {
+      "high": 2,
+      "medium": 35,
+      "low": 0
+    }
+  },
+  "pages": [
+    {
+      "page": 73,
+      "type": "exercise",
+      "header": null,
+      "title": "第 5 题：√(5x-4)-√(x-4) 的最小值",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 73,
+          "index": "P73-01",
+          "section": "例题 5",
+          "stem": "5．f(x)=√(5x-4)-√(x-4) 的最小值为 ______。",
+          "formulas": [
+            {
+              "latex": "f(x)=\\sqrt{5x-4}-\\sqrt{x-4}",
+              "display": true
+            }
+          ],
+          "answer": "8√5/5",
+          "answer_kind": "答案",
+          "notes": "印刷体题干，横线填空处上方印有答案 8√5/5；页面其余为手写解法。",
+          "confidence": "high"
+        },
+        {
+          "page": 73,
+          "index": "P73-02",
+          "section": "换元：把两个根式设为 a、b",
+          "stem": "令 a=√(5x-4)，b=√(x-4)，则 a²=5x-4，b²=x-4，5b²=5x-4-16。",
+          "formulas": [
+            {
+              "latex": "a=\\sqrt{5x-4}\\qquad a^2=5x-4",
+              "display": true
+            },
+            {
+              "latex": "b=\\sqrt{x-4}\\qquad b^2=x-4\\qquad 5b^2=5x-4-16",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写两行并列；第三式由 b²=x-4 两边乘 5 得 5b²=5x-20，作者写成 5x-4-16 以便与 a² 对齐。",
+          "confidence": "medium"
+        },
+        {
+          "page": 73,
+          "index": "P73-03",
+          "section": "三栏：未知 / 方程 / 目标",
+          "stem": "未知数 a、b；方程 a²=5b²+16，即 a²-5b²=16；目标函数 a-b。",
+          "formulas": [
+            {
+              "latex": "a^2=5b^2+16",
+              "display": true
+            },
+            {
+              "latex": "a^2-5b^2=16",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写三栏，标题依次为“未知”“方程”“目标”，与第 71 页三列表同一写法。",
+          "confidence": "medium"
+        },
+        {
+          "page": 73,
+          "index": "P73-04",
+          "section": "化为双曲线标准形并作草图",
+          "stem": "把 a²-5b²=16 化为标准形 a²/16-5b²/16=1，令 a=4secθ，求 a-b。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{a^2}{16}-\\dfrac{5b^2}{16}=1",
+              "display": true
+            },
+            {
+              "latex": "a=4\\sec\\theta",
+              "display": true
+            },
+            {
+              "latex": "a-b",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；标准形按原文照录为 a²/16-5b²/16=1（等价于 a²/16-b²/(16/5)=1）；下方画双曲线草图，纵轴标 b、横轴标 a，并画出 a=4 的竖直渐近线。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "整页为一道印刷例题配手写解法；解法只到参数化（a=4secθ），未写出最终取值。"
+    },
+    {
+      "page": 74,
+      "type": "content",
+      "header": null,
+      "title": "二元函数分析：圆上一点到直线距离的取值范围",
+      "text_blocks": [
+        "二元函数分析",
+        "可以使用参数方程求解以下问题",
+        "也可以使用二元函数分析打开desmos分析",
+        "会拉格朗日方法的同学可以使用拉格朗日再分析一遍"
+      ],
+      "items": [
+        {
+          "page": 74,
+          "index": "P74-01",
+          "section": "二元函数分析 > 方法总览",
+          "stem": "二元函数分析的三种入口：参数方程求解、用 desmos 作二元函数分析、拉格朗日乘子法再分析一遍；记为 z=f(x,y)。",
+          "formulas": [
+            {
+              "latex": "z=f(x,y)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左上四行印刷体导语，中间手写“z=f(x,y)”（手写体 z 形似 3）。",
+          "confidence": "high"
+        },
+        {
+          "page": 74,
+          "index": "P74-02",
+          "section": "函数清单（右上角竖排）",
+          "stem": "右上角竖排列出三式：y=ax+2、y=ax²+2x+3、y=xlnx+alnx-x。",
+          "formulas": [
+            {
+              "latex": "y=ax+2\\quad x",
+              "display": true
+            },
+            {
+              "latex": "y=ax^2+2x+3",
+              "display": true
+            },
+            {
+              "latex": "y=x\\ln x+a\\ln x-x",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写竖排；首式右侧另写一个孤立的 x（疑为自变量标记）；第三式 a 后的 lnx 上标处笔画粘连，按 y=xlnx+alnx-x 判读。",
+          "confidence": "medium"
+        },
+        {
+          "page": 74,
+          "index": "P74-03",
+          "section": "方框强调式（右上）",
+          "stem": "方框内圈出一式：y=(2x²+2xy+2y²)²+2x+2y+1。",
+          "formulas": [
+            {
+              "latex": "y=\\left(2x^2+2xy+2y^2\\right)^2+2x+2y+1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；方框左右加竖线强调、左上角打勾，式分两行书写（末三项换行）。括号内三项系数均辨为 2。",
+          "confidence": "medium"
+        },
+        {
+          "page": 74,
+          "index": "P74-04",
+          "section": "圆上一点到直线距离的取值范围 > 条件",
+          "stem": "圆上一点到直线的距离：直线 ax+by+c=0，圆 x²+y²=r²，圆上点 P(x_p,y_p)。",
+          "formulas": [
+            {
+              "latex": "ax+by+c=0",
+              "display": false
+            },
+            {
+              "latex": "x^2+y^2=r^2",
+              "display": false
+            },
+            {
+              "latex": "P(x_p,y_p)",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写小标题“圆上一点到直线距离的取值范围”，下接三式，下标统一写作 p。",
+          "confidence": "medium"
+        },
+        {
+          "page": 74,
+          "index": "P74-05",
+          "section": "方法 1 几何法 / 方法 2 平移切线",
+          "stem": "方法 1（几何法）：先求圆心到直线距离 d₀，则 d∈[d₀-r,d₀+r]；方法 2（平移切线）：取临界点，同样得 d∈[d₀-r,d₀+r]。",
+          "formulas": [
+            {
+              "latex": "d\\in[d_0-r,\\ d_0+r]",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左侧小图：直线、圆与 d₀±r 两条平行线；右侧大括号竖排“几何 数形结合 / 临界”。两法的区间写法完全相同。",
+          "confidence": "medium"
+        },
+        {
+          "page": 74,
+          "index": "P74-06",
+          "section": "方法 3 三角换元 > 三栏",
+          "stem": "未知数 x_p、y_p；方程 x_p²+y_p²=r²；目标函数 d=|ax_p+by_p+c|/√(a²+b²)，求取值范围。",
+          "formulas": [
+            {
+              "latex": "x_p^2+y_p^2=r^2",
+              "display": true
+            },
+            {
+              "latex": "d=\\dfrac{\\left|ax_p+by_p+c\\right|}{\\sqrt{a^2+b^2}}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写三栏，栏头为“未知数”“方程”“目标函数”；左侧“消元”箭头向下指向“单元 θ”；方程右侧另有一处极潦草的小式（疑为 r²=1 的归一化标注），无法确认，未录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 74,
+          "index": "P74-07",
+          "section": "三角换元 > 代入与化简",
+          "stem": "令 x_p=r cosθ、y_p=r sinθ，代入得 d=|a cosθ+b sinθ+c|/√(a²+b²)=|√(a²+b²) sin(θ+φ)+c|/√(a²+b²)，方框给出 |√(a²+b²)±c|/√(a²+b²)。",
+          "formulas": [
+            {
+              "latex": "x_p=r\\cos\\theta\\qquad y_p=r\\sin\\theta",
+              "display": true
+            },
+            {
+              "latex": "d=\\dfrac{\\left|a\\cos\\theta+b\\sin\\theta+c\\right|}{\\sqrt{a^2+b^2}}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{\\left|\\sqrt{a^2+b^2}\\sin(\\theta+\\varphi)+c\\right|}{\\sqrt{a^2+b^2}}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\left|\\sqrt{a^2+b^2}\\pm c\\right|}{\\sqrt{a^2+b^2}}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；辅助角处记作 sin(θ+φ)，φ 的写法与 f 易混；末式加方框但未展开成区间。",
+          "confidence": "medium"
+        },
+        {
+          "page": 74,
+          "index": "P74-08",
+          "section": "方法 4 二元函数分析（拉格朗日）",
+          "stem": "记 d=g(x,y)=ax+by+c，约束 f(x,y)=x²+y²-r²=0，构造 F(x,y)=g(x,y)+λf(x,y)，令 ∂F/∂x=a+2λx=0、∂F/∂y=b+2λy=0。",
+          "formulas": [
+            {
+              "latex": "d=g(x,y)=ax+by+c",
+              "display": true
+            },
+            {
+              "latex": "f(x,y)=x^2+y^2-r^2=0",
+              "display": true
+            },
+            {
+              "latex": "F(x,y)=g(x,y)+\\lambda f(x,y)",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\partial}{\\partial x}F(x,y)=a+2\\lambda x=0",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\partial}{\\partial y}F(x,y)=b+2\\lambda y=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；左侧配三维草图（斜平面截圆柱），坐标轴标 x_p、y_p、d。偏导符号写作“∂/∂x F(x,y)”。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是“圆上一点到直线距离”的四法总表，方法 1、2 只给结论区间，方法 3 推到万能公式形，方法 4 只列拉格朗日方程组，均未落到具体最值。"
+    },
+    {
+      "page": 75,
+      "type": "content",
+      "header": null,
+      "title": "双曲线上一点到直线的距离取值范围",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 75,
+          "index": "P75-01",
+          "section": "条件与图像",
+          "stem": "双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)。",
+          "formulas": [
+            {
+              "latex": "ax+by+c=0",
+              "display": false
+            },
+            {
+              "latex": "x_p^2-y_p^2=1",
+              "display": false
+            },
+            {
+              "latex": "P(x_p,y_p)",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首手写标题；右上画双曲线与两条平行切线 l₁、l₂，标出 k=y_p/x_p、y=kx-√(k²-1)、y=kx+√(k²-1)。",
+          "confidence": "medium"
+        },
+        {
+          "page": 75,
+          "index": "P75-02",
+          "section": "方法 1 几何法（平移切线）",
+          "stem": "对 x_p²-y_p²=1 两边微分得 2x_p dx_p-2y_p dy_p=0，故 dy_p/dx_p=x_p/y_p，记作斜率 k。",
+          "formulas": [
+            {
+              "latex": "d\\left(x_p^2-y_p^2\\right)=d(1)",
+              "display": true
+            },
+            {
+              "latex": "2x_p\\,dx_p-2y_p\\,dy_p=0",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{dy_p}{dx_p}=\\dfrac{x_p}{y_p}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{x_p}{y_p}=k",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；首式用“两边取微分”的写法 d(x_p²-y_p²)=d(1)。“方法 1”下方另注“平移”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 75,
+          "index": "P75-03",
+          "section": "方法 1 > 联立方程组",
+          "stem": "把 x_p/y_p=k 与 x_p²-y_p²=1 联立，作者标注为二元二次方程。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}\\dfrac{x_p}{y_p}=k\\\\[2pt] x_p^2-y_p^2=1\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写方框内联立，框右侧打勾并注“二元二次方程”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 75,
+          "index": "P75-04",
+          "section": "方法 2 几何法（判别式）",
+          "stem": "设切线 y=kx+m，与 x²-y²=1 联立消 y，得关于 x 的一元二次方程。",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}y=kx+m\\\\[2pt] x^2-y^2=1\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "x^2-(kx+m)^2=1",
+              "display": true
+            },
+            {
+              "latex": "x^2-k^2x^2-2kmx-m^2-1=0",
+              "display": true
+            },
+            {
+              "latex": "(1-k^2)x^2-2kmx-(m^2+1)=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第二行右侧标“一元二次方程 Δ=0”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 75,
+          "index": "P75-05",
+          "section": "方法 2 > 由 Δ=0 解 m",
+          "stem": "令 Δ=0：Δ=4k²m²+4(1-k²)(m²+1)=0，约去 4 得 k²m²+(1-k²)(m²+1)=0，化简得 m²=k²-1，m=±√(k²-1)。",
+          "formulas": [
+            {
+              "latex": "\\Delta=4k^2m^2+4(1-k^2)(m^2+1)=0",
+              "display": true
+            },
+            {
+              "latex": "k^2m^2+(1-k^2)(m^2+1)=0",
+              "display": true
+            },
+            {
+              "latex": "m^2=k^2-1",
+              "display": true
+            },
+            {
+              "latex": "m=\\pm\\sqrt{k^2-1}",
+              "display": true
+            }
+          ],
+          "answer": "m=±√(k²-1)",
+          "answer_kind": "答案",
+          "notes": "手写；Δ 行右侧另写“k=1□”，字迹含混（疑为对 k 取值范围的批注 k≠1），未能确定，未录入公式；末两行下方画横线强调。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "双曲线情形与第 74 页圆情形对照：圆用圆心距 d₀±r，双曲线用切线斜率 k 与截距 m 的判别式，两法得到斜率与截距的约束。"
+    },
+    {
+      "page": 76,
+      "type": "content",
+      "header": null,
+      "title": "双曲线情形的三角换元：万能公式化为多项式",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 76,
+          "index": "P76-01",
+          "section": "条件三栏与参数方程",
+          "stem": "未知数 x_p、y_p；方程 x_p²-y_p²=1；目标函数 d=|ax_p+by_p+c|/√(a²+b²)。取参数方程 x_p=1/cosθ、y_p=tanθ。",
+          "formulas": [
+            {
+              "latex": "x_p^2-y_p^2=1",
+              "display": true
+            },
+            {
+              "latex": "d=\\dfrac{\\left|ax_p+by_p+c\\right|}{\\sqrt{a^2+b^2}}",
+              "display": true
+            },
+            {
+              "latex": "x_p=\\dfrac{1}{\\cos\\theta}\\qquad y_p=\\tan\\theta",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写三栏，栏头“未知数”“方程”“目标函数”；左侧向下箭头由“未知数”指向“θ”，注“参数方程”“θ～”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 76,
+          "index": "P76-02",
+          "section": "参数方程代入 d",
+          "stem": "代入得 d=|a/cosθ+b·(sinθ/cosθ)+c|/√(a²+b²)。",
+          "formulas": [
+            {
+              "latex": "d=\\dfrac{\\left|\\dfrac{a}{\\cos\\theta}+b\\dfrac{\\sin\\theta}{\\cos\\theta}+c\\right|}{\\sqrt{a^2+b^2}}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；本行以下用一条粗横线把页面分成上下两段。",
+          "confidence": "medium"
+        },
+        {
+          "page": 76,
+          "index": "P76-03",
+          "section": "万能公式换元",
+          "stem": "记 f(θ)=a/cosθ+b tanθ，目标是化成多项式；用 tan(θ/2)=t，tanθ=2t/(1-t²)、cosθ=(1-t²)/(1+t²)、sinθ=2t/(1+t²)。",
+          "formulas": [
+            {
+              "latex": "f(\\theta)=\\dfrac{a}{\\cos\\theta}+b\\tan\\theta\\ \\Longrightarrow\\ \\text{多项式}",
+              "display": true
+            },
+            {
+              "latex": "\\tan\\dfrac{\\theta}{2}=t\\qquad \\tan\\theta=\\dfrac{2t}{1-t^2}\\qquad \\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\qquad \\sin\\theta=\\dfrac{2t}{1+t^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；最左侧另写一个“θ”作为栏头；箭头写作双线箭头并注“多项式”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 76,
+          "index": "P76-04",
+          "section": "代入展开",
+          "stem": "f(θ)=a(1+t²)/(1-t²)+b·2t/(1-t²)=a(t²+1)/(1-t²)+b·2t/(1-t²)=-a+2/(1-t²)+b·2t/(1-t²)=-a+1/(1-t)+1/(1+t)+b/(1-t)-b/(1+t)。",
+          "formulas": [
+            {
+              "latex": "f(\\theta)=a\\dfrac{1+t^2}{1-t^2}+b\\dfrac{2t}{1-t^2}",
+              "display": true
+            },
+            {
+              "latex": "=a\\dfrac{t^2+1}{1-t^2}+b\\dfrac{2t}{1-t^2}",
+              "display": true
+            },
+            {
+              "latex": "=-a+\\dfrac{2}{1-t^2}+b\\dfrac{2t}{1-t^2}",
+              "display": true
+            },
+            {
+              "latex": "=-a+\\dfrac{1}{1-t}+\\dfrac{1}{1+t}+\\dfrac{b}{1-t}-\\dfrac{b}{1+t}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写链式等式；第三步把 a·2/(1-t²) 的分子直接写成 2（相当于取 a=1），原式未明写该归一化约定，照录存疑。",
+          "confidence": "medium"
+        },
+        {
+          "page": 76,
+          "index": "P76-05",
+          "section": "部分分式拆分",
+          "stem": "2/((1-t)(1+t))=1/(1-t)+1/(1+t)；2t/(1-t²)=A/(1-t)+B/(1+t)=(A+At+B-Bt)/(1-t²)，比较系数 A+B=0、A-B=2，得 A=1、B=-1，故 2t/(1-t²)=1/(1-t)-1/(1+t)。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{2}{(1-t)(1+t)}=\\dfrac{1}{1-t}+\\dfrac{1}{1+t}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{2t}{1-t^2}=\\dfrac{A}{1-t}+\\dfrac{B}{1+t}=\\dfrac{A+At+B-Bt}{1-t^2}",
+              "display": true
+            },
+            {
+              "latex": "A+B=0\\qquad A-B=2\\qquad A=1,\\ B=-1",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{1}{1-t}-\\dfrac{1}{1+t}",
+              "display": true
+            }
+          ],
+          "answer": "A=1，B=-1",
+          "answer_kind": "答案",
+          "notes": "手写；比较系数一组写在等式右下方。",
+          "confidence": "medium"
+        },
+        {
+          "page": 76,
+          "index": "P76-06",
+          "section": "求导得最值条件",
+          "stem": "整理得 k(t)=(1+b)/(1-t)+(1-b)/(1+t)，令 k'(t)=(1+b)/(1-t)²-(1-b)/(1+t)²=0，开方得 √(1+b)/(1-t)=√(1-b)/(1+t)。",
+          "formulas": [
+            {
+              "latex": "k(t)=\\dfrac{1+b}{1-t}+\\dfrac{1-b}{1+t}",
+              "display": true
+            },
+            {
+              "latex": "k'(t)=\\dfrac{1+b}{(1-t)^2}-\\dfrac{1-b}{(1+t)^2}=0",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\sqrt{1+b}}{1-t}=\\dfrac{\\sqrt{1-b}}{1+t}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；右侧画一条带极小点的曲线示意（含竖直渐近线）。根式等式右端 √(1-b) 前有一处独立笔痕（疑为多余的 t），按开方关系未采，仍存疑。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页把双曲线的一支参数化为 x_p=secθ、y_p=tanθ，再用万能公式把 d 化成 t 的有理函数，最后用 k'(t)=0 定位临界点；全程按 a=1 处理。"
+    },
+    {
+      "page": 77,
+      "type": "exercise",
+      "header": null,
+      "title": "x²/4+y²=1 下 xy 的最大值（四种方法）",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 77,
+          "index": "P77-01",
+          "section": "题框",
+          "stem": "已知 x²/4+y²=1，则 xy 最大值 = ？",
+          "formulas": [
+            {
+              "latex": "\\dfrac{x^2}{4}+y^2=1",
+              "display": true
+            },
+            {
+              "latex": "xy",
+              "display": false
+            }
+          ],
+          "answer": "1",
+          "answer_kind": "答案",
+          "notes": "题干手写在一灰色方框内（方框上缘被裁切，首式上部略有缺失）；最值 1 见下方各法末行。",
+          "confidence": "medium"
+        },
+        {
+          "page": 77,
+          "index": "P77-02",
+          "section": "三栏 + 方法一（不等式）",
+          "stem": "未知数 x、y；控制条件 x²/4+y²=1；目标函数 xy。方法一（不等式）：x²/4+y²≥2√(x²/4·y²)=|xy|，故 xy≤1。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{x^2}{4}+y^2\\ge 2\\sqrt{\\dfrac{x^2}{4}\\cdot y^2}=\\left|xy\\right|",
+              "display": true
+            },
+            {
+              "latex": "xy\\le 1",
+              "display": true
+            }
+          ],
+          "answer": "xy≤1",
+          "answer_kind": "答案",
+          "notes": "手写；本页三栏栏头依次写“未知”“控制”“目标函数”（与前几页“方程”不同）。",
+          "confidence": "medium"
+        },
+        {
+          "page": 77,
+          "index": "P77-03",
+          "section": "方法二（消元单元函数分析）",
+          "stem": "y²=1-x²/4，g(x,y)=x²y²=x²(1-x²/4)=-¼(x⁴-4x²+4)+1=-¼(x²-2)²+1≤1，故 xy≤1。",
+          "formulas": [
+            {
+              "latex": "y^2=1-\\dfrac{x^2}{4}",
+              "display": true
+            },
+            {
+              "latex": "g(x,y)=x^2y^2=x^2\\left(1-\\dfrac{x^2}{4}\\right)=-\\dfrac14\\left(x^4-4x^2+4\\right)+1",
+              "display": true
+            },
+            {
+              "latex": "=-\\dfrac14\\left(x^2-2\\right)^2+1\\le 1",
+              "display": true
+            }
+          ],
+          "answer": "xy≤1",
+          "answer_kind": "答案",
+          "notes": "手写；左端原写作 g(x,y)=xy²，实为 (xy)²=x²y²，按笔画照录，未改。",
+          "confidence": "medium"
+        },
+        {
+          "page": 77,
+          "index": "P77-04",
+          "section": "方法三（数形结合）> 等值线思想",
+          "stem": "本质是研究二元二次方程组：x²/4+y²=1 为椭圆方程，xy=C（C 常数）为反比例函数；画出不同 C 值即等值线，越往外的等值线 xy 乘积越大，临界值为两条曲线相切的位置。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{x^2}{4}+y^2=1\\quad\\text{椭圆方程}",
+              "display": true
+            },
+            {
+              "latex": "xy=C\\quad C\\ \\text{常数}\\quad\\text{反比例函数}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写说明段；右侧画椭圆与四条等值线（双曲线族）及切点示意，横轴标 a。原文“显然越往外的等值线，xy乘积越大”照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 77,
+          "index": "P77-05",
+          "section": "方法三 > 切线斜率与切点",
+          "stem": "两曲线相切时切线斜率相等：椭圆 (x/2)dx+2y dy=0 得 dy/dx=-x/(4y)；等值线 x dy+y dx=0 得 dy/dx=-y/x；联立得 x=√2、y=√2/2，此时 xy=1。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{x}{2}dx+2y\\,dy=0\\quad\\Longrightarrow\\quad\\dfrac{dy}{dx}=-\\dfrac{x}{4y}",
+              "display": true
+            },
+            {
+              "latex": "x\\,dy+y\\,dx=0\\quad\\Longrightarrow\\quad\\dfrac{dy}{dx}=-\\dfrac{y}{x}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}-\\dfrac{x}{4y}=-\\dfrac{y}{x}\\\\[4pt] \\dfrac{x^2}{4}+y^2=1\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "x=\\sqrt2,\\quad y=\\dfrac{\\sqrt2}{2}",
+              "display": true
+            },
+            {
+              "latex": "xy=1",
+              "display": true
+            }
+          ],
+          "answer": "切点 (√2, √2/2)，xy=1",
+          "answer_kind": "答案",
+          "notes": "手写；方程组右侧标“解得”，结果写在花括号内；末行 xy=1 居中单列。",
+          "confidence": "medium"
+        },
+        {
+          "page": 77,
+          "index": "P77-06",
+          "section": "方法四（拉格朗日乘子法，超纲）",
+          "stem": "方法四、拉格朗日未乘子法（超纲方法，考场不允许使用）：数形结合方法的本质就是拉格朗日未乘子法，两种方法没有区别，只是数形结合更加直观地解释了如何寻找到临界值；而拉格朗日未乘子法是纯函数方程运算手法，由于使用的运算超纲，书中不过多□绍，同学可以参考于梦言训练营课程。",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体说明段；原文两处均写作“未乘子”（应为“乘子”），照录；末行“介绍”二字被页脚二维码压住左半，“介”字残，录作 □绍；末句“参考于”照录。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "同一道题给出四法：不等式、消元配方、数形结合（相切）、拉格朗日；四法结论一致为最大 1。"
+    },
+    {
+      "page": 78,
+      "type": "content",
+      "header": "复数方程",
+      "title": "复数运算：定义、共轭、模与四则除法",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 78,
+          "index": "P78-01",
+          "section": "基本定义",
+          "stem": "复数 z=a+bi，a 为实部、b 为虚部；复数共轭 z̄=a-bi。",
+          "formulas": [
+            {
+              "latex": "z=a+bi\\quad a\\ \\text{实部},\\ b\\ \\text{虚部}",
+              "display": true
+            },
+            {
+              "latex": "\\bar z=a-bi",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；手写体 z 形似 8，与第 77 页前的写法一致。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-02",
+          "section": "复数的模",
+          "stem": "复数模：|z|=√(|z|²)=√(z·z̄)=√((a+bi)(a-bi))=√(a²+b²)。",
+          "formulas": [
+            {
+              "latex": "\\left|z\\right|=\\sqrt{\\left|z\\right|^2}=\\sqrt{z\\cdot\\bar z}=\\sqrt{(a+bi)(a-bi)}=\\sqrt{a^2+b^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；根号层层嵌套，最外层根号下写 |z|²。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-03",
+          "section": "复数四则",
+          "stem": "加减法：z₁±z₂=(a₁±a₂)+(b₁±b₂)i；乘法：z₁z₂=(a₁+b₁i)(a₂+b₂i)=(a₁a₂-b₁b₂)+(a₁b₂+a₂b₁)i；除法：1/z=z̄/(z z̄)=(a-bi)/(a²+b²)，z₁/z₂=z₁z̄₂/(z₂z̄₂)=[(a₁a₂+b₁b₂)+(a₂b₁-a₁b₂)i]/(a₂²+b₂²)。",
+          "formulas": [
+            {
+              "latex": "z_1\\pm z_2=(a_1\\pm a_2)+(b_1\\pm b_2)i",
+              "display": true
+            },
+            {
+              "latex": "z_1z_2=(a_1+b_1i)(a_2+b_2i)=(a_1a_2-b_1b_2)+(a_1b_2+a_2b_1)i",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac1z=\\dfrac{\\bar z}{z\\bar z}=\\dfrac{a-bi}{a^2+b^2}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar z_2}{z_2\\bar z_2}=\\dfrac{(a_1+b_1i)(a_2-b_2i)}{a_2^2+b_2^2}=\\dfrac{(a_1a_2+b_1b_2)+(a_2b_1-a_1b_2)i}{a_2^2+b_2^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写四行；除法行分母处 a²+b² 与 a₂²+b₂² 混写，按笔画照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-04",
+          "section": "复平面示意与符号小结",
+          "stem": "复平面：横轴为实部 1、纵轴为虚部 i，点 (a,b)；z=a₁+b₁i 为复数（a,b∈R），z̄=a₁-b₁i 为共轭，|z|=√(a²+b²)，|z|²=z·z̄；z 实部 a、虚部 b。",
+          "formulas": [
+            {
+              "latex": "1,\\quad \\sqrt{-1}=i\\qquad 1,\\ i",
+              "display": false
+            },
+            {
+              "latex": "z=a_1+b_1i\\quad (a,b\\in\\mathbb{R})",
+              "display": true
+            },
+            {
+              "latex": "\\bar z=a_1-b_1i\\quad\\text{共轭}",
+              "display": true
+            },
+            {
+              "latex": "\\left|z\\right|=\\sqrt{a^2+b^2}\\qquad \\left|z\\right|^2=z\\cdot\\bar z",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面中部：左侧写“1、√-1=i”与“1，i”，中间画带箭头的坐标系草图（横轴标 1、纵轴标 i，箭头指向 (a,b)），下方重抄 z、z̄、|z| 三行，作为符号小结。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-05",
+          "section": "四道小题（题面）",
+          "stem": "四道小题：1/(1+i)、(4+2i)/(3+2i)、i⁵/(3+i)、(z+i)/(z-1)=(1+i)i。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{1}{1+i}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{4+2i}{3+2i}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{i^5}{3+i}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{z+i}{z-1}=(1+i)i",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "四式横排；第四式分子分母的 z 均写作“8”形（与本节 z 的字形一致），按 z 判读；其后三式在页面下方给出过程，第四式未展开。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-06",
+          "section": "计算 1/(1+i)",
+          "stem": "1/(1+i)=(1-i)/((1+i)(1-i))=(1-i)/(1-i+i²+1)=1/2-1/2 i。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{1}{1+i}=\\dfrac{1-i}{(1+i)(1-i)}=\\dfrac{1-i}{1-i+i+1}=\\dfrac{1-i}{2}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac12-\\dfrac12 i",
+              "display": true
+            }
+          ],
+          "answer": "1/2-1/2 i",
+          "answer_kind": "答案",
+          "notes": "手写；分母展开一步作者写作“1-i+i²+1”（正确应为 1-i+i-i²=2），中间项笔画含混，按可见字形照录，结果 2 不受影响。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-07",
+          "section": "计算 (4+2i)/(3+2i)",
+          "stem": "(4+2i)/(3+2i)=(4+2i)(3-2i)/((3+2i)(3-2i))=(12-8i+6i+4)/(9-6i+6i+4)=(16-2i)/13=16/13-(2/13)i。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{4+2i}{3+2i}=\\dfrac{(4+2i)(3-2i)}{(3+2i)(3-2i)}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{12-8i+6i+4}{9-6i+6i+4}=\\dfrac{16-2i}{13}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{16}{13}-\\dfrac{2}{13}i",
+              "display": true
+            }
+          ],
+          "answer": "16/13-(2/13)i",
+          "answer_kind": "答案",
+          "notes": "手写；分母一步写作 9-6i+6i+4（应为 9-6i+6i-4i²=13），中间项为涂改后补写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 78,
+          "index": "P78-08",
+          "section": "计算 i⁵/(3+i) 与 i 的幂",
+          "stem": "i⁵/(3+i)=i/(3+i)=i(3-i)/((3+i)(3-i))=(3i+1)/(9+1)=1/10+(3/10)i；并列出 i²=-1、i³=-i、i⁴=(-1)²=1。",
+          "formulas": [
+            {
+              "latex": "\\dfrac{i^5}{3+i}=\\dfrac{i}{3+i}=\\dfrac{i(3-i)}{(3+i)(3-i)}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{3i+1}{9+1}=\\dfrac{1}{10}+\\dfrac{3}{10}i",
+              "display": true
+            },
+            {
+              "latex": "i^2=-1\\qquad i^3=-i\\qquad i^4=(-1)^2=1",
+              "display": true
+            }
+          ],
+          "answer": "1/10+(3/10)i",
+          "answer_kind": "答案",
+          "notes": "手写；末行三个幂写在结果右侧，“i³=-i”前有涂改痕迹。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "页眉“复数方程”，实际内容为复数运算总表（定义、共轭、模、四则）加四道计算小题与 i 的幂循环。"
+    }
+  ]
+}

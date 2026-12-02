@@ -1,0 +1,309 @@
+<div id="app">
+
+  <!-- ================= 首页 ================= -->
+  <section class="page on" id="pg-home">
+    <header class="topbar">
+      <div class="brand"><span class="seal">数</span>数理斩</div>
+      <button class="icon-btn" id="btnTheme" aria-label="切换主题" title="切换主题">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="pad">
+      <section class="hero" aria-label="今日两道推导">
+        <div class="hero-top">
+          <span class="hero-hello" id="heroHello">今天两道推导</span>
+          <span class="streak" id="heroStreak">连续 0 天</span>
+        </div>
+        <div class="hero-mid">
+          <div class="hero-num"><span id="todayNum">0</span><em>/<span id="planNum">2</span></em></div>
+          <div class="hero-label">今日推导 · 数学 1 · 物理 1<br><span class="hero-sub">待复习 <b id="revToday">0</b> 道</span></div>
+        </div>
+        <div class="bar" role="progressbar" aria-label="今日推导进度" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" id="todayBarWrap">
+          <i id="todayBar"></i>
+        </div>
+        <div class="daily" id="dailyList"></div>
+        <button class="btn btn-primary btn-block" id="btnToday">开始今日推导</button>
+        <button type="button" class="linkbtn hero-review hidden" id="btnReviewToday">复盘今日两道</button>
+        <button type="button" class="linkbtn hero-review hidden" id="btnNewBase">补基础 · 还有 0 个基础点没推</button>
+        <div class="hero-meta">
+          <span>今日复习 <b id="revDone">0</b></span>
+          <span>已斩 <b id="masterNum">0</b></span>
+          <span>推对率 <b id="accNum">—</b></span>
+        </div>
+        <button type="button" class="toolstrip" id="dailyTool" aria-label="今天的工具">
+          <span>今天的工具</span>
+          <b id="toolToday">韦达定理</b>
+          <i id="toolRole">不解方程，直接把和与积交给下一步</i>
+          <em>›</em>
+        </button>
+      </section>
+
+      <div class="sec-head">
+        <h2>按模块推</h2>
+        <span class="sec-sub"><span id="bookTotal">数学 7 章 · 物理 4 章</span> · <button type="button" class="linkbtn" id="btnFramework">框架</button></span>
+      </div>
+      <div class="books" id="bookGrid"></div>
+
+      <div class="sec-head">
+        <h2>快捷</h2>
+      </div>
+      <div class="quick">
+        <button class="qcard" id="qDue">
+          <span class="qcard-ico tint-blue">↻</span>
+          <span class="qcard-t">到期重推</span>
+          <span class="qcard-d" id="qDueNum">今天没有到期的推导</span>
+        </button>
+        <button class="qcard" id="qWrong">
+          <span class="qcard-ico tint-red">✕</span>
+          <span class="qcard-t">断链重推</span>
+          <span class="qcard-d" id="qWrongNum">还没有断过的链</span>
+        </button>
+        <button class="qcard" id="qNew">
+          <span class="qcard-ico tint-blue">＋</span>
+          <span class="qcard-t">补基础</span>
+          <span class="qcard-d" id="qNewNum">还有 0 个基础点没推</span>
+        </button>
+        <button class="qcard" id="qFav">
+          <span class="qcard-ico tint-gold">★</span>
+          <span class="qcard-t">我的收藏</span>
+          <span class="qcard-d" id="qFavNum">还没有收藏</span>
+        </button>
+      </div>
+
+      <footer class="foot">
+        <span>数理斩 v2.0.0</span>
+        <span>把推导拆成一步一块 · 每天一道数学一道物理</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ================= 推导库 ================= -->
+  <section class="page" id="pg-list">
+    <header class="topbar">
+      <div class="brand small"><span class="seal">库</span>推导库</div>
+      <span class="topbar-r" id="listCount"></span>
+    </header>
+    <div class="pad">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="10.5" cy="10.5" r="6.2"/><path d="M15.2 15.2L20 20"/>
+        </svg>
+        <input id="searchInput" type="search" placeholder="搜推导、公式或考点" autocomplete="off">
+      </label>
+      <div class="chips" id="listChips">
+        <button class="chip on" data-f="all">全部</button>
+        <button class="chip" data-f="due">待复习</button>
+        <button class="chip" data-f="master">已斩</button>
+        <button class="chip" data-f="fav">收藏</button>
+        <button class="chip" data-f="wrong">断链</button>
+        <button class="chip" data-f="new">未推</button>
+      </div>
+      <div class="list" id="itemList"></div>
+    </div>
+  </section>
+
+  <!-- ================= 曲线 ================= -->
+  <section class="page" id="pg-curve">
+    <header class="topbar">
+      <div class="brand small"><span class="seal">曲</span>掌握曲线</div>
+    </header>
+    <div class="pad">
+      <section class="card master-card">
+        <div class="master-top">
+          <div>
+            <div class="master-label">全库推导掌握度</div>
+            <div class="master-num"><span id="masterPct">0</span><em>%</em></div>
+          </div>
+          <div class="master-ring" id="masterRing"><span>0%</span></div>
+        </div>
+        <div class="master-legend">
+          <span><i class="dotd new"></i>未学 <b id="lgNew">0</b></span>
+          <span><i class="dotd learn"></i>学习中 <b id="lgLearn">0</b></span>
+          <span><i class="dotd done"></i>已斩 <b id="lgDone">0</b></span>
+        </div>
+      </section>
+
+      <div class="sec-head"><h2>各章掌握度</h2></div>
+      <div class="card chart" id="bookBars"></div>
+
+      <div class="sec-head"><h2>断点排行</h2><span class="sec-sub" id="breakCap">还没有断链</span></div>
+      <div class="card chart" id="breakBox"></div>
+
+      <div class="sec-head"><h2>未来 7 天到期</h2><span class="sec-sub">越靠右越挤</span></div>
+      <div class="card chart" id="dueBars"></div>
+
+      <div class="sec-head"><h2>近 7 天推导</h2><span class="sec-sub" id="weekSum">0 道</span></div>
+      <div class="card chart" id="weekBars"></div>
+    </div>
+  </section>
+
+  <!-- ================= 我的 ================= -->
+  <section class="page" id="pg-me">
+    <header class="topbar">
+      <div class="brand small"><span class="seal">我</span>我的</div>
+    </header>
+    <div class="pad">
+      <section class="card stat-grid">
+        <div><b id="meTotal">0</b><span>累计推导</span></div>
+        <div><b id="meRight">0</b><span>推对</span></div>
+        <div><b id="meDays">0</b><span>打卡天数</span></div>
+        <div><b id="meStreak">0</b><span>连续天数</span></div>
+      </section>
+
+      <div class="sec-head"><h2>最近 14 天</h2><span class="sec-sub" id="heatCap">0 天有推导</span></div>
+      <section class="card heat">
+        <div class="heat-grid" id="heatGrid"></div>
+        <div class="heat-foot"><span>颜色越深，推得越多</span><span>圈出的是今天</span></div>
+      </section>
+
+      <div class="sec-head"><h2>推导</h2></div>
+      <section class="card setlist">
+        <div class="setrow">
+          <div class="setrow-l"><b>每日推导</b><span>固定配比，从代数推到实验</span></div>
+          <span class="setrow-v">1 数学 + 1 物理</span>
+        </div>
+        <div class="setrow">
+          <div class="setrow-l"><b>每日复习上限</b><span>到期太多时先推这么多</span></div>
+          <div class="seg" id="segReview">
+            <button data-v="20">20</button>
+            <button data-v="30">30</button>
+            <button data-v="50">50</button>
+          </div>
+        </div>
+        <div class="setrow">
+          <div class="setrow-l"><b>音效</b><span>答对答错的提示音</span></div>
+          <button class="switch" id="swAudio" role="switch" aria-checked="true"><i></i></button>
+        </div>
+        <button class="setrow setbtn" id="btnFrameworkMe">
+          <div class="setrow-l"><b>知识框架</b><span>看到什么 → 想到什么，工具怎么接力</span></div>
+          <span class="arr">›</span>
+        </button>
+      </section>
+
+      <div class="sec-head"><h2>外观</h2></div>
+      <section class="card setlist">
+        <div class="setrow">
+          <div class="setrow-l"><b>主题</b><span>宣纸白 / 夜墨黑</span></div>
+          <div class="seg" id="segTheme">
+            <button data-v="light">浅色</button>
+            <button data-v="dark">深色</button>
+            <button data-v="auto">跟随系统</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="sec-head"><h2>数据</h2></div>
+      <section class="card setlist">
+        <button class="setrow setbtn" id="btnPunchMe">
+          <div class="setrow-l"><b>今日打卡图</b><span>750×1230 PNG，可保存或分享</span></div>
+          <span class="arr">›</span>
+        </button>
+        <button class="setrow setbtn" id="btnExport">
+          <div class="setrow-l"><b>备份进度</b><span>复制一段文本，换设备粘贴回来</span></div>
+          <span class="arr">›</span>
+        </button>
+        <button class="setrow setbtn" id="btnImport">
+          <div class="setrow-l"><b>恢复进度</b><span>粘贴之前备份的文本</span></div>
+          <span class="arr">›</span>
+        </button>
+        <button class="setrow setbtn danger" id="btnReset">
+          <div class="setrow-l"><b>清空进度</b><span>不可撤销，推导库本身不动</span></div>
+          <span class="arr">›</span>
+        </button>
+      </section>
+
+      <div class="sec-head"><h2>作者</h2><span class="sec-sub">点一下复制账号</span></div>
+      <div class="me-social" data-social-card></div>
+
+      <footer class="foot">
+        <span>数理斩 v2.0.0</span>
+        <span id="footCount">数学 · 物理 公式推导</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 作者水印：固定在底栏上方，不挡操作 -->
+  <div class="watermark" id="wm" aria-hidden="true">王振宇</div>
+
+  <!-- ================= 底栏 ================= -->
+  <nav class="tabbar" aria-label="主导航">
+    <button class="tab on" data-tab="home" aria-label="首页">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+        <path d="M4 10.5L12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/>
+      </svg>
+      <span>首页</span>
+    </button>
+    <button class="tab" data-tab="list" aria-label="推导库">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+        <path d="M4 6h16M4 12h16M4 18h10"/>
+      </svg>
+      <span>推导库</span>
+    </button>
+    <button class="tab" data-tab="curve" aria-label="掌握曲线">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-5 3 3 4-6"/>
+      </svg>
+      <span>曲线</span>
+    </button>
+    <button class="tab" data-tab="me" aria-label="我的">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+        <circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.9-3.4 3.6-5.2 7.2-5.2s6.3 1.8 7.2 5.2"/>
+      </svg>
+      <span>我的</span>
+    </button>
+  </nav>
+
+  <!-- ================= 练习层 ================= -->
+  <div class="study" id="study" role="dialog" aria-modal="true" aria-label="练习">
+    <div class="st-top">
+      <button class="icon-btn" id="btnClose" aria-label="退出练习">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+      <button class="icon-btn prev-btn" id="btnPrev" aria-label="上一道" title="上一道" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14.5 5.5L8 12l6.5 6.5"/>
+        </svg>
+      </button>
+      <div class="st-mid">
+        <div class="st-title" id="stTitle">今日推导</div>
+        <div class="st-prog" role="progressbar" aria-label="本轮进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <i id="stProg"></i>
+        </div>
+      </div>
+      <button class="icon-btn star-btn" id="btnFav" aria-label="收藏这道" aria-pressed="false">☆</button>
+      <div class="st-count" id="stNum">0/0</div>
+    </div>
+
+    <div class="st-scroll" id="stScroll">
+      <div class="st-body" id="stBody"></div>
+    </div>
+
+    <div class="st-foot" id="stFoot">
+      <button class="btn btn-ghost" id="btnHint">提示</button>
+      <button class="btn btn-chop" id="btnChop" aria-label="斩掉这道">斩</button>
+      <button class="btn btn-primary" id="btnNext">不会，看推导</button>
+    </div>
+  </div>
+
+  <!-- ================= 底部弹层 ================= -->
+  <div class="mask" id="mask">
+    <div class="sheet" id="sheet" role="dialog" aria-modal="true" tabindex="-1">
+      <div class="sheet-grab"></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <div class="celebrate" id="celebrate" aria-hidden="true">
+    <canvas id="cfCv"></canvas>
+    <div class="celebrate-t" id="celebrateT">今日目标达成</div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="sr" id="sr" aria-live="polite"></div>
+</div>

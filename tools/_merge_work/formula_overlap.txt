@@ -1,0 +1,96 @@
+1.00 common=1
+  P85-10 P85 同时满足 f(x+a)=f(-x+a) 与 f(x+b)=f(-x+b)：由第一式 f(x+2a)=f(-x)，由第二式 f(x+2b)=f
+  P85-12 P85 同时满足 f(x+a)=-f(-x+a) 与 f(x+b)=-f(-x+b)：由第一式 f(x+2a)=-f(-x)，由第二式 f(x+2b
+  e.g. f(x+2a)=f(x+2b)t=2|a-b|
+1.00 common=1
+  P93-04 P93 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+  P95-02 P95 通解 b_{n+1}=q b_n，得 b_n=b q^n，b 为任意常数。
+  e.g. b_n+1=qb_n\rightarrowb_n=bq^nb为任意常数
+1.00 common=1
+  P94-04 P94 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+  P96-03 P96 通解 b_{n+1}=b_n，得 b_n=b₁，b₁ 为任意常数。
+  e.g. b_n+1=b_n\rightarrowb_n=b_1b_1为任意常数
+0.85 common=1
+  P85-05 P85 由 f(x+a)=-f(x) 得 f((x+a)+a)=-f(x+a)=-(-f(x))=f(x)，故 f(x)=f(x+2a)，T=2|a
+  P85-06 P85 由 f(x+a)=±1/f(x) 得 f((x+a)+a)=±1/f(x+a)=f(x)，故 f(x)=f(x+2a)，T=2|a|。
+  e.g. f(x)=f(x+2a)t=2|a|
+0.84 common=2
+  P101-06 P101 f'(x)+kf(x)>0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx
+  P101-07 P101 f'(x)+kf(x)<0：不等式转等式 f'(x)+kf(x)=0 解得 f(x)e^{kx}=C；构造函数 F(x)=f(x)e^{kx
+  e.g. 不等式转等式f'(x)+kf(x)=0\text解得f(x)e^kx=c
+0.83 common=2
+  P101-04 P101 f'(x)-f(x)>0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，
+  P101-05 P101 f'(x)-f(x)<0：不等式转等式 f'(x)-f(x)=0 解得 f(x)e^{-x}=C；构造函数 F(x)=f(x)e^{-x}，
+  e.g. 不等式转等式f'(x)-f(x)=0\text解得f(x)e^-x=c
+0.79 common=2
+  P102-05 P102 x f'(x)+f(x)>0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x
+  P102-06 P102 x f'(x)+f(x)<0：不等式转等式 x f'(x)+f(x)=0 解得 x f(x)=C；构造函数 F(x)=x f(x)，F'(x
+  e.g. 不等式转等式xf'(x)+f(x)=0\text解得xf(x)=c
+0.79 common=2
+  P102-02 P102 f'(x)>ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构
+  P102-03 P102 f'(x)<ax²+bx+c：不等式转等式 f'(x)=ax²+bx+c 解得 f(x)-(1/3)ax³-(1/2)bx²-cx=C'；构
+  e.g. 不等式转等式f'(x)=ax^2+bx+c\text解得f(x)-frac13ax^3-frac12bx^2-cx=c'
+0.76 common=2
+  P22-03 P22 椭圆与 x=ty+m 联立：消元、判别式与和积
+  P23-03 P23 双曲线与 x=ty+m 联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.75 common=2
+  P22-01 P22 椭圆与斜截式直线联立：消元、判别式与和积
+  P23-01 P23 双曲线与斜截式直线联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.74 common=1
+  P32-03 P32 例：y=x+a²/x（a>0）的求导与零点、间断点
+  P33-01 P33 例：y=x-a²/x（a>0）的求导与零点
+  e.g. x^2=0\rightarrowx=0时函数无意义(是函数间断点)
+0.64 common=1
+  P81-01 P81 圆上一点到直线距离的取值范围：直线 ax+by+c=0，圆 x²+y²=r²，点 P(x_p,y_p)；未知数 x_p、y_p，方程 x_p
+  P82-01 P82 双曲线上一点到直线的距离取值范围：直线 ax+by+c=0，双曲线 x_p²-y_p²=1，点 P(x_p,y_p)；未知数 x_p、y_p
+  e.g. d=frac1\sqrta^2+b^2|ax_p+by_p+c|
+0.56 common=1
+  P15-01 P15 完全平方和：a²+2ab+b²
+  P15-02 P15 完全平方差：a²-2ab+b²
+  e.g. a_0=b^2,r=\pm1,\pmb,\pmb^2;a_n=1,s=\pm1
+0.52 common=1
+  P92-02 P92 累加法：a_n-a_{n-1}=d、a_{n-1}-a_{n-2}=d、…、a₂-a₁=d，逐项相加得 a_n=(a_n-a_{n-1})+
+  P94-02 P94 累加法：S_n-S_{n-1}=d(n-1)+a₁、S_{n-1}-S_{n-2}=d(n-2)+a₁、…、S₂-S₁=d·1+a₁；逐项相
+  e.g. =frac((n-1)+1)(n-1)2d+(n-1)a_1+a_1=na_1+\dfrac12n(n-1)d
+0.51 common=1
+  P74-06 P74 未知数 x_p、y_p；方程 x_p²+y_p²=r²；目标函数 d=|ax_p+by_p+c|/√(a²+b²)，求取值范围。
+  P76-01 P76 未知数 x_p、y_p；方程 x_p²-y_p²=1；目标函数 d=|ax_p+by_p+c|/√(a²+b²)。取参数方程 x_p=1/c
+  e.g. d=frac|ax_p+by_p+c|\sqrta^2+b^2
+0.48 common=1
+  P23-01 P23 双曲线与斜截式直线联立：消元、判别式与和积
+  P23-03 P23 双曲线与 x=ty+m 联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.46 common=1
+  P22-01 P22 椭圆与斜截式直线联立：消元、判别式与和积
+  P22-03 P22 椭圆与 x=ty+m 联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.45 common=1
+  P54-03 P54 令 tan(x/2)=t，代入 a sinx+b cosx=1，化为一元二次方程
+  P54-06 P54 例：sin(x+π/6)=cosx，令 tan(x/2)=t 代入，得到一元四次方程
+  e.g. \tanfracx2=t
+0.35 common=1
+  P33-01 P33 例：y=x-a²/x（a>0）的求导与零点
+  P33-03 P33 例：y=1/(x²+1) 的求导与零点
+  e.g. (-\infty,0)(0,+\infty)
+0.33 common=1
+  P8-06 P8 画图一般方法三步
+  P32-02 P32 图像模拟一般方法三点
+  e.g. 2.函数性质\begincases\text单调性\\\text奇偶性\\\text对称性\\\text周期性\endcases
+0.33 common=1
+  P22-01 P22 椭圆与斜截式直线联立：消元、判别式与和积
+  P23-03 P23 双曲线与 x=ty+m 联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.33 common=1
+  P22-03 P22 椭圆与 x=ty+m 联立：消元、判别式与和积
+  P23-01 P23 双曲线与斜截式直线联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.32 common=2
+  P21-02 P21 圆与直线联立（斜率 k 存在）的消元、判别式与韦达式
+  P22-01 P22 椭圆与斜截式直线联立：消元、判别式与和积
+  e.g. \delta>0两解;\delta=0\text单解;\delta<0\text无解
+0.32 common=1
+  P66-02 P66 高中超越函数一般由三个部分构成，偶尔加入 ab 参量；高次参量必然有巧合结构可解
+  P67-01 P67 高中超越函数一般由三个部分构成（乘除组合、基本超越函数、幂函数组合）
+  e.g. y=[xe^x,frace^xx,x\lnx,frac\lnxx]+[e^x,\lnx,\sinx,\cosx,\tanx]+[x^2\*\dfrac1x]

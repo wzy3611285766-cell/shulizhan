@@ -1,0 +1,978 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "generated_at": "2026-11-11",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：原图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 6,
+    "numbered_exercises": 0,
+    "knowledge_items": 43,
+    "formulas": 87,
+    "confidence": {
+      "high": 32,
+      "medium": 10,
+      "low": 1
+    }
+  },
+  "pages": [
+    {
+      "page": 49,
+      "type": "content",
+      "header": "三角函数",
+      "title": "三角函数",
+      "text_blocks": [
+        "三角函数复习页：任意角的三角比、同角三角比关系与诱导公式、三角恒等变换（整页印刷体）。"
+      ],
+      "items": [
+        {
+          "page": 49,
+          "index": "P49-01",
+          "section": "三角函数 > 任意角的三角比",
+          "stem": "在任意角 α 的终边上任取一异于顶点的点 P，设点 P 的坐标为 (x,y)，OP=r，则 r=√(x²+y²)(r>0)，我们规定六个三角比",
+          "formulas": [
+            {
+              "latex": "r=\\sqrt{x^2+y^2}\\ (r>0)",
+              "display": true
+            },
+            {
+              "latex": "\\sin\\alpha=\\dfrac{y}{r};\\ \\cos\\alpha=\\dfrac{x}{r};\\ \\tan\\alpha=\\dfrac{y}{x},\\ \\alpha\\ne k\\pi\\ (k\\in\\mathbb{Z})",
+              "display": true
+            },
+            {
+              "latex": "\\cot\\alpha=\\dfrac{x}{y},\\ \\alpha\\ne k\\pi\\ (k\\in\\mathbb{Z});\\ \\sec\\alpha=\\dfrac{r}{x},\\ \\alpha\\ne k\\pi+\\dfrac{\\pi}{2}\\ (k\\in\\mathbb{Z});\\ \\csc\\alpha=\\dfrac{r}{y},\\ \\alpha\\ne k\\pi\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体。tan 的限制条件原文写作“α≠kπ(k∈Z)”，按数学定义应为 α≠kπ+π/2，属原书笔误，照录不改；cot、csc 的 α≠kπ 同理。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-02",
+          "section": "三角函数 > 特殊角三角函数值表",
+          "stem": "特殊角 0、π/6、π/4、π/3、π/2、π、3π/2 的 sin、cos、tan 值",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\alpha & 0 & \\frac{\\pi}{6} & \\frac{\\pi}{4} & \\frac{\\pi}{3} & \\frac{\\pi}{2} & \\pi & \\frac{3\\pi}{2}\\\\ \\hline \\sin\\alpha & 0 & \\frac{1}{2} & \\frac{\\sqrt2}{2} & \\frac{\\sqrt3}{2} & 1 & 0 & -1\\\\ \\hline \\cos\\alpha & 1 & \\frac{\\sqrt3}{2} & \\frac{\\sqrt2}{2} & \\frac{1}{2} & 0 & -1 & 0\\\\ \\hline \\tan\\alpha & 0 & \\frac{\\sqrt3}{3} & 1 & \\sqrt3 & \\text{不存在} & 0 & \\text{不存在}\\\\ \\hline \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷表格，四行八列；π/2 与 3π/2 列的 tan 写“不存在”。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-03",
+          "section": "三角函数 > 同角三角比关系",
+          "stem": "同角三角比关系：倒数关系、商数关系、平方关系",
+          "formulas": [
+            {
+              "latex": "\\sin\\alpha\\cdot\\csc\\alpha=1,\\quad \\cos\\alpha\\cdot\\sec\\alpha=1,\\quad \\tan\\alpha\\cdot\\cot\\alpha=1",
+              "display": true
+            },
+            {
+              "latex": "\\tan\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}\\ (\\cos\\alpha\\ne0),\\qquad \\cot\\alpha=\\dfrac{\\cos\\alpha}{\\sin\\alpha}\\ (\\sin\\alpha\\ne0)",
+              "display": true
+            },
+            {
+              "latex": "\\sin^2\\alpha+\\cos^2\\alpha=1,\\quad 1+\\tan^2\\alpha=\\sec^2\\alpha,\\quad 1+\\cot^2\\alpha=\\csc^2\\alpha",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "三组关系分别以“倒数关系”“商数关系”“平方关系”起头，各占一行。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-04",
+          "section": "三角函数 > 诱导公式",
+          "stem": "诱导公式：奇变偶不变，符号看象限（六组）",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{ccc} \\sin(2k\\pi+\\alpha)=\\sin\\alpha & \\cos(2k\\pi+\\alpha)=\\cos\\alpha & \\tan(2k\\pi+\\alpha)=\\tan\\alpha\\\\ \\sin(-\\alpha)=-\\sin\\alpha & \\cos(-\\alpha)=\\cos\\alpha & \\tan(-\\alpha)=-\\tan\\alpha\\\\ \\sin(\\pi+\\alpha)=-\\sin\\alpha & \\cos(\\pi+\\alpha)=-\\cos\\alpha & \\tan(\\pi+\\alpha)=\\tan\\alpha\\\\ \\sin(\\pi-\\alpha)=\\sin\\alpha & \\cos(\\pi-\\alpha)=-\\cos\\alpha & \\tan(\\pi-\\alpha)=-\\tan\\alpha\\\\ \\sin\\left(\\frac{\\pi}{2}-\\alpha\\right)=\\cos\\alpha & \\cos\\left(\\frac{\\pi}{2}-\\alpha\\right)=\\sin\\alpha & \\tan\\left(\\frac{\\pi}{2}-\\alpha\\right)=\\cot\\alpha\\\\ \\sin\\left(\\frac{\\pi}{2}+\\alpha\\right)=\\cos\\alpha & \\cos\\left(\\frac{\\pi}{2}+\\alpha\\right)=-\\sin\\alpha & \\tan\\left(\\frac{\\pi}{2}+\\alpha\\right)=-\\cot\\alpha \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，六行三列；“奇变偶不变，符号看象限”为公式组上方的口诀。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-05",
+          "section": "三角恒等变换 > 和差公式",
+          "stem": "两角和与差的正弦、余弦、正切公式",
+          "formulas": [
+            {
+              "latex": "\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta,\\qquad \\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta",
+              "display": true
+            },
+            {
+              "latex": "\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta,\\qquad \\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta",
+              "display": true
+            },
+            {
+              "latex": "\\tan(\\alpha+\\beta)=\\dfrac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta},\\qquad \\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左右两列并排：左为和角，右为差角。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-06",
+          "section": "三角恒等变换 > 辅助角公式",
+          "stem": "a sinα+b cosα=√(a²+b²) sin(α+φ)，φ 通常取 0≤φ<2π，由 cosφ、sinφ 或 tanφ 确定；并给出三种常见类型",
+          "formulas": [
+            {
+              "latex": "a\\sin\\alpha+b\\cos\\alpha=\\sqrt{a^2+b^2}\\sin(\\alpha+\\varphi),\\quad 0\\le\\varphi<2\\pi",
+              "display": true
+            },
+            {
+              "latex": "\\cos\\varphi=\\dfrac{a}{\\sqrt{a^2+b^2}},\\quad \\sin\\varphi=\\dfrac{b}{\\sqrt{a^2+b^2}},\\quad \\left(\\tan\\varphi=\\dfrac{b}{a}\\right)",
+              "display": true
+            },
+            {
+              "latex": "\\sin\\alpha\\pm\\cos\\alpha=\\sqrt2\\sin\\left(\\alpha\\pm\\dfrac{\\pi}{4}\\right)",
+              "display": true
+            },
+            {
+              "latex": "\\sqrt3\\sin\\alpha\\pm\\cos\\alpha=2\\sin\\left(\\alpha\\pm\\dfrac{\\pi}{6}\\right)",
+              "display": true
+            },
+            {
+              "latex": "\\sin\\alpha\\pm\\sqrt3\\cos\\alpha=2\\sin\\left(\\alpha\\pm\\dfrac{\\pi}{3}\\right)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "φ 的确定方式原文用“或”连接 tanφ=b/a；三行“常见类型”为印刷体。“通常取 0≤φ<2π”印刷为 0≤φ<2π。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-07",
+          "section": "三角恒等变换 > 倍角公式",
+          "stem": "二倍角公式：cos2α 的三种写法、sin2α、tan2α",
+          "formulas": [
+            {
+              "latex": "\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha",
+              "display": true
+            },
+            {
+              "latex": "\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha,\\qquad \\tan2\\alpha=\\dfrac{2\\tan\\alpha}{1-\\tan^2\\alpha}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，两行。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-08",
+          "section": "三角恒等变换 > 半角公式",
+          "stem": "半角公式：sin(α/2)、cos(α/2)、tan(α/2) 的根式与有理式表示",
+          "formulas": [
+            {
+              "latex": "\\sin\\dfrac{\\alpha}{2}=\\pm\\sqrt{\\dfrac{1-\\cos\\alpha}{2}},\\quad \\cos\\dfrac{\\alpha}{2}=\\pm\\sqrt{\\dfrac{1+\\cos\\alpha}{2}}",
+              "display": true
+            },
+            {
+              "latex": "\\tan\\dfrac{\\alpha}{2}=\\pm\\sqrt{\\dfrac{1-\\cos\\alpha}{1+\\cos\\alpha}}=\\dfrac{\\sin\\alpha}{1+\\cos\\alpha}=\\dfrac{1-\\cos\\alpha}{\\sin\\alpha}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；tan 半角三种等价形式横排，末式以句点收尾。",
+          "confidence": "high"
+        },
+        {
+          "page": 49,
+          "index": "P49-09",
+          "section": "三角恒等变换 > 万能公式",
+          "stem": "万能公式：用 tanα 表示 sin2α、cos2α、tan2α",
+          "formulas": [
+            {
+              "latex": "\\sin2\\alpha=\\dfrac{2\\tan\\alpha}{1+\\tan^2\\alpha},\\quad \\cos2\\alpha=\\dfrac{1-\\tan^2\\alpha}{1+\\tan^2\\alpha},\\quad \\tan2\\alpha=\\dfrac{2\\tan\\alpha}{1-\\tan^2\\alpha}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“1. 万能公式：”为印刷小标题，三式横排一行；本页末尾，页脚为二维码。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": "整页印刷体公式手册，含一张特殊角函数值表；无手写批注。"
+    },
+    {
+      "page": 50,
+      "type": "content",
+      "header": "6　三角函数",
+      "title": "正弦函数的图象与性质、余弦函数的图象与性质（开头）",
+      "text_blocks": [
+        "知识讲解",
+        "对任意一个实数 x 都有唯一确定的值 sinx 与它对应，按照这个对应法则所建立的函数，表示为 y=sinx，它叫做正弦函数，它的定义域是实数集 R。",
+        "对任意一个实数 x 都有唯一确定的值 cosx 与它对应，按照这个对应法则所建立的函数，表示为 y=cosx，它叫做余弦函数，它的定义域是实数集 R。"
+      ],
+      "items": [
+        {
+          "page": 50,
+          "index": "P50-01",
+          "section": "正弦函数的图象与性质 > 定义",
+          "stem": "对任意一个实数 x 都有唯一确定的值 sinx 与它对应，按照这个对应法则所建立的函数，表示为 y=sinx，它叫做正弦函数，它的定义域是实数集 R",
+          "formulas": [
+            {
+              "latex": "y=\\sin x,\\quad x\\in\\mathbb{R}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；“知识讲解”为页首红色标签。下方为一条完整正弦曲线，标 -2π、-3π/2、-π、-π/2、O、π/2、π、3π/2、2π 与 y=±1。",
+          "confidence": "high"
+        },
+        {
+          "page": 50,
+          "index": "P50-02",
+          "section": "正弦函数的图象与性质 > 值域和最值",
+          "stem": "正弦函数 y=sinx, x∈R 的值域是 [-1,1]，写出取最大值、最小值时 x 的集合",
+          "formulas": [
+            {
+              "latex": "y=\\sin x,\\ x\\in\\mathbb{R}\\ \\text{的值域是}\\ [-1,1],\\quad y_{\\max}=1",
+              "display": true
+            },
+            {
+              "latex": "y_{\\max}=1\\ \\text{时}\\ x\\in\\left\\{x\\,\\middle|\\,x=2k\\pi+\\dfrac{\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}",
+              "display": true
+            },
+            {
+              "latex": "y_{\\min}=-1\\ \\text{时}\\ x\\in\\left\\{x\\,\\middle|\\,x=2k\\pi+\\dfrac{3\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}",
+              "display": true
+            }
+          ],
+          "answer": "值域 [-1,1]",
+          "answer_kind": "答案",
+          "notes": "印刷体；原文把 y_max 与取最大值时的集合写在同一句中，此处拆成两式录入。",
+          "confidence": "high"
+        },
+        {
+          "page": 50,
+          "index": "P50-03",
+          "section": "正弦函数的图象与性质 > 周期性",
+          "stem": "正弦函数 y=sinx 是周期函数，2kπ(k∈Z,k≠0) 是它的周期，2π 是最小正周期；y=Asin(ωx+φ) 的最小正周期 T=2π/|ω|",
+          "formulas": [
+            {
+              "latex": "2k\\pi\\ (k\\in\\mathbb{Z},\\ k\\ne0)\\ \\text{是}\\ y=\\sin x\\ \\text{的周期},\\quad T_{\\min}=2\\pi",
+              "display": true
+            },
+            {
+              "latex": "y=A\\sin(\\omega x+\\varphi)\\ \\text{的最小正周期}\\ T=\\dfrac{2\\pi}{|\\omega|}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；T=2π/|ω| 一侧用竖线放大括号括住。",
+          "confidence": "high"
+        },
+        {
+          "page": 50,
+          "index": "P50-04",
+          "section": "正弦函数的图象与性质 > 奇偶性",
+          "stem": "y=sinx 是奇函数",
+          "formulas": [
+            {
+              "latex": "y=\\sin x\\ \\text{是奇函数}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，单句成行。",
+          "confidence": "high"
+        },
+        {
+          "page": 50,
+          "index": "P50-05",
+          "section": "正弦函数的图象与性质 > 单调性",
+          "stem": "y=sinx 在 [2kπ-π/2, 2kπ+π/2] 上是增函数，在 [2kπ+π/2, 2kπ+3π/2] 上是减函数",
+          "formulas": [
+            {
+              "latex": "\\text{增区间：}\\left[2k\\pi-\\dfrac{\\pi}{2},\\ 2k\\pi+\\dfrac{\\pi}{2}\\right]\\ (k\\in\\mathbb{Z})",
+              "display": true
+            },
+            {
+              "latex": "\\text{减区间：}\\left[2k\\pi+\\dfrac{\\pi}{2},\\ 2k\\pi+\\dfrac{3\\pi}{2}\\right]\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，原句为一句长句，按增/减拆成两式。",
+          "confidence": "high"
+        },
+        {
+          "page": 50,
+          "index": "P50-06",
+          "section": "正弦函数的图象与性质 > 对称性",
+          "stem": "正弦函数 y=sinx 既是轴对称图形，又是中心对称图形，对称轴是 x=kπ+π/2，对称中心是 (kπ,0)",
+          "formulas": [
+            {
+              "latex": "\\text{对称轴：}x=k\\pi+\\dfrac{\\pi}{2}\\ (k\\in\\mathbb{Z})",
+              "display": true
+            },
+            {
+              "latex": "\\text{对称中心：}(k\\pi,0)\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，两个结论写在同一段内。",
+          "confidence": "high"
+        },
+        {
+          "page": 50,
+          "index": "P50-07",
+          "section": "余弦函数的图象与性质 > 定义",
+          "stem": "对任意一个实数 x 都有唯一确定的值 cosx 与它对应，按照这个对应法则所建立的函数，表示为 y=cosx，它叫做余弦函数，它的定义域是实数集 R",
+          "formulas": [
+            {
+              "latex": "y=\\cos x,\\quad x\\in\\mathbb{R}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；页末余弦曲线图被页面下缘裁切，只画出上半部分与部分坐标标注。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": "教材第 6 章“三角函数”知识讲解页，正弦函数性质完整，余弦函数只到定义与图像开头。"
+    },
+    {
+      "page": 51,
+      "type": "content",
+      "header": null,
+      "title": "余弦函数性质（续）、正切函数的图象与性质",
+      "text_blocks": [
+        "对任意一个实数 x（x≠kπ+π/2, k∈Z）都有唯一确定的值 tanx 与它对应，按照这个对应法则所建立的函数，表示为 y=tanx，它叫做正切函数。"
+      ],
+      "items": [
+        {
+          "page": 51,
+          "index": "P51-01",
+          "section": "余弦函数的图象与性质 > 值域和最值",
+          "stem": "余弦函数 y=cosx, x∈R 的值域是 [-1,1]，写出取最大值、最小值时 x 的集合",
+          "formulas": [
+            {
+              "latex": "y=\\cos x,\\ x\\in\\mathbb{R}\\ \\text{的值域是}\\ [-1,1],\\quad y_{\\max}=1",
+              "display": true
+            },
+            {
+              "latex": "y_{\\max}=1\\ \\text{时}\\ x\\in\\{x\\mid x=2k\\pi,\\ k\\in\\mathbb{Z}\\}",
+              "display": true
+            },
+            {
+              "latex": "y_{\\min}=-1\\ \\text{时}\\ x\\in\\{x\\mid x=2k\\pi+\\pi,\\ k\\in\\mathbb{Z}\\}",
+              "display": true
+            }
+          ],
+          "answer": "值域 [-1,1]",
+          "answer_kind": "答案",
+          "notes": "印刷体，与正弦对应条目同结构。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-02",
+          "section": "余弦函数的图象与性质 > 周期性",
+          "stem": "余弦函数 y=cosx 是周期函数，2kπ(k∈Z,k≠0) 是它的周期，2π 是最小正周期；y=Acos(ωx+φ) 的最小正周期 T=2π/|ω|",
+          "formulas": [
+            {
+              "latex": "2k\\pi\\ (k\\in\\mathbb{Z},\\ k\\ne0)\\ \\text{是}\\ y=\\cos x\\ \\text{的周期},\\quad T_{\\min}=2\\pi",
+              "display": true
+            },
+            {
+              "latex": "y=A\\cos(\\omega x+\\varphi)\\ \\text{的最小正周期}\\ T=\\dfrac{2\\pi}{|\\omega|}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-03",
+          "section": "余弦函数的图象与性质 > 奇偶性",
+          "stem": "y=cosx 是偶函数",
+          "formulas": [
+            {
+              "latex": "y=\\cos x\\ \\text{是偶函数}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，单句成行。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-04",
+          "section": "余弦函数的图象与性质 > 单调性",
+          "stem": "y=cosx 在 [2kπ-π, 2kπ] 上是增函数，在 [2kπ, 2kπ+π] 上是减函数",
+          "formulas": [
+            {
+              "latex": "\\text{增区间：}[2k\\pi-\\pi,\\ 2k\\pi]\\ (k\\in\\mathbb{Z})",
+              "display": true
+            },
+            {
+              "latex": "\\text{减区间：}[2k\\pi,\\ 2k\\pi+\\pi]\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体，原句一句到底，按增/减拆录。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-05",
+          "section": "余弦函数的图象与性质 > 对称性",
+          "stem": "余弦函数 y=cosx 既是轴对称图形，又是中心对称图形，对称轴是 x=kπ，对称中心是 (kπ+π/2,0)",
+          "formulas": [
+            {
+              "latex": "\\text{对称轴：}x=k\\pi\\ (k\\in\\mathbb{Z})",
+              "display": true
+            },
+            {
+              "latex": "\\text{对称中心：}\\left(k\\pi+\\dfrac{\\pi}{2},0\\right)\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；对称中心用圆括号加大分式排版。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-06",
+          "section": "正切函数的图象与性质 > 定义",
+          "stem": "对任意一个实数 x（x≠kπ+π/2, k∈Z）都有唯一确定的值 tanx 与它对应，按照这个对应法则所建立的函数，表示为 y=tanx，它叫做正切函数",
+          "formulas": [
+            {
+              "latex": "y=\\tan x,\\quad x\\ne k\\pi+\\dfrac{\\pi}{2}\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；下方为被各条竖直渐近线分隔的正切曲线，标 -2π 至 2π 各关键点。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-07",
+          "section": "正切函数的图象与性质 > 值域和最值",
+          "stem": "由 y=tanx 的定义可以得到它的值域是实数集 R，无最值",
+          "formulas": [
+            {
+              "latex": "\\text{值域：}\\mathbb{R}\\ \\text{（无最值）}",
+              "display": true
+            }
+          ],
+          "answer": "值域 R，无最值",
+          "answer_kind": "答案",
+          "notes": "印刷体。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-08",
+          "section": "正切函数的图象与性质 > 周期性",
+          "stem": "由 tan(x+π)=tanx 可知正切函数是周期函数，π 是它的最小正周期",
+          "formulas": [
+            {
+              "latex": "\\tan(x+\\pi)=\\tan x,\\quad T_{\\min}=\\pi",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-09",
+          "section": "正切函数的图象与性质 > 奇偶性",
+          "stem": "由 tan(-x)=-tanx（x≠kπ+π/2, k∈Z）可知正切函数是奇函数",
+          "formulas": [
+            {
+              "latex": "\\tan(-x)=-\\tan x\\quad\\left(x\\ne k\\pi+\\dfrac{\\pi}{2},\\ k\\in\\mathbb{Z}\\right)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体。",
+          "confidence": "high"
+        },
+        {
+          "page": 51,
+          "index": "P51-10",
+          "section": "正切函数的图象与性质 > 单调性",
+          "stem": "正切函数 y=tanx 在区间 (kπ-π/2, kπ+π/2)(k∈Z) 内都是增函数",
+          "formulas": [
+            {
+              "latex": "\\text{增区间：}\\left(k\\pi-\\dfrac{\\pi}{2},\\ k\\pi+\\dfrac{\\pi}{2}\\right)\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；本页到此为止，正切“对称性”接第 52 页。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": "本页无页眉标题，为余弦函数性质的续页与正切函数性质的前半；页脚右下为二维码。"
+    },
+    {
+      "page": 52,
+      "type": "content",
+      "header": null,
+      "title": "正切函数对称性、三角函数的图象与性质",
+      "text_blocks": [
+        "函数 y=Asin(ωx+φ)(A>0, ω>0) 中的常数 A, ω, φ 对其图象有如下影响：",
+        "三角函数的图象变换："
+      ],
+      "items": [
+        {
+          "page": 52,
+          "index": "P52-01",
+          "section": "正切函数的图象与性质 > 对称性",
+          "stem": "正切函数 y=tanx 是中心对称图形，对称中心是 (kπ/2,0)(k∈Z)",
+          "formulas": [
+            {
+              "latex": "\\text{对称中心：}\\left(\\dfrac{k\\pi}{2},0\\right)\\ (k\\in\\mathbb{Z})",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体。",
+          "confidence": "high"
+        },
+        {
+          "page": 52,
+          "index": "P52-02",
+          "section": "三角函数的图象与性质 > A 的作用",
+          "stem": "正数 A 决定了函数 y=Asin(ωx+φ) 的值域为 [-A,A]，A 叫做该正弦曲线的振幅；y=sinx 与 y=2sinx 的图象对比，横坐标不变，纵坐标变成原来的 2 倍",
+          "formulas": [
+            {
+              "latex": "y=A\\sin(\\omega x+\\varphi)\\ \\text{的值域为}\\ [-A,A]",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；配两幅正弦曲线对比图，虚线为 y=2sinx、实线为 y=sinx（图注未单列）。",
+          "confidence": "high"
+        },
+        {
+          "page": 52,
+          "index": "P52-03",
+          "section": "三角函数的图象与性质 > ω 的作用",
+          "stem": "正数 ω 决定了函数 y=Asin(ωx+φ) 的周期 T=2π/ω，频率 f=1/T=ω/2π，|y|=|Asin(ωx+φ)| 的周期为 π/ω",
+          "formulas": [
+            {
+              "latex": "T=\\dfrac{2\\pi}{\\omega},\\qquad f=\\dfrac{1}{T}=\\dfrac{\\omega}{2\\pi}",
+              "display": true
+            },
+            {
+              "latex": "|y|=|A\\sin(\\omega x+\\varphi)|\\ \\text{的周期为}\\ \\dfrac{\\pi}{\\omega}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；配 y=sinx 与 y=sin2x 对比图，横坐标压缩为 1/2。",
+          "confidence": "high"
+        },
+        {
+          "page": 52,
+          "index": "P52-04",
+          "section": "三角函数的图象与性质 > φ 的作用",
+          "stem": "φ 决定了 y=Asin(ωx+φ) 在 x=0 时所对应的角，也决定了该正弦曲线的左右位置，我们把 φ 叫做初相；y=sinx 与 y=sin(x+π/3) 的图象对比，图象整体往左平移 π/3 个单位",
+          "formulas": [
+            {
+              "latex": "y=\\sin x\\ \\longrightarrow\\ y=\\sin\\left(x+\\dfrac{\\pi}{3}\\right)\\ \\text{（整体左移 }\\dfrac{\\pi}{3}\\text{ 个单位）}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体；配两幅曲线对比图，图中标 -π/3、2π/3 等平移后的关键点。",
+          "confidence": "high"
+        },
+        {
+          "page": 52,
+          "index": "P52-05",
+          "section": "三角函数的图象与性质 > 图象变换流程",
+          "stem": "三角函数的图象变换：先水平平移 φ（左加右减），再把横坐标变成原来的 1/ω，再把纵坐标变成原来的 A 倍；最后垂直平移 B（上加下减）",
+          "formulas": [
+            {
+              "latex": "y=\\sin x\\xrightarrow{\\text{水平方向平移}\\varphi\\text{个单位（左加右减）}}y=\\sin(x+\\varphi)\\xrightarrow{\\text{横坐标变成原来的}\\frac{1}{\\omega}}y=\\sin(\\omega x+\\varphi)\\xrightarrow{\\text{纵坐标变成原来的}A\\text{倍}}y=A\\sin(\\omega x+\\varphi)",
+              "display": true
+            },
+            {
+              "latex": "y=A\\sin(\\omega x+\\varphi)\\xrightarrow{\\text{垂直方向平移}B\\text{个单位（上加下减）}}y=A\\sin(\\omega x+\\varphi)+B",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "印刷体流程图，原文第二个箭头处写作“纵坐标变成的A倍”，疑漏“原来”二字，照录。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": "本页无页眉标题；上半为 A、ω、φ 对正弦曲线的影响（各配对比图），下半为完整图象变换链。"
+    },
+    {
+      "page": 53,
+      "type": "content",
+      "header": "整系数三角函数方程转代数方程",
+      "title": "整系数三角函数方程转代数方程",
+      "text_blocks": [
+        "万能公式之所以为万能公式，是因为可以将所有的整系数三角函数全部转换成分式，那么三角函数方程全部会变成分式方程，进而变成多项式方程，而多项式方程有大量多项式理论进行分析。所以三角函数问题本质就是代数运算问题，求解三角函数方程，三角函数取值范围，三角函数不等式，等等问题的一般性方法是转化成多项式问题求解。这种方法虽然麻烦，但是所有问题都可以求解。",
+        "整系数三角函数方程\n可以通过多次三角函数恒等变换将多倍角变成单倍角"
+      ],
+      "items": [
+        {
+          "page": 53,
+          "index": "P53-01",
+          "section": "整系数三角函数方程转代数方程 > 总纲",
+          "stem": "万能公式可以把所有整系数三角函数转换成分式，三角函数方程因此变成多项式方程",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首整段为印刷体，逐字见 text_blocks；核心主张：三角问题本质是代数运算问题，一般方法是化为多项式问题。",
+          "confidence": "high"
+        },
+        {
+          "page": 53,
+          "index": "P53-02",
+          "section": "整系数三角函数方程转代数方程 > tanα 的万能公式",
+          "stem": "令 tan(α/2)=t，则 tanα 用 t 表示",
+          "formulas": [
+            {
+              "latex": "\\tan\\dfrac{\\alpha}{2}=t",
+              "display": true
+            },
+            {
+              "latex": "\\tan\\alpha=\\dfrac{2\\tan\\frac{\\alpha}{2}}{1-\\tan^2\\frac{\\alpha}{2}}=\\dfrac{2t}{1-t^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；换元式写在左上，公式逐行展开。",
+          "confidence": "medium"
+        },
+        {
+          "page": 53,
+          "index": "P53-03",
+          "section": "整系数三角函数方程转代数方程 > sinα 的万能公式",
+          "stem": "用 tan(α/2) 表示 sinα：先按对边/斜边写出根式，再化为 2t/(1+t²)",
+          "formulas": [
+            {
+              "latex": "\\sin\\alpha=\\dfrac{2\\tan\\frac{\\alpha}{2}}{\\left[\\left(2\\tan\\frac{\\alpha}{2}\\right)^2+\\left(1-\\tan^2\\frac{\\alpha}{2}\\right)^2\\right]^{\\frac{1}{2}}}=\\dfrac{2\\tan\\frac{\\alpha}{2}}{1+\\tan^2\\frac{\\alpha}{2}}=\\dfrac{2t}{1+t^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；中间一式分母为根号内平方和，末式直接写 2t/(1+t²)。",
+          "confidence": "medium"
+        },
+        {
+          "page": 53,
+          "index": "P53-04",
+          "section": "整系数三角函数方程转代数方程 > cosα 的万能公式",
+          "stem": "用 tan(α/2) 表示 cosα：先按邻边/斜边写出根式，再化为 (1-t²)/(1+t²)",
+          "formulas": [
+            {
+              "latex": "\\cos\\alpha=\\dfrac{1-\\tan^2\\frac{\\alpha}{2}}{\\left[\\left(2\\tan\\frac{\\alpha}{2}\\right)^2+\\left(1-\\tan^2\\frac{\\alpha}{2}\\right)^2\\right]^{\\frac{1}{2}}}=\\dfrac{1-\\tan^2\\frac{\\alpha}{2}}{1+\\tan^2\\frac{\\alpha}{2}}=\\dfrac{1-t^2}{1+t^2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；与 sinα 一式结构对称，分母同为根号内平方和。",
+          "confidence": "medium"
+        },
+        {
+          "page": 53,
+          "index": "P53-05",
+          "section": "整系数三角函数方程转代数方程 > 整系数三角函数方程的一般形",
+          "stem": "整系数三角函数方程的一般形：f(sinx, cosx, tanx, sin2x, cos2x, tan2x, …, sinnx, cosnx, tannx)，n∈Z",
+          "formulas": [
+            {
+              "latex": "f(\\sin x,\\ \\cos x,\\ \\tan x,\\ \\sin2x,\\ \\cos2x,\\ \\tan2x,\\ \\cdots,\\ \\sin nx,\\ \\cos nx,\\ \\tan nx),\\quad n\\in\\mathbb{Z}",
+              "display": true
+            },
+            {
+              "latex": "\\sin nx=k(\\sin x,\\cos x),\\quad \\cos nx=h(\\sin x,\\cos x),\\quad \\tan nx=p(\\sin x,\\cos x)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；三行降倍角关系上下并列，k、h、p 为作者自设记号。",
+          "confidence": "medium"
+        },
+        {
+          "page": 53,
+          "index": "P53-06",
+          "section": "整系数三角函数方程转代数方程 > 化为有理函数",
+          "stem": "把一般形逐步代入 2t/(1+t²) 与 (1-t²)/(1+t²)，最终得到 F(t)=P(t)/Q(t)",
+          "formulas": [
+            {
+              "latex": "f(\\sin x,\\cos x,\\tan x,\\sin2x,\\cos2x,\\tan2x,\\cdots,\\sin nx,\\cos nx,\\tan nx)",
+              "display": true
+            },
+            {
+              "latex": "=f_1(\\sin x,\\cos x)",
+              "display": true
+            },
+            {
+              "latex": "=f_1\\left(\\dfrac{2t}{1+t^2},\\ \\dfrac{1-t^2}{1+t^2}\\right)",
+              "display": true
+            },
+            {
+              "latex": "=F(t)\\qquad t=\\tan\\dfrac{\\alpha}{2}",
+              "display": true
+            },
+            {
+              "latex": "=\\dfrac{P(t)}{Q(t)}\\qquad P(t),\\ Q(t)\\ \\text{为多项式}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；四行以等号对齐，末行注明 P(t)、Q(t) 为多项式；写作 α 而前文用 x，原图如此，照录。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "页首为印刷体论述，其余为手写推导；主题是把整系数三角函数方程统一化为多项式（分式）方程。"
+    },
+    {
+      "page": 54,
+      "type": "content",
+      "header": "三角函数方程",
+      "title": "三角函数方程",
+      "text_blocks": [
+        "多项式方程本身性质，即使进行多次换元也不会改变，所以最终都是一元二次方程",
+        "虽然替换的未知数不同，但是由于方程性质的不变性，所以最终都将得到一元四次方程。"
+      ],
+      "items": [
+        {
+          "page": 54,
+          "index": "P54-01",
+          "section": "三角函数方程 > 解法一：三角函数方法",
+          "stem": "a sinx+b cosx=1 的辅助角解法：同除 √(a²+b²) 化为 sin(x+φ)=1/√(a²+b²)",
+          "formulas": [
+            {
+              "latex": "a\\sin x+b\\cos x=1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{a}{\\sqrt{a^2+b^2}}\\sin x+\\dfrac{b}{\\sqrt{a^2+b^2}}\\cos x=\\sin(x+\\varphi)=\\dfrac{1}{\\sqrt{a^2+b^2}}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}\\sin\\varphi=\\dfrac{b}{\\sqrt{a^2+b^2}}\\\\ \\cos\\varphi=\\dfrac{a}{\\sqrt{a^2+b^2}}\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“1. 三角函数方法”为手写小标题；φ 的 sin、cos 用大括号并列写在右侧。",
+          "confidence": "medium"
+        },
+        {
+          "page": 54,
+          "index": "P54-02",
+          "section": "三角函数方程 > 解法二：二元二次方程组",
+          "stem": "联立 a sinx+b cosx=1 与 sin²x+cos²x=1，令 sinx=u、cosx=v，消元得一元二次方程",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}a\\sin x+b\\cos x=1\\\\ \\sin^2x+\\cos^2x=1\\end{cases}\\qquad\\begin{cases}\\sin x=u\\\\ \\cos x=v\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}au+bv=1\\\\ u^2+v^2=1\\end{cases}\\quad\\text{二元二次方程组，消元}",
+              "display": true
+            },
+            {
+              "latex": "\\left(\\dfrac{1-bv}{a}\\right)^2+v^2=1",
+              "display": true
+            },
+            {
+              "latex": "\\left(\\dfrac{b^2}{a^2}+1\\right)v^2-\\dfrac{2b}{a}v+\\dfrac{1}{a^2}-1=0\\quad\\text{一元二次方程}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第二式右侧注“= 二元二次方程组 消元”，由 u=(1-bv)/a 代入 u²+v²=1 得末式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 54,
+          "index": "P54-03",
+          "section": "三角函数方程 > 解法三：万能公式",
+          "stem": "令 tan(x/2)=t，代入 a sinx+b cosx=1，化为一元二次方程",
+          "formulas": [
+            {
+              "latex": "\\tan\\dfrac{x}{2}=t",
+              "display": true
+            },
+            {
+              "latex": "a\\cdot\\dfrac{2t}{1+t^2}+b\\cdot\\dfrac{1-t^2}{1+t^2}=1",
+              "display": true
+            },
+            {
+              "latex": "2at+b-bt^2=1+t^2",
+              "display": true
+            },
+            {
+              "latex": "(1+b)t^2-2at+1-b=0\\quad\\text{一元二次方程}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；展开行把分母 (1+t²) 乘到右边，末式移项整理。",
+          "confidence": "medium"
+        },
+        {
+          "page": 54,
+          "index": "P54-04",
+          "section": "三角函数方程 > 三种解法的小结",
+          "stem": "多项式方程本身性质，即使进行多次换元也不会改变，所以最终都是一元二次方程",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写整句，位于三种解法之后，作为方法对比的结论。",
+          "confidence": "medium"
+        },
+        {
+          "page": 54,
+          "index": "P54-05",
+          "section": "三角函数方程 > 例 sin(x+π/6)=cosx（二元二次方程组法）",
+          "stem": "例：sin(x+π/6)=cosx，用二元二次方程组法消元，得到一元四次方程",
+          "formulas": [
+            {
+              "latex": "\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\cos x",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}\\dfrac{\\sqrt3}{2}\\sin x+\\dfrac12\\cos x=\\cos x\\\\ \\sin^2x+\\cos^2x=1\\end{cases}\\qquad\\begin{cases}\\sin x=u\\\\ \\cos x=v\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}\\dfrac{\\sqrt3}{2}u+\\dfrac12v=v^2\\\\ u^2+v^2=1\\end{cases}\\quad\\text{二元二次方程组，消元}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\sqrt3}{2}u=v^2-\\dfrac12v",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac34u^2=\\left(v^2-\\dfrac12v\\right)^2=\\dfrac34(1-v^2)",
+              "display": true
+            },
+            {
+              "latex": "4v^4-4v^3+4v^2-3=0\\quad\\text{一元四次方程}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第三行把 (√3/2)u=v²-v/2 两边平方，与 u²=1-v² 联立；末行由 3(1-v²)=4v⁴-4v³+v² 整理得。",
+          "confidence": "medium"
+        },
+        {
+          "page": 54,
+          "index": "P54-06",
+          "section": "三角函数方程 > 例 sin(x+π/6)=cosx（万能公式法）",
+          "stem": "例：sin(x+π/6)=cosx，令 tan(x/2)=t 代入，得到一元四次方程",
+          "formulas": [
+            {
+              "latex": "\\tan\\dfrac{x}{2}=t",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\sqrt3}{2}\\sin x+\\dfrac12\\cos x=\\cos x",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\sqrt3}{2}\\cdot\\dfrac{2t}{1+t^2}+\\dfrac12\\cdot\\dfrac{1-t^2}{1+t^2}=\\left(\\dfrac{1-t^2}{1+t^2}\\right)^2",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{\\sqrt3}{2}\\cdot2t(1-t^2)+\\dfrac12(1-t^2)(1+t^2)=(1-t^2)^2\\quad\\text{一元四次方程}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "手写；第三行右端手写形似 ((1+t²)/(1+t²))²，按 cosx 的万能式判为 ((1-t²)/(1+t²))²；末行第一项括号手写为 (1-t²)，按乘以 (1+t²)² 应为 (1+t²)，两处存疑，标 low。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "medium",
+      "notes": "本页是“三角函数方程”解法总览：同一方程分别用辅助角、二元二次方程组、万能公式三种路径，并比较所得方程次数；右下角为页脚二维码。"
+    }
+  ]
+}

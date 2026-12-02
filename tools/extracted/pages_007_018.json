@@ -1,0 +1,2183 @@
+{
+  "source_file": "方程运算表1-102.pdf",
+  "total_pages_in_pdf": 102,
+  "sampled_pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "generated_at": "2026-11-08",
+  "method": "中文标签：PDF 内嵌文本层直取；手写公式：3× 渲染图（1786×2526）分区放大后视觉识别。",
+  "conventions": {
+    "formulas.latex": "统一 LaTeX；display=true 表示原图中独立成行的公式，false 表示嵌在文字/并列清单中的片段。",
+    "answer_kind": "“答案”= 页面上印出的结论/解；“提示”= 解题步骤类提示；null = 无。",
+    "confidence": "high=印刷体或清晰手写；medium=手写但可辨；low=笔画含混或被遮挡。",
+    "unclear_char": "无法辨认的字符以 □ 占位，并在 notes 说明。"
+  },
+  "summary": {
+    "pages": 12,
+    "numbered_exercises": 0,
+    "knowledge_items": 90,
+    "formulas": 236,
+    "confidence": {
+      "high": 13,
+      "medium": 69,
+      "low": 8
+    }
+  },
+  "pages": [
+    {
+      "page": 7,
+      "type": "content",
+      "header": "一元二次函数 / 一元二次不等式",
+      "title": "一元二次函数 / 一元二次不等式",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 7,
+          "index": "P7-01",
+          "section": "一元二次函数",
+          "stem": "一元二次函数 y=ax²+bx+c 及其导函数",
+          "formulas": [
+            {
+              "latex": "y=ax^2+bx+c",
+              "display": true
+            },
+            {
+              "latex": "y'=2ax+b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左侧抛物线与坐标系，顶点标注 (-b/(2a), (4ac-b²)/(4a))，y 轴截距标注 (0, c)。",
+          "confidence": "high"
+        },
+        {
+          "page": 7,
+          "index": "P7-02",
+          "section": "一元二次函数 > 右侧标注",
+          "stem": "开口大小、开口方向、对称轴、极值点、截距",
+          "formulas": [
+            {
+              "latex": "\\text{开口大小：}|a|",
+              "display": false
+            },
+            {
+              "latex": "\\text{开口方向：}a\\text{的正负}",
+              "display": false
+            },
+            {
+              "latex": "\\text{对称轴：}x=-\\dfrac{b}{2a}",
+              "display": false
+            },
+            {
+              "latex": "\\text{极值点：}x=\\left(-\\dfrac{b}{2a},\\dfrac{4ac-b^2}{4a}\\right)",
+              "display": false
+            },
+            {
+              "latex": "\\text{截距：}c",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图“极值点”一行写作 x=(-b/(2a), (4ac-b²)/(4a))，把横坐标与顶点坐标混写，照录未改。",
+          "confidence": "medium"
+        },
+        {
+          "page": 7,
+          "index": "P7-03",
+          "section": "一元二次函数 > 连续动图",
+          "stem": "b、c 不变时（a 变化）",
+          "formulas": [
+            {
+              "latex": "a=0\\text{时为基准线}",
+              "display": true
+            },
+            {
+              "latex": "a\\uparrow\\text{时\\quad 向上减小开口}",
+              "display": true
+            },
+            {
+              "latex": "a\\downarrow\\text{时\\quad 向下减小开口}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“连续动图”标题下的第一组参变分析；原图只写 a=0 时为基准线、a↑ 与 a↓ 两行。",
+          "confidence": "medium"
+        },
+        {
+          "page": 7,
+          "index": "P7-04",
+          "section": "一元二次函数 > 连续动图",
+          "stem": "a、c 不变时（b 变化）",
+          "formulas": [
+            {
+              "latex": "b=0\\text{时为基准线}",
+              "display": true
+            },
+            {
+              "latex": "b\\uparrow\\text{时\\quad 形状不变向左移动}",
+              "display": true
+            },
+            {
+              "latex": "b\\downarrow\\text{时\\quad 形状不变向右移动}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图写作 b↑ 向左移动、b↓ 向右移动（放大核对后确认，与对称轴 x=-b/(2a) 一致）。",
+          "confidence": "medium"
+        },
+        {
+          "page": 7,
+          "index": "P7-05",
+          "section": "一元二次函数 > 连续动图",
+          "stem": "a、b 不变时（c 变化）",
+          "formulas": [
+            {
+              "latex": "c=0\\text{时为基准线}",
+              "display": true
+            },
+            {
+              "latex": "c\\uparrow\\quad\\text{向上平移}",
+              "display": true
+            },
+            {
+              "latex": "c\\downarrow\\quad\\text{向下平移}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 7,
+          "index": "P7-06",
+          "section": "一元二次不等式",
+          "stem": "一元二次不等式解题流程：求零点—分区间—判大小",
+          "formulas": [
+            {
+              "latex": "ax^2+bx+c\\geq 0",
+              "display": true
+            },
+            {
+              "latex": "a\\neq 0",
+              "display": true
+            },
+            {
+              "latex": "y=ax^2+bx+c\\text{ 连续函数}",
+              "display": true
+            },
+            {
+              "latex": "ax^2+bx+c=0,\\ \\Delta>0,\\ x=x_1,x_2",
+              "display": true
+            },
+            {
+              "latex": "\\Delta\\leq 0",
+              "display": true
+            },
+            {
+              "latex": "(-\\infty,x_1)\\ (x_1,x_2)\\ (x_2,+\\infty)",
+              "display": true
+            }
+          ],
+          "answer": "a>0：(-∞,x₁)+，(x₁,x₂)-，(x₂,+∞)+；a<0：(-∞,x₁)-，(x₁,x₂)+，(x₂,+∞)-。",
+          "answer_kind": "答案",
+          "notes": "版面为“求零点 / 分区间 / 判大小”三行清单；右侧另写 a>0 时 ax²+bx+c≥0，a<0 时 ax²+bx+c≤0。",
+          "confidence": "medium"
+        },
+        {
+          "page": 7,
+          "index": "P7-07",
+          "section": "一元二次不等式 > 穿根法",
+          "stem": "一元二次不等式穿根法",
+          "formulas": [
+            {
+              "latex": "ax^2+bx+c=a(x-x_1)(x-x_2)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "右侧两幅草图，分别标 a>0 与 a<0 的开口方向；此页为穿根法首次出现，详见第 11 页。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "header": "一元三次方程（超纲内容）/ 一元三次函数",
+      "title": "一元三次方程（超纲内容）/ 一元三次函数",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 8,
+          "index": "P8-01",
+          "section": "一元三次方程（超纲内容）",
+          "stem": "一般三次方程的换元与配方降次",
+          "formulas": [
+            {
+              "latex": "x^3+ax^2+bx+c=0",
+              "display": true
+            },
+            {
+              "latex": "x=x_0+h",
+              "display": true
+            },
+            {
+              "latex": "x^3+ax^2+bx+c=(x_0+h)^3+a(x_0+h)^2+b(x_0+h)+c",
+              "display": true
+            },
+            {
+              "latex": "=x_0^3+3hx_0^2+3h^2x_0+h^3+ax_0^2+2ahx_0+ah^2+bx_0+bh+c",
+              "display": true
+            },
+            {
+              "latex": "\\text{令 }3h+a=0\\ \\Rightarrow\\ h=-\\dfrac{a}{3}",
+              "display": true
+            },
+            {
+              "latex": "\\text{得到 }x^3+px+q=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "展开式中 ax₀² 一项用绿框标出，示意与 3hx₀² 合并；原图在 x₀³+3hx₀²+… 各行分两行书写。",
+          "confidence": "medium"
+        },
+        {
+          "page": 8,
+          "index": "P8-02",
+          "section": "一元三次方程（超纲内容）",
+          "stem": "设 x=u+v 的代数变形",
+          "formulas": [
+            {
+              "latex": "\\text{设 }x=u+v",
+              "display": true
+            },
+            {
+              "latex": "x^3=(u+v)^3=u^3+3u^2v+3uv^2+v^3",
+              "display": true
+            },
+            {
+              "latex": "=3uv(u+v)+u^3+v^3=3uvx+u^3+v^3",
+              "display": true
+            },
+            {
+              "latex": "x^3=-px-q",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左侧竖排大括号：由 x³=-px-q 与 x³=3uvx+u³+v³ 对照。",
+          "confidence": "medium"
+        },
+        {
+          "page": 8,
+          "index": "P8-03",
+          "section": "一元三次方程（超纲内容）",
+          "stem": "不妨设 3uv=-p 得到的方程组",
+          "formulas": [
+            {
+              "latex": "\\text{不妨设 }3uv=-p\\ \\Longrightarrow\\ \\begin{cases}u^3v^3=\\left(-\\dfrac{p}{3}\\right)^3\\\\ u^3+v^3=-q\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图方程组上行为 u³v³=-(p/3)³、下行为 u³+v³=-q，顺序照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 8,
+          "index": "P8-04",
+          "section": "一元三次方程（超纲内容）",
+          "stem": "由方程组归结为一元二次方程",
+          "formulas": [
+            {
+              "latex": "u^3,\\ v^3\\text{ 是方程 }x^2+qx-\\left(\\dfrac{p}{3}\\right)^3=0\\text{ 的解}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面右侧单独一行为结论句；中间“-”号与次方位置靠上下文判断。",
+          "confidence": "medium"
+        },
+        {
+          "page": 8,
+          "index": "P8-05",
+          "section": "一元三次函数",
+          "stem": "一元三次函数及其导数",
+          "formulas": [
+            {
+              "latex": "y=ax^3+bx^2+cx+d",
+              "display": true
+            },
+            {
+              "latex": "y'=3ax^2+2bx+c",
+              "display": true
+            },
+            {
+              "latex": "y''=6ax+2b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "high"
+        },
+        {
+          "page": 8,
+          "index": "P8-06",
+          "section": "一元三次函数 > 画图一般方法",
+          "stem": "画图一般方法三步",
+          "formulas": [
+            {
+              "latex": "1.\\text{特值（找出间断点）}",
+              "display": true
+            },
+            {
+              "latex": "2.\\text{函数性质}\\begin{cases}\\text{单调性}\\\\\\text{奇偶性}\\\\\\text{对称性}\\\\\\text{周期性}\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "3.\\text{渐进 极限}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第 2 项用大括号把单调性、奇偶性、对称性、周期性四项括在一起；“渐进”原文即此二字。",
+          "confidence": "medium"
+        },
+        {
+          "page": 8,
+          "index": "P8-07",
+          "section": "一元三次函数 > 图像标注",
+          "stem": "三次函数草图上的三处标注",
+          "formulas": [
+            {
+              "latex": "\\text{中点}\\left(-\\dfrac{b}{3a},\\ f\\left(-\\dfrac{b}{3a}\\right)\\right)",
+              "display": false
+            },
+            {
+              "latex": "\\text{极值点 }f'\\left(-\\dfrac{b}{3a}\\right)\\text{ 时}",
+              "display": false
+            },
+            {
+              "latex": "\\text{趋近无穷的正负 }a",
+              "display": false
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "曲线旁的三个手写标注，第二处“f'(-b/3a) 时”语义不完整，照录。",
+          "confidence": "low"
+        },
+        {
+          "page": 8,
+          "index": "P8-08",
+          "section": "一般性一元三次函数画法",
+          "stem": "一般性一元三次函数画法：详见21天自救课程第三部分解方程；具体方法通过画高阶导数图像反推原函数图像；画随参量变化的连续动态图更为直观；通过导数回推原函数图像",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "本节四行均为说明文字，无公式；文字层顺序错乱，已按版面自上而下重排。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "header": "一元三次函数 y=x³+px+q 的参变分析与交点个数",
+      "title": "一元三次函数 y=x³+px+q 的参变分析与交点个数",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 9,
+          "index": "P9-01",
+          "section": "一元三次函数 > 参变分析",
+          "stem": "y=x³+px+q 中 p 不变、q 变化",
+          "formulas": [
+            {
+              "latex": "y=x^3+px+q",
+              "display": true
+            },
+            {
+              "latex": "q=0\\text{时为基准线}",
+              "display": true
+            },
+            {
+              "latex": "q\\uparrow\\ \\text{向上平移}",
+              "display": true
+            },
+            {
+              "latex": "q\\downarrow\\ \\text{向下平移}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左栏顶部标“p 不变时”，下列 q=0 为基准线及 q↑、q↓ 两行。",
+          "confidence": "medium"
+        },
+        {
+          "page": 9,
+          "index": "P9-02",
+          "section": "一元三次函数 > 参变分析",
+          "stem": "y=x³+px+q 中 q 不变、p 变化",
+          "formulas": [
+            {
+              "latex": "p=0\\text{时为基准线}",
+              "display": true
+            },
+            {
+              "latex": "p\\uparrow\\ (0,0)\\text{位置斜率升高}",
+              "display": true
+            },
+            {
+              "latex": "p\\downarrow\\ (0,0)\\text{位置斜率下降}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左栏标“q 不变时”；原图写“p↑ (0,0) 位置斜率升高、p↓ 斜率下降”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 9,
+          "index": "P9-03",
+          "section": "一元三次函数 > 交点个数",
+          "stem": "f(x)=x³+px+q 与 x 轴交点个数（p≥0）",
+          "formulas": [
+            {
+              "latex": "f'(x)=3x^2+p\\geq 0",
+              "display": true
+            },
+            {
+              "latex": "f(x)=x^3+px+q\\text{ 单调递增}",
+              "display": true
+            }
+          ],
+          "answer": "一个交点。",
+          "answer_kind": "答案",
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 9,
+          "index": "P9-04",
+          "section": "一元三次函数 > 交点个数",
+          "stem": "p<0 时的极值点与符号表",
+          "formulas": [
+            {
+              "latex": "f'(x)=3x^2+p",
+              "display": true
+            },
+            {
+              "latex": "x_1=-\\sqrt{-\\dfrac{p}{3}},\\quad x_2=\\sqrt{-\\dfrac{p}{3}}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{array}{c|ccccc} x & (-\\infty,x_1) & x_1 & (x_1,x_2) & x_2 & (x_2,+\\infty)\\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{极大值} & \\searrow & \\text{极小值} & \\nearrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "根式内层符号写作 -p/3，横线与负号连写，按上下文判为 -p/3；表格为手绘三行，列数与表头已按版面重排。",
+          "confidence": "low"
+        },
+        {
+          "page": 9,
+          "index": "P9-05",
+          "section": "一元三次函数 > 交点个数",
+          "stem": "三种交点个数情形",
+          "formulas": [
+            {
+              "latex": "f(x_1)=0\\text{ 或 }f(x_2)=0",
+              "display": true
+            },
+            {
+              "latex": "f(x_1)f(x_2)>0",
+              "display": true
+            },
+            {
+              "latex": "f(x_1)f(x_2)<0",
+              "display": true
+            }
+          ],
+          "answer": "f(x₁)=0 或 f(x₂)=0：两个交点；f(x₁)f(x₂)>0：一个交点；f(x₁)f(x₂)<0：三个交点。",
+          "answer_kind": "答案",
+          "notes": "第一种情形原图两处下标均写成 x₁（f(x₁)=0 或 f(x₁)=0），按上下文第二处应为 x₂，已按 x₂ 录入，存疑。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 10,
+      "type": "content",
+      "header": "9.一元三次函数（按判别式分类讨论）",
+      "title": "9.一元三次函数（按判别式分类讨论）",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 10,
+          "index": "P10-01",
+          "section": "9.一元三次函数 > 导数定义",
+          "stem": "三次函数的二阶导与一阶导零点",
+          "formulas": [
+            {
+              "latex": "y=ax^3+bx^2+cx+d",
+              "display": true
+            },
+            {
+              "latex": "y'=3ax^2+2bx+c",
+              "display": true
+            },
+            {
+              "latex": "y''=6ax+2b",
+              "display": true
+            },
+            {
+              "latex": "y''=0\\Rightarrow 6ax_0+2b=0",
+              "display": true
+            },
+            {
+              "latex": "x_0=-\\dfrac{b}{3a}",
+              "display": true
+            },
+            {
+              "latex": "y'=0\\Rightarrow 3ax^2+2bx+c=0",
+              "display": true
+            },
+            {
+              "latex": "\\Delta=4b^2-4(3ac)=4b^2-12ac",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左栏自上而下：标题大括号三行、y''=0 与 x₀=-b/(3a)、坐标示意图、y'=0 与 Δ=4b²-12ac。",
+          "confidence": "medium"
+        },
+        {
+          "page": 10,
+          "index": "P10-02",
+          "section": "9.一元三次函数 > 中心对称点",
+          "stem": "三次函数图像的对称中心",
+          "formulas": [
+            {
+              "latex": "x_0=-\\dfrac{b}{3a}",
+              "display": true
+            },
+            {
+              "latex": "\\left(-\\dfrac{b}{3a},\\ f\\left(-\\dfrac{b}{3a}\\right)\\right)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页右上方单独一行“f(x) 中心对称点”，给出横坐标与对称中心坐标。",
+          "confidence": "medium"
+        },
+        {
+          "page": 10,
+          "index": "P10-03",
+          "section": "9.一元三次函数 > Δ<0",
+          "stem": "b²-3ac<0 时 f'(x)>0，无极值点",
+          "formulas": [
+            {
+              "latex": "\\Delta=b^2-3ac<0",
+              "display": true
+            },
+            {
+              "latex": "f'(x)>0",
+              "display": true
+            },
+            {
+              "latex": "x\\in(-\\infty,+\\infty),\\quad f'(x)+,\\quad f(x)\\nearrow",
+              "display": true
+            },
+            {
+              "latex": "f(x)\\text{无极值点}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图给出 a>0 与 a<0 两张同样的小表；两表 f'(x) 均写“+”，与 a<0 的常见结论不符，照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 10,
+          "index": "P10-04",
+          "section": "9.一元三次函数 > Δ=0",
+          "stem": "b²-3ac=0 时的单调性",
+          "formulas": [
+            {
+              "latex": "\\Delta=b^2-3ac=0",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=0\\text{ 时 }x_0=-\\dfrac{b}{3a}",
+              "display": true
+            },
+            {
+              "latex": "(-\\infty,x_0)\\ x_0\\ (x_0,+\\infty);\\quad a>0:\\ f'(x)\\ +0+,\\quad a<0:\\ f'(x)\\ -0-",
+              "display": true
+            },
+            {
+              "latex": "f(x)\\text{无极值点}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "a>0 表写 + 0 +、a<0 表写 - 0 -，两表结论均为“f(x) 无极值点”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 10,
+          "index": "P10-05",
+          "section": "9.一元三次函数 > Δ>0",
+          "stem": "b²-3ac>0 时两个极值点",
+          "formulas": [
+            {
+              "latex": "\\Delta=b^2-3ac>0",
+              "display": true
+            },
+            {
+              "latex": "f'(x)=0",
+              "display": true
+            },
+            {
+              "latex": "x_1=\\dfrac{-b-\\sqrt{b^2-3ac}}{3a},\\quad x_2=\\dfrac{-b+\\sqrt{b^2-3ac}}{3a}",
+              "display": true
+            },
+            {
+              "latex": "(-\\infty,x_1)\\ x_1\\ (x_1,x_2)\\ x_2\\ (x_2,+\\infty),\\quad f'(x)+0-0+,\\quad f(x)\\nearrow\\text{极大值}\\searrow\\text{极小值}\\nearrow",
+              "display": true
+            },
+            {
+              "latex": "f(x)\\text{两个极值点}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "本页下方连续出现两张表，第二张左上角仍写“a>0”，与上一张重复，疑原稿应为 a<0 而未改，照录并标存疑。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 11,
+      "type": "content",
+      "header": "三次函数零点个数判定 / 一元三次不等式 / 穿根法详细介绍",
+      "title": "三次函数零点个数判定 / 一元三次不等式 / 穿根法详细介绍",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 11,
+          "index": "P11-01",
+          "section": "三次函数零点个数",
+          "stem": "b²-3ac≤0 时 f'(x) 单调，只有一个零点",
+          "formulas": [
+            {
+              "latex": "b^2-3ac\\leq 0",
+              "display": true
+            },
+            {
+              "latex": "f'(x)\\text{单调}",
+              "display": true
+            }
+          ],
+          "answer": "只有一个零点。",
+          "answer_kind": "答案",
+          "notes": "页首接第 10 页的判别式讨论，整行下方画绿色横线强调。",
+          "confidence": "medium"
+        },
+        {
+          "page": 11,
+          "index": "P11-02",
+          "section": "三次函数零点个数",
+          "stem": "b²-3ac>0 时极值符号的等价写法",
+          "formulas": [
+            {
+              "latex": "b^2-3ac>0",
+              "display": true
+            },
+            {
+              "latex": "a>0\\ \\ f(x_{\\text{极大}})>0\\ \\Longleftrightarrow\\ f(x_{\\text{极大}})\\cdot f(x_{\\text{极小}})>0",
+              "display": true
+            },
+            {
+              "latex": "a>0\\ \\ f(x_{\\text{极大}})<0\\ \\Longleftrightarrow\\ f(x_{\\text{极大}})\\cdot f(x_{\\text{极小}})<0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "两处“等价”用手写箭头 ⇒ 表示；第二行原图亦写 a>0，疑应为 a<0，照录存疑。",
+          "confidence": "low"
+        },
+        {
+          "page": 11,
+          "index": "P11-03",
+          "section": "三次函数零点个数",
+          "stem": "按极值符号判定一个 / 两个 / 三个零点",
+          "formulas": [
+            {
+              "latex": "\\forall a\\ f(x_{\\text{极大}})\\cdot f(x_{\\text{极小}})>0\\ \\Rightarrow\\ f(x)\\text{ 一个零点}",
+              "display": true
+            },
+            {
+              "latex": "f(x_{\\text{极小}})=0\\text{ 或 }f(x_{\\text{极大}})=0",
+              "display": true
+            },
+            {
+              "latex": "\\forall a\\ f(x_{\\text{极小}})\\cdot f(x_{\\text{极大}})=0\\ \\Rightarrow\\ f(x)\\text{ 两个零点}",
+              "display": true
+            },
+            {
+              "latex": "f(x_{\\text{极大}})>0,\\ f(x_{\\text{极小}})<0",
+              "display": true
+            },
+            {
+              "latex": "\\forall a\\ f(x_{\\text{极大}})\\cdot f(x_{\\text{极小}})<0\\ \\Rightarrow\\ f(x)\\text{ 三个零点}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "中间“f(x极小)=0 或 f(x极大)=0”一行被绿色横线划掉，仍照录。",
+          "confidence": "medium"
+        },
+        {
+          "page": 11,
+          "index": "P11-04",
+          "section": "一元三次不等式",
+          "stem": "一元三次不等式的解题流程",
+          "formulas": [
+            {
+              "latex": "ax^3+bx^2+cx+d\\geq 0",
+              "display": true
+            },
+            {
+              "latex": "y=ax^3+bx^2+cx+d\\text{ 连续函数}",
+              "display": true
+            },
+            {
+              "latex": "ax^3+bx^2+cx+d=a(x-x_1)(x-x_2)(x-x_3)",
+              "display": true
+            },
+            {
+              "latex": "(-\\infty,x_1)\\ (x_1,x_2)\\ (x_2,x_3)\\ (x_3,+\\infty)",
+              "display": true
+            }
+          ],
+          "answer": "a>0 时四个区间符号依次为 -、+、-、+。",
+          "answer_kind": "答案",
+          "notes": "版面为“求零点 / 分区间 / 判大小”三行；判大小右侧另有竖排两列小字，笔画连写不可辨（□），疑为“穿根线序”，未录入。不等式右侧还有一处小字，疑为“a≠0”，形似 x≠0，未录入。",
+          "confidence": "medium"
+        },
+        {
+          "page": 11,
+          "index": "P11-05",
+          "section": "一元三次不等式",
+          "stem": "用三次函数图像判断 x³+px+q 的正负区间",
+          "formulas": [
+            {
+              "latex": "x^3+px+q\\geq 0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面中部一行提示“根据一元三次函数图像判断正负区间”，右侧接“穿根法详细介绍”标题。",
+          "confidence": "medium"
+        },
+        {
+          "page": 11,
+          "index": "P11-06",
+          "section": "穿根法详细介绍",
+          "stem": "高次多项式不等式的穿根法因式形式",
+          "formulas": [
+            {
+              "latex": "f(x)=a(x-x_1)^{r_1}(x-x_2)^{r_2}\\cdots(x-x_n)^{r_n}",
+              "display": true
+            },
+            {
+              "latex": "a>0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "前置说明“高次多项式求解不等式，首先因式分解成以下形式”；其后三项“求零点 / 分区间 / 判大小”并排写在一行；数轴示意图中标注 x₁…xₙ。",
+          "confidence": "medium"
+        },
+        {
+          "page": 11,
+          "index": "P11-07",
+          "section": "穿根法详细介绍",
+          "stem": "奇次根穿过、偶次根不穿",
+          "formulas": [
+            {
+              "latex": "r_i\\text{为奇数\\quad 穿过}\\quad (x-x_i)^{r_i}\\ \\text{有正有负}",
+              "display": true
+            },
+            {
+              "latex": "r_i\\text{为偶数\\quad 不穿}\\quad (x-x_i)^{r_i}\\ \\text{大于等于0}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面底部两行，左列“r_i 为奇数/偶数”，中列“穿过/不穿”，右列因式符号结论。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 12,
+      "type": "content",
+      "header": "多项式的因式分解和一元高次方程（部分内容超纲）",
+      "title": "多项式的因式分解和一元高次方程（部分内容超纲）",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 12,
+          "index": "P12-01",
+          "section": "多项式的因式分解和一元高次方程",
+          "stem": "多项式因式分解（小节标题）",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "首行“多项式因式分解”为带下划线的小标题，无公式。",
+          "confidence": "high"
+        },
+        {
+          "page": 12,
+          "index": "P12-02",
+          "section": "多项式的因式分解和一元高次方程 > 梦言说",
+          "stem": "梦言说：四次方程以下有求根公式，五次方程及五次方程以上一般没有求根公式；在高中处理高次方程、多项式方程一般使用因式分解",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "整段位于页首，下方画绿色横线，为纯文字说明。",
+          "confidence": "medium"
+        },
+        {
+          "page": 12,
+          "index": "P12-03",
+          "section": "1.代数基本定理 > 多项式定义",
+          "stem": "多项式定义",
+          "formulas": [
+            {
+              "latex": "P_n(x)=a_nx^n+a_{n-1}x^{n-1}+\\cdots+a_1x+a_0",
+              "display": true
+            },
+            {
+              "latex": "n\\in\\mathbb{Z}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "右侧手写小字：n 为最高次项、a₀…aₙ∈R 实数域；写法潦草，未逐字录入。",
+          "confidence": "medium"
+        },
+        {
+          "page": 12,
+          "index": "P12-04",
+          "section": "1.代数基本定理 > 多项式方程定义",
+          "stem": "多项式方程定义",
+          "formulas": [
+            {
+              "latex": "P_n(x)=0",
+              "display": true
+            },
+            {
+              "latex": "a_nx^n+a_{n-1}x^{n-1}+\\cdots+a_1x+a_0=\\sum_{i=0}^{n}a_ix^i=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 12,
+          "index": "P12-05",
+          "section": "1.代数基本定理",
+          "stem": "由代数基本定理可知：多项式因式必然可以因式分解（详细内容同学参见140数学体系课程，具体内容超纲）",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "纯文字结论句，括号说明文字小一号排在句末，无公式。",
+          "confidence": "high"
+        },
+        {
+          "page": 12,
+          "index": "P12-06",
+          "section": "多项式的因式分解",
+          "stem": "复数域与实数域的两种完全分解形式",
+          "formulas": [
+            {
+              "latex": "P_n(x)=a_n(x-x_1)^{r_1}(x-x_2)^{r_2}\\cdots(x-x_n)^{r_n}",
+              "display": true
+            },
+            {
+              "latex": "P_n(x)=a_n(x-x_1)^{r_1}\\cdots(x^2+px+q)^{r_n}",
+              "display": true
+            }
+          ],
+          "answer": "复数域展开成一次多项式；实数域展开成一次、二次多项式乘积。",
+          "answer_kind": "答案",
+          "notes": "左列文字“多项式在复数域完全展开成一次多项式 / 多项式在实数域展开成一次、二次多项式乘积”用大括号与两式对应。",
+          "confidence": "medium"
+        },
+        {
+          "page": 12,
+          "index": "P12-07",
+          "section": "多项式的因式分解 > 例子",
+          "stem": "x³+1 在复数域与实数域的分解",
+          "formulas": [
+            {
+              "latex": "x^3+1=(x-1)\\left(x-\\dfrac{1+\\sqrt{3}i}{2}\\right)\\left(x-\\dfrac{1-\\sqrt{3}i}{2}\\right)",
+              "display": true
+            },
+            {
+              "latex": "x^3+1=(x+1)(x^2-x+1)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "复数域一例的第三个因式分母写作 2；第一个因式原图写作 (x-1)，与 x³+1 的根不符，疑为 (x+1) 连写，照录存疑。",
+          "confidence": "low"
+        },
+        {
+          "page": 12,
+          "index": "P12-08",
+          "section": "多项式方程的解定义",
+          "stem": "多项式方程的解定义与两例",
+          "formulas": [
+            {
+              "latex": "P_n(x)=0\\quad\\text{解为 }x_1,x_2,\\cdots,x_n",
+              "display": true
+            },
+            {
+              "latex": "x^2-x+1=0\\text{ 的复数解 }x=\\dfrac{1+\\sqrt{3}i}{2},\\ x=\\dfrac{1-\\sqrt{3}i}{2}",
+              "display": true
+            },
+            {
+              "latex": "x^3+1=0\\text{ 的实数域解 }x=-1",
+              "display": true
+            },
+            {
+              "latex": "\\text{复数域解 }x_1=-1,\\ x_2=\\dfrac{1+\\sqrt{3}i}{2},\\ x_3=\\dfrac{1-\\sqrt{3}i}{2}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "两例写在“解定义”下方，分左右两栏：左为 x²-x+1=0，右为 x³+1=0（实数域解与复数域解各一行）。",
+          "confidence": "medium"
+        },
+        {
+          "page": 12,
+          "index": "P12-09",
+          "section": "多项式方程的解定义 > 等价关系",
+          "stem": "所以多项式因式分解等价于求多项式方程的解",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "整行居中，上下各一条绿色横线，无公式。",
+          "confidence": "high"
+        },
+        {
+          "page": 12,
+          "index": "P12-10",
+          "section": "韦达定理",
+          "stem": "根与系数的关系",
+          "formulas": [
+            {
+              "latex": "P_n(x)=a_n(x-x_1)(x-x_2)\\cdots(x-x_n)=a_nx^n+\\cdots+(-1)^na_nx_1\\cdots x_n",
+              "display": true
+            },
+            {
+              "latex": "x_1\\cdot x_2\\cdots x_n=(-1)^n\\dfrac{a_0}{a_n}",
+              "display": true
+            },
+            {
+              "latex": "a_2x^2+a_1x+a_0=a_2(x-x_1)(x-x_2)=a_2x^2-a_2(x_1+x_2)x+a_2x_1x_2",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}x_1+x_2=-\\dfrac{a_1}{a_2}\\\\ x_1x_2=\\dfrac{a_0}{a_2}\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "一般式末尾 (-1)ⁿaₙx₁…xₙ 用绿框圈出，下方箭头指向 a₀；二次例子用大括号给出两根和与积。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 13,
+      "type": "content",
+      "header": "3.大除法和配凑法",
+      "title": "3.大除法和配凑法",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 13,
+          "index": "P13-01",
+          "section": "3.大除法和配凑法",
+          "stem": "大除法和配凑法的目标形式",
+          "formulas": [
+            {
+              "latex": "f(x)=r(x)g(x)+q(x)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "公式四项下方分别标注“被除式 f(x)、除式 g(x)、商式 r(x)、余式 q(x)”；余式符号手写作 q(x)，与商式 r(x) 对应。",
+          "confidence": "medium"
+        },
+        {
+          "page": 13,
+          "index": "P13-02",
+          "section": "3.大除法和配凑法",
+          "stem": "除尽条件：除式次数大于余式次数时除尽",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面顶部的判定句，纯文字，无公式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 13,
+          "index": "P13-03",
+          "section": "3.大除法和配凑法 > 例子",
+          "stem": "例子：x⁵+x³+2 除以 x+1",
+          "formulas": [
+            {
+              "latex": "x^5+x^3+2=r(x)(x+1)+q(x)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "此例贯穿全页，大除法与三次配凑均围绕它展开。",
+          "confidence": "medium"
+        },
+        {
+          "page": 13,
+          "index": "P13-04",
+          "section": "3.大除法和配凑法 > 大除法",
+          "stem": "大除法竖式",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{r|l} & x^4-x^3+2x^2-2x+2\\\\ \\hline x+1 & x^5+x^3+2\\\\ & x^5+x^4\\\\ & -x^4+x^3\\\\ & -x^4-x^3\\\\ & 2x^3\\\\ & 2x^3+2x^2\\\\ & -2x^2\\\\ & -2x^2-2x\\\\ & 2x+2\\\\ & 2x+2\\\\ & 0 \\end{array}",
+              "display": true
+            },
+            {
+              "latex": "x^5+x^3+2=(x+1)(x^4-x^3+2x^2-2x+2)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图为竖式长除法，商式写在横线之上；右侧另写分解结果。",
+          "confidence": "medium"
+        },
+        {
+          "page": 13,
+          "index": "P13-05",
+          "section": "3.大除法和配凑法 > 配凑法",
+          "stem": "配凑法（除以 x+1）",
+          "formulas": [
+            {
+              "latex": "x^5+x^3+2=x^5+x^4-x^4-x^3+2x^3+2x^2-2x^2-2x+2x+2",
+              "display": true
+            },
+            {
+              "latex": "=x^4(x+1)-x^3(x+1)+2x^2(x+1)-2x(x+1)+2(x+1)",
+              "display": true
+            },
+            {
+              "latex": "=(x+1)(x^4-x^3+2x^2-2x+2)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 13,
+          "index": "P13-06",
+          "section": "3.大除法和配凑法 > 配凑法",
+          "stem": "一般来说配凑法比大除法更容易书写，使用但原理是一样的",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原句语序即“使用但原理是一样的”，照录未改；纯文字说明。",
+          "confidence": "high"
+        },
+        {
+          "page": 13,
+          "index": "P13-07",
+          "section": "3.大除法和配凑法 > 配凑法",
+          "stem": "配凑法（除以 x²+x+1）",
+          "formulas": [
+            {
+              "latex": "x^5+x^3+2=r(x)(x^2+x+1)+q(x)",
+              "display": true
+            },
+            {
+              "latex": "x^5+x^3+2=x^5+x^4+x^3=x^3(x^2+x+1)",
+              "display": true
+            },
+            {
+              "latex": "-x^4-x^3-x^2=-x^2(x^2+x+1)",
+              "display": true
+            },
+            {
+              "latex": "+x^3+x^2+x=x(x^2+x+1)",
+              "display": true
+            },
+            {
+              "latex": "-x+2",
+              "display": true
+            },
+            {
+              "latex": "=(x^3-x^2+x)(x^2+x+1)+(-x+2)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "右列逐行标注每段对应的商式，第二处指数手写作 x¹ 形，按上下文判为 x²。",
+          "confidence": "medium"
+        },
+        {
+          "page": 13,
+          "index": "P13-08",
+          "section": "3.大除法和配凑法 > 配凑法",
+          "stem": "配凑法（除以 x²+2x-4）",
+          "formulas": [
+            {
+              "latex": "x^5+x^3+10x^2-5x+6=r(x)(x^2+2x-4)+q(x)",
+              "display": true
+            },
+            {
+              "latex": "x^5+x^3+10x^2-5x+6=x^5+2x^4-4x^3",
+              "display": true
+            },
+            {
+              "latex": "-2x^4-4x^3+8x^2",
+              "display": true
+            },
+            {
+              "latex": "+9x^3+18x^2-36x",
+              "display": true
+            },
+            {
+              "latex": "-16x^2-32x+64",
+              "display": true
+            },
+            {
+              "latex": "+63x-58",
+              "display": true
+            },
+            {
+              "latex": "x^5+x^3+10x^2-5x+6=(x^3-2x^2+9x-16)(x^2+2x-4)+63x-58",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "余式末项 -58 紧邻二维码，数字 8 被压线但仍可辨。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 14,
+      "type": "content",
+      "header": "4.一元二次多项式因式分解 / 5.一元高次多项式因式分解",
+      "title": "4.一元二次多项式因式分解 / 5.一元高次多项式因式分解",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 14,
+          "index": "P14-01",
+          "section": "4.一元二次多项式因式分解",
+          "stem": "十字相乘法和整系数因式分解定理（小节标题）",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "小标题单列，下面四个二次多项式例子均左侧画十字相乘、右侧列 a₀/aₙ 因子与 r/s。",
+          "confidence": "high"
+        },
+        {
+          "page": 14,
+          "index": "P14-02",
+          "section": "4.一元二次多项式因式分解",
+          "stem": "2x²+5x+2 的十字相乘与有理根检验",
+          "formulas": [
+            {
+              "latex": "2x^2+5x+2=(2x+1)(x+2)",
+              "display": true
+            },
+            {
+              "latex": "2\\times 2+1\\times 1=5",
+              "display": true
+            },
+            {
+              "latex": "a_0=2,\\ a_n=2;\\quad r=\\pm 1,\\pm 2,\\ s=\\pm 1,\\pm 2",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm \\dfrac{1}{2},\\pm 2",
+              "display": true
+            },
+            {
+              "latex": "x=-\\dfrac{1}{2},\\ x=-2",
+              "display": true
+            },
+            {
+              "latex": "2\\left(x+\\dfrac{1}{2}\\right)(x+2)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "十字图为左列 2、1，右列 1、2，中间交叉相乘。",
+          "confidence": "medium"
+        },
+        {
+          "page": 14,
+          "index": "P14-03",
+          "section": "4.一元二次多项式因式分解",
+          "stem": "6x²-x-2 的十字相乘与有理根检验",
+          "formulas": [
+            {
+              "latex": "6x^2-x-2=(3x-2)(2x+1)",
+              "display": true
+            },
+            {
+              "latex": "a_0=-2,\\ a_n=6;\\quad r=\\pm 1,\\pm 2,\\ s=\\pm 1,\\pm 2,\\pm 3",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm \\dfrac{1}{2},\\pm \\dfrac{1}{3},\\pm 2,\\pm \\dfrac{2}{3}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "十字图为左列 3、2，右列 -2、1。",
+          "confidence": "medium"
+        },
+        {
+          "page": 14,
+          "index": "P14-04",
+          "section": "4.一元二次多项式因式分解",
+          "stem": "25x²-70x+48 的十字相乘",
+          "formulas": [
+            {
+              "latex": "25x^2-70x+48=(5x-6)(5x-8)",
+              "display": true
+            },
+            {
+              "latex": "12=ab",
+              "display": true
+            },
+            {
+              "latex": "7=a+b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左列 5、5，右侧因数对与和写作 12=ab、7=a+b；与 48、70 的实际数值不符（应为 48=ab、14=a+b），照录未改。",
+          "confidence": "low"
+        },
+        {
+          "page": 14,
+          "index": "P14-05",
+          "section": "4.一元二次多项式因式分解",
+          "stem": "25x²+135x+72 的十字相乘",
+          "formulas": [
+            {
+              "latex": "25x^2+135x+72=(5x+24)(5x+3)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“135x”上方画波浪线作强调；左侧十字数字分写 3、8 与 3，与 24、3 的配对不易对应，数字按可见部分录入。",
+          "confidence": "low"
+        },
+        {
+          "page": 14,
+          "index": "P14-06",
+          "section": "5.一元高次多项式因式分解",
+          "stem": "整系数分解定理",
+          "formulas": [
+            {
+              "latex": "x^3-2x^2-5x+6",
+              "display": true
+            },
+            {
+              "latex": "(x-1)(x-3)(\\quad)",
+              "display": true
+            },
+            {
+              "latex": "a_0=6,\\ r=\\pm 1,\\pm 2,\\pm 3,\\pm 6;\\quad a_n=1,\\ s=\\pm 1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm 2,\\pm 3,\\pm 6;\\quad x=1,\\ x=3",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "“整系数分解定理”为小标题；等号右侧先写待定括号，再补全因式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 14,
+          "index": "P14-07",
+          "section": "5.一元高次多项式因式分解",
+          "stem": "x³-2x²-5x+6 的分组分解",
+          "formulas": [
+            {
+              "latex": "x^3-2x^2-5x+6=x^3-x^2-x^2+x-6x+6",
+              "display": true
+            },
+            {
+              "latex": "=(x-1)(x^2-x-6)=(x-1)(x-3)(x+2)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 14,
+          "index": "P14-08",
+          "section": "5.一元高次多项式因式分解",
+          "stem": "x⁴-x³+5x³-5x²+14x-14 的分组分解",
+          "formulas": [
+            {
+              "latex": "x^4-x^3+5x^3-5x^2+14x-14",
+              "display": true
+            },
+            {
+              "latex": "=x^3(x-1)+5x^2(x-1)+14(x-1)",
+              "display": true
+            },
+            {
+              "latex": "=(x^3+5x^2+14)(x-1)",
+              "display": true
+            },
+            {
+              "latex": "a_0=-14,\\ r=\\pm 1,\\pm 2,\\pm 7,\\pm 14;\\quad a_n=1,\\ s=\\pm 1;\\quad x=1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "首行按原图分成 x⁴-x³、+5x³-5x²、+14x-14 三段书写，故展开后为 x⁴+4x³-5x²+14x-14。",
+          "confidence": "medium"
+        },
+        {
+          "page": 14,
+          "index": "P14-09",
+          "section": "5.一元高次多项式因式分解",
+          "stem": "x³+3x²+3x+9 的分组分解",
+          "formulas": [
+            {
+              "latex": "x^3+3x^2+3x+9=(x+3)(x^2+3)",
+              "display": true
+            },
+            {
+              "latex": "=x^2(x+3)+3(x+3)",
+              "display": true
+            },
+            {
+              "latex": "=(x^2+3)(x+3)",
+              "display": true
+            },
+            {
+              "latex": "a_0=9,\\ r=\\pm 1,\\pm 3,\\pm 9;\\quad a_n=1,\\ s=\\pm 1;\\quad x=-3",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 15,
+      "type": "content",
+      "header": "6.因式分解公式（以 a 为主元的整系数分解）",
+      "title": "6.因式分解公式（以 a 为主元的整系数分解）",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 15,
+          "index": "P15-01",
+          "section": "6.因式分解公式",
+          "stem": "完全平方和：a²+2ab+b²",
+          "formulas": [
+            {
+              "latex": "a^2+2ab+b^2=(a+b)^2",
+              "display": true
+            },
+            {
+              "latex": "\\text{以 }a\\text{ 主元}",
+              "display": true
+            },
+            {
+              "latex": "a_0=b^2,\\ r=\\pm 1,\\pm b,\\pm b^2;\\quad a_n=1,\\ s=\\pm 1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm b,\\pm b^2;\\quad a=-b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "四项固定在版面的四个列位：公式、主元、a₀/aₙ 与因子、r/s 与根。",
+          "confidence": "medium"
+        },
+        {
+          "page": 15,
+          "index": "P15-02",
+          "section": "6.因式分解公式",
+          "stem": "完全平方差：a²-2ab+b²",
+          "formulas": [
+            {
+              "latex": "a^2-2ab+b^2=(a-b)^2",
+              "display": true
+            },
+            {
+              "latex": "\\text{以 }a\\text{ 主元}",
+              "display": true
+            },
+            {
+              "latex": "a_0=b^2,\\ r=\\pm 1,\\pm b,\\pm b^2;\\quad a_n=1,\\ s=\\pm 1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm b,\\pm b^2;\\quad a=b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 15,
+          "index": "P15-03",
+          "section": "6.因式分解公式",
+          "stem": "平方差：a²-b²",
+          "formulas": [
+            {
+              "latex": "a^2-b^2=(a-b)(a+b)",
+              "display": true
+            },
+            {
+              "latex": "\\text{以 }a\\text{ 主元}",
+              "display": true
+            },
+            {
+              "latex": "a_0=-b^2,\\ r=\\pm 1,\\pm b,\\pm b^2;\\quad a_n=1,\\ s=\\pm 1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "此行右侧 r/s 一栏在原图中被截断，仅见 a₀=-b² 与 r 的候选值。",
+          "confidence": "medium"
+        },
+        {
+          "page": 15,
+          "index": "P15-04",
+          "section": "6.因式分解公式",
+          "stem": "立方差：a³-b³",
+          "formulas": [
+            {
+              "latex": "a^3-b^3=(a-b)(a^2+ab+b^2)",
+              "display": true
+            },
+            {
+              "latex": "\\text{以 }a\\text{ 主元}",
+              "display": true
+            },
+            {
+              "latex": "a_0=-b^3,\\ r=\\pm 1,\\pm b,\\pm b^2,\\pm b^3;\\quad a_n=1,\\ s=\\pm 1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm b,\\pm b^2,\\pm b^3;\\quad a=b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 15,
+          "index": "P15-05",
+          "section": "6.因式分解公式",
+          "stem": "立方和：a³+b³",
+          "formulas": [
+            {
+              "latex": "a^3+b^3=(a+b)(a^2-ab+b^2)",
+              "display": true
+            },
+            {
+              "latex": "\\text{以 }a\\text{ 主元}",
+              "display": true
+            },
+            {
+              "latex": "a_0=b^3,\\ r=\\pm 1,\\pm b,\\pm b^2,\\pm b^3;\\quad a_n=1,\\ s=\\pm 1",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{r}{s}=\\pm 1,\\pm b,\\pm b^2,\\pm b^3;\\quad a=-b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 15,
+          "index": "P15-06",
+          "section": "6.因式分解公式 > 主元法",
+          "stem": "多元多项式可以通过主元法，看成一元多项式，再次使用整系数因式分解定理，就可以因式分解",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面底部唯一一段说明文字，无公式。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 16,
+      "type": "content",
+      "header": "多项式函数分析（高阶导数反推原函数图像）",
+      "title": "多项式函数分析（高阶导数反推原函数图像）",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 16,
+          "index": "P16-01",
+          "section": "多项式函数分析",
+          "stem": "多项式函数分析，可以通过多次求导，画出高阶导数图像，反推原函数图像（一般不会考察特别复杂的多项式函数）",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页首两句说明后接“分析函数图像三步”：1.特值（间断点） 2.函数性质（下辖单调性、奇偶性、对称性、周期性四项，竖排） 3.渐进（即“渐近”，原图如此写）。",
+          "confidence": "medium"
+        },
+        {
+          "page": 16,
+          "index": "P16-02",
+          "section": "多项式函数分析 > 例",
+          "stem": "例：分析函数 y=x⁴+6x²-4x+2",
+          "formulas": [
+            {
+              "latex": "y=x^4+6x^2-4x+2",
+              "display": true
+            },
+            {
+              "latex": "y'=4x^3+12x-4=4(x^3+3x-1)",
+              "display": true
+            },
+            {
+              "latex": "y''=4(3x^2+1)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 16,
+          "index": "P16-03",
+          "section": "多项式函数分析 > 例 > 特值与函数性质",
+          "stem": "二阶导的特值与偶函数性质",
+          "formulas": [
+            {
+              "latex": "f'(0)=-4",
+              "display": true
+            },
+            {
+              "latex": "f''(x)\\text{ 是一元二次的偶函数}",
+              "display": true
+            },
+            {
+              "latex": "f''(x)>0,\\quad f'(x)\\uparrow",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "原图 f'(0) 后写作 4，按前式 f'(0)=-4 判为负值；右侧“特值/函数性质”为页边标注。",
+          "confidence": "medium"
+        },
+        {
+          "page": 16,
+          "index": "P16-04",
+          "section": "多项式函数分析 > 例 > 一阶导分析",
+          "stem": "f'(x) 的对称性与零点定位",
+          "formulas": [
+            {
+              "latex": "f'(x)\\text{ 关于 }(0,-4)\\text{ 中心对称}",
+              "display": true
+            },
+            {
+              "latex": "f'(x)\\text{ 单调递增}",
+              "display": true
+            },
+            {
+              "latex": "f'(x_0)=0",
+              "display": true
+            },
+            {
+              "latex": "x_0^3+3x_0-1=0",
+              "display": true
+            },
+            {
+              "latex": "f'(1)f'(0)<0,\\quad x_0\\in(0,1)",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "零点存在性一行手写作 f'(□)f'(0)<0，括号内数字与 1 形近，按 x₀∈(0,1) 判为 f'(1)。",
+          "confidence": "medium"
+        },
+        {
+          "page": 16,
+          "index": "P16-05",
+          "section": "多项式函数分析 > 例 > 符号表",
+          "stem": "f'(x) 与 f(x) 的符号表",
+          "formulas": [
+            {
+              "latex": "\\begin{array}{c|ccc} x & (-\\infty,x_0) & x_0 & (x_0,+\\infty)\\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\downarrow & \\text{极小值} & \\uparrow \\end{array}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "表格用手写方框圈出，三行三列。",
+          "confidence": "medium"
+        },
+        {
+          "page": 16,
+          "index": "P16-06",
+          "section": "多项式函数分析 > 例 > 极值下界",
+          "stem": "f(x₀) 的配凑求值",
+          "formulas": [
+            {
+              "latex": "f(0)=2",
+              "display": true
+            },
+            {
+              "latex": "f(x_0)=x_0^4+6x_0^2-4x_0+2",
+              "display": true
+            },
+            {
+              "latex": "=x_0(x_0^3+3x_0-1)+5x_0^2-3x_0+2",
+              "display": true
+            },
+            {
+              "latex": "=5x_0^2-3x_0+2",
+              "display": true
+            },
+            {
+              "latex": "=5\\left(x_0^2-\\dfrac{3}{5}x_0+\\dfrac{9}{100}\\right)-\\dfrac{9}{25}+2",
+              "display": true
+            },
+            {
+              "latex": "=5\\left(x_0-\\dfrac{3}{10}\\right)^2+\\dfrac{41}{25}\\geq 0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第二行与 x⁴+6x²-4x+2 的余项不一致（按式展开应得 3x₀²-3x₀+2），原图为 5x₀²，照录未改。",
+          "confidence": "medium"
+        },
+        {
+          "page": 16,
+          "index": "P16-07",
+          "section": "多项式函数分析 > 页底残留",
+          "stem": "页底被裁切的新例开头",
+          "formulas": [
+            {
+              "latex": "\\text{例}\\quad 2x^5-3x\\cdots",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面最底端只露出半个公式，被页边裁切，右端不可见，标题可辨为“例 2x⁵-3x…”。",
+          "confidence": "low"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 17,
+      "type": "content",
+      "header": "二元一次方程（代入法 / 高斯消元 / 超纲方法定义运算）",
+      "title": "二元一次方程（代入法 / 高斯消元 / 超纲方法定义运算）",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 17,
+          "index": "P17-01",
+          "section": "二元一次方程",
+          "stem": "二元一次方程组及其未知数与方程个数",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}a_{11}x+a_{12}y=b_1\\quad ①\\\\ a_{21}x+a_{22}y=b_2\\quad ②\\end{cases}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "组后右侧竖排两组词：上“2 个未知数、2 个方程”，下“自由度、限制”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-02",
+          "section": "二元一次方程 > 总原则",
+          "stem": "解方程的方向，永远是消元降次",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "居中印刷体一行，纯文字。",
+          "confidence": "high"
+        },
+        {
+          "page": 17,
+          "index": "P17-03",
+          "section": "二元一次方程 > 1.代入法",
+          "stem": "代入法第一步：由方程①解出 x",
+          "formulas": [
+            {
+              "latex": "1.\\text{代入法}\\quad a_{11}\\neq 0",
+              "display": true
+            },
+            {
+              "latex": "\\text{由方程①}\\quad x=\\dfrac{b_1-a_{12}y}{a_{11}}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-04",
+          "section": "二元一次方程 > 1.代入法",
+          "stem": "代入方程②得到一元一次方程",
+          "formulas": [
+            {
+              "latex": "\\text{代入方程②}\\quad \\dfrac{a_{21}}{a_{11}}(b_1-a_{12}y)+a_{22}y=b_2",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-05",
+          "section": "二元一次方程 > 1.代入法",
+          "stem": "解一元一次方程得 y",
+          "formulas": [
+            {
+              "latex": "y=\\dfrac{a_{11}b_2-a_{21}b_1}{a_{11}a_{22}-a_{12}a_{21}}",
+              "display": true
+            },
+            {
+              "latex": "\\text{（假设 }a_{11}a_{22}-a_{12}a_{21}\\neq 0\\text{）}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "假设条件写在公式右侧括号内。",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-06",
+          "section": "二元一次方程 > 1.代入法",
+          "stem": "代回方程①②得 x",
+          "formulas": [
+            {
+              "latex": "\\text{代回方程①②}\\quad x=\\dfrac{a_{22}b_1-a_{12}b_2}{a_{11}a_{22}-a_{12}a_{21}}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-07",
+          "section": "二元一次方程 > 2.高斯消元",
+          "stem": "a₁₁②-a₂₁① 消元",
+          "formulas": [
+            {
+              "latex": "a_{11}②-a_{21}①=a_{11}a_{21}x+a_{11}a_{22}y-a_{12}a_{21}x-a_{22}a_{21}y=a_{11}b_2-a_{21}b_1",
+              "display": true
+            },
+            {
+              "latex": "(a_{11}a_{22}-a_{12}a_{21})y=a_{11}b_2-a_{21}b_1",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "首行各乘积项按原图连写，未按 x、y 归并；第二行为消元后的结果式。",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-08",
+          "section": "二元一次方程 > 2.高斯消元",
+          "stem": "系数行列式不为零：唯一解",
+          "formulas": [
+            {
+              "latex": "a_{11}a_{22}-a_{12}a_{21}\\neq 0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{cases}x=\\dfrac{a_{22}b_1-a_{12}b_2}{a_{11}a_{22}-a_{12}a_{21}}\\\\[6pt] y=\\dfrac{a_{11}b_2-a_{21}b_1}{a_{11}a_{22}-a_{12}a_{21}}\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "x,y\\text{唯一解}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-09",
+          "section": "二元一次方程 > 2.高斯消元",
+          "stem": "系数行列式为零：无穷多解或无解",
+          "formulas": [
+            {
+              "latex": "a_{11}a_{22}-a_{12}a_{21}=0",
+              "display": true
+            },
+            {
+              "latex": "a_{11}b_2-a_{12}b_1=0\\ \\Rightarrow\\ x,y\\text{ 有无穷多解}",
+              "display": true
+            },
+            {
+              "latex": "a_{11}b_2-a_{12}b_1\\neq 0\\ \\Rightarrow\\ x,y\\text{ 无解}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "第二支右侧原写“x,y□R 无穷多解”，□ 处笔画被笔迹叠压，按语义记作 x,y∈R。",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-10",
+          "section": "超纲方法定义运算",
+          "stem": "二阶行列式的定义",
+          "formulas": [
+            {
+              "latex": "\\begin{vmatrix}a_{11}&a_{12}\\\\ a_{21}&a_{22}\\end{vmatrix}=a_{11}a_{22}-a_{12}a_{21}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "小标题“超纲方法定义运算”下方即行列式定义。",
+          "confidence": "high"
+        },
+        {
+          "page": 17,
+          "index": "P17-11",
+          "section": "超纲方法定义运算",
+          "stem": "判别式不为零时的行列式解",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}a_{11}x+a_{12}y=b_1\\\\ a_{21}x+a_{22}y=b_2\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{vmatrix}a_{11}&a_{12}\\\\ a_{21}&a_{22}\\end{vmatrix}\\neq 0",
+              "display": true
+            },
+            {
+              "latex": "x=\\dfrac{\\begin{vmatrix}b_1&a_{12}\\\\ b_2&a_{22}\\end{vmatrix}}{\\begin{vmatrix}a_{11}&a_{12}\\\\ a_{21}&a_{22}\\end{vmatrix}},\\quad y=\\dfrac{\\begin{vmatrix}a_{11}&b_1\\\\ a_{21}&b_2\\end{vmatrix}}{\\begin{vmatrix}a_{11}&a_{12}\\\\ a_{21}&a_{22}\\end{vmatrix}}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "",
+          "confidence": "medium"
+        },
+        {
+          "page": 17,
+          "index": "P17-12",
+          "section": "超纲方法定义运算",
+          "stem": "判别式为零时的两支",
+          "formulas": [
+            {
+              "latex": "\\begin{vmatrix}a_{11}&a_{12}\\\\ a_{21}&a_{22}\\end{vmatrix}=0",
+              "display": true
+            },
+            {
+              "latex": "\\begin{vmatrix}a_{11}&b_1\\\\ a_{21}&b_2\\end{vmatrix}=0\\ \\Rightarrow\\ x,y\\text{ 无穷多解}",
+              "display": true
+            },
+            {
+              "latex": "\\begin{vmatrix}a_{11}&b_1\\\\ a_{21}&b_2\\end{vmatrix}\\neq 0\\ \\Rightarrow\\ x,y\\text{ 无解}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页底最后一支紧邻二维码，文字“x,y 无解”后半被遮挡。",
+          "confidence": "medium"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    },
+    {
+      "page": 18,
+      "type": "content",
+      "header": "数形结合：几何图像到代数式的映射 / 二元一次不等式 / 三元一次方程",
+      "title": "数形结合：几何图像到代数式的映射 / 二元一次不等式 / 三元一次方程",
+      "text_blocks": [],
+      "items": [
+        {
+          "page": 18,
+          "index": "P18-01",
+          "section": "数形结合",
+          "stem": "将几何图像用代数式表示，完成几何图像到代数式的映射",
+          "formulas": [
+            {
+              "latex": "\\begin{cases}a_{11}x+a_{12}y=b_1\\\\ a_{21}x+a_{22}y=b_2\\end{cases}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{a_{11}}{a_{21}}\\neq\\dfrac{a_{12}}{a_{22}}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{a_{11}}{a_{21}}=\\dfrac{a_{12}}{a_{22}}=\\dfrac{b_1}{b_2}",
+              "display": true
+            },
+            {
+              "latex": "\\dfrac{a_{11}}{a_{21}}=\\dfrac{a_{12}}{a_{22}}\\neq\\dfrac{b_1}{b_2}",
+              "display": true
+            }
+          ],
+          "answer": "斜率不等：直线不平行，有一个交点；比例全等：直线重合，无穷多个交点；前两项相等而 b 项不等：直线平行，没有交点。",
+          "answer_kind": "答案",
+          "notes": "三组比例式分别配一幅两直线草图。",
+          "confidence": "medium"
+        },
+        {
+          "page": 18,
+          "index": "P18-02",
+          "section": "二元一次不等式",
+          "stem": "二元一次不等式的一般形式",
+          "formulas": [
+            {
+              "latex": "Ax+By+C\\geq 0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "小节标题“二元一次不等式”之下第一行。",
+          "confidence": "high"
+        },
+        {
+          "page": 18,
+          "index": "P18-03",
+          "section": "二元一次不等式 > 数形结合",
+          "stem": "等式对应的边界直线 Ax+By+C=0",
+          "formulas": [
+            {
+              "latex": "Ax+By+C=0",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "上方标“数形结合”；右侧画一条斜线示意图。",
+          "confidence": "high"
+        },
+        {
+          "page": 18,
+          "index": "P18-04",
+          "section": "二元一次不等式 > 数形结合",
+          "stem": "系数符号决定不等式表示的区域",
+          "formulas": [
+            {
+              "latex": "A>0\\text{时}\\quad Ax+By+C\\geq 0\\ \\text{表示右方}",
+              "display": true
+            },
+            {
+              "latex": "A<0\\text{时}\\quad Ax+By+C\\geq 0\\ \\text{表示左方}",
+              "display": true
+            },
+            {
+              "latex": "B>0\\text{时}\\quad Ax+By+C\\geq 0\\ \\text{表示上方}",
+              "display": true
+            },
+            {
+              "latex": "B<0\\text{时}\\quad Ax+By+C\\geq 0\\ \\text{表示下方}",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "四行右侧对齐排列，左列为“A>0 时 / A<0 时 / B>0 时 / B<0 时”。",
+          "confidence": "medium"
+        },
+        {
+          "page": 18,
+          "index": "P18-05",
+          "section": "二元一次不等式 > 数形结合",
+          "stem": "y≥kx+b 与 y≤kx+b 的区域示意图",
+          "formulas": [
+            {
+              "latex": "y\\geq kx+b",
+              "display": true
+            },
+            {
+              "latex": "y=kx+b",
+              "display": true
+            },
+            {
+              "latex": "y\\leq kx+b",
+              "display": true
+            }
+          ],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "左图 y≥kx+b 用斜线阴影标出直线上方区域，并标注边界 y=kx+b；右图为 y≤kx+b 的对应草图。",
+          "confidence": "medium"
+        },
+        {
+          "page": 18,
+          "index": "P18-06",
+          "section": "三元一次方程（超纲内容）",
+          "stem": "三元一次方程（超纲内容）可以通过消元，先变成二元一次方程组，继续消元求解；详细内容见21天自救计划课程第三部分解方程",
+          "formulas": [],
+          "answer": null,
+          "answer_kind": null,
+          "notes": "页面底部两行说明，无公式推导。",
+          "confidence": "high"
+        }
+      ],
+      "page_confidence": "high",
+      "notes": ""
+    }
+  ]
+}
