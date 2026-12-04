@@ -267,9 +267,35 @@ function wrapCanvas(ctx, text, x, y, maxW, lineH, maxLines) {
   }
   if (line && lines.length < maxLines) lines.push(line);
   lines.forEach(function (s, i) {
-    ctx.fillText(s, x, y + i * lineH);
+    const ly = y + i * lineH;
+    const clean = s.replace(/\u0304/g, '');
+    ctx.fillText(clean, x, ly);
+    drawCanvasBars(ctx, s, clean, x, ly);
   });
   return y + lines.length * lineH;
+}
+
+/* 画布没法用 CSS，v̄ / B̄ 的横线按字宽自己补，位置分大小写 */
+function drawCanvasBars(ctx, raw, clean, x, y) {
+  const m = String(ctx.font).match(/(\d+(?:\.\d+)?)px/);
+  const size = m ? parseFloat(m[1]) : 16;
+  let ci = 0;
+  const bars = [];
+  for (let i = 0; i < raw.length; i++) {
+    if (raw.charCodeAt(i) === 0x0304) {
+      if (ci > 0) bars.push(ci - 1);
+    } else {
+      ci++;
+    }
+  }
+  bars.forEach(function (b) {
+    const ch = clean.charAt(b) || '';
+    const left = ctx.measureText(clean.slice(0, b)).width;
+    const w = ctx.measureText(ch).width;
+    const up = /[A-Z]/.test(ch);
+    const barY = y - size * (up ? 0.82 : 0.63);
+    ctx.fillRect(x + left + w * 0.05, barY, w * 0.9, Math.max(1.5, size * 0.08));
+  });
 }
 
 function drawPunch() {

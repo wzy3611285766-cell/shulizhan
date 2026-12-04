@@ -3,7 +3,7 @@
 const BOOKS = [
   { id: 'alg', subj: '数学', name: '代数与方程', short: '代数', icon: 'x', desc: '求根、数列、不等式' },
   { id: 'fn', subj: '数学', name: '函数与导数', short: '函数', icon: 'ƒ', desc: '定义求导、乘积、链式' },
-  { id: 'trig', subj: '数学', name: '三角函数', short: '三角', icon: '△', desc: '和角、正余弦定理' },
+  { id: 'trig', subj: '数学', name: '三角函数', short: '三角', icon: '△', desc: '恒等变换、正余弦定理' },
   { id: 'geo', subj: '数学', name: '解析几何', short: '解几', icon: '⊙', desc: '距离公式、圆锥曲线' },
   { id: 'solid', subj: '数学', name: '立体与向量', short: '立几', icon: '□', desc: '线面角、点到面、体积' },
   { id: 'prob', subj: '数学', name: '概率统计', short: '概率', icon: 'P', desc: '组合、期望方差、贝叶斯' },
@@ -28,6 +28,8 @@ ALL.forEach((it) => {
   it.subj = b ? b.subj : '数学';
   it.phy = it.subj === '物理';
   it.lab = it.b === 'exp';
+  /* 第三层详解单独存，按 id 挂回去 */
+  if (window.DEEP && window.DEEP[it.id]) it.d = window.DEEP[it.id];
   MAP[it.id] = it;
 });
 
@@ -189,6 +191,17 @@ function validateData() {
           need.forEach(function (x) {
             if (!(x >= 0 && x < k)) warns.push('前提必须指向更早的步骤: ' + it.id + ' 第 ' + (k + 1) + ' 步');
           });
+        });
+      }
+    }
+    if (it.d) {
+      if (!Array.isArray(it.d) || it.d.length !== it.a.length) {
+        warns.push('详解与步骤数量不一致: ' + it.id);
+      } else {
+        it.d.forEach(function (seg, k) {
+          if (!seg || !seg.why || !seg.how || !seg.pit) {
+            warns.push('详解三段不全: ' + it.id + ' 第 ' + (k + 1) + ' 步');
+          }
         });
       }
     }

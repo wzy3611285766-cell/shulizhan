@@ -74,6 +74,16 @@ function boot() {
   const chop = $('#btnChop');
   if (chop) chop.onclick = chopCurrent;
 
+  /* 第三层详解：任何地方点「还是不懂？看详解」都从同一个入口开 */
+  document.addEventListener('click', function (e) {
+    const btn = e.target && e.target.closest ? e.target.closest('[data-deep]') : null;
+    if (!btn) return;
+    const it = MAP[btn.getAttribute('data-deep')];
+    if (!it || !deepReady(it)) return;
+    SFX.tap();
+    openSheet(deepHTML(it));
+  });
+
   const body = $('#stBody');
   if (body) {
     body.onclick = onStudyClick;

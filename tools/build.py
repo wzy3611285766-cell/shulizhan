@@ -25,6 +25,7 @@ PARTS = [
     ('03-body.html', None),
     ('04-data-math.js', 'script'),
     ('05-data-physics.js', 'script'),
+    ('07-data-deep.js', 'script'),
     ('06-script-open.txt', None),
     ('js/10-core.js', None),
     ('js/11-books.js', None),

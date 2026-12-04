@@ -60,6 +60,22 @@ TEST_JS = r"""
     L('dup='+dup);
     L('min-steps='+min);
     L('why-mismatch='+badWhy);
+    var deepN=0, deepBad=0, deepChars=0, deepSteps=0, deepShort=0;
+    all.forEach(function(x){
+      if(!x.d || x.d.length!==x.a.length){ deepBad++; return; }
+      deepN++;
+      x.d.forEach(function(sg){
+        if(!sg || !sg.why || !sg.how || !sg.pit){ deepBad++; return; }
+        deepSteps++;
+        var w=(sg.why||'').length, h=(sg.how||'').length, p=(sg.pit||'').length;
+        deepChars += w + h + p;
+        if(w<15||h<12||p<12) deepShort++;
+      });
+    });
+    L('deep='+deepN+'/'+all.length);
+    L('deep-bad='+deepBad);
+    L('deep-short='+deepShort);
+    L('deep-avg='+Math.round(deepChars/(deepSteps||1)));
     L('books='+qa('#bookGrid .book').length);
     L('daily-cards='+qa('#dailyList .dcard').length);
     L('toolstrip='+(q('#dailyTool')?1:0));
@@ -92,6 +108,17 @@ TEST_JS = r"""
     L('rec='+JSON.stringify(window.__SLZ.state().per['m-alg-01']));
     /* 今天刚练过的题不该当天回炉 */
     L('back-same-day='+window.__SLZ.build('due').back);
+    /* 第三层详解：按钮 → 弹层 → 每步三段 */
+    var db=q('#detail .btn-deep');
+    L('deep-btn='+(db?1:0));
+    if(db){
+      db.click();
+      L('deep-open='+(q('#mask').classList.contains('on')?1:0));
+      L('deep-steps='+qa('#sheetBody .deepone').length);
+      L('deep-rows='+qa('#sheetBody .deeprow').length);
+      L('deep-first-open='+(q('#sheetBody .deepone[open]')?1:0));
+      if(q('#sheetX')) q('#sheetX').click();
+    }
     q('#btnNext').click();
     setTimeout(phase3, 320);
   }
@@ -295,6 +322,26 @@ TEST_JS = r"""
 """
 
 
+BAD_WORDS = ['显然', '易得', '同理可得', '不难看出', '众所周知', '化简得', '整理得']
+
+
+def copy_lint():
+    """详解文案检查：只扫三段正文，不扫文件头注释里的示例。"""
+    src = os.path.join(ROOT, 'src', '07-data-deep.js')
+    try:
+        with open(src, 'r', encoding='utf-8') as f:
+            text = f.read()
+    except IOError:
+        return []
+    hits = []
+    for m in re.finditer(r"(?:why|how|pit): '((?:[^'\\]|\\.)*)'", text):
+        s = m.group(1)
+        for w in BAD_WORDS:
+            if w in s:
+                hits.append((w, s[:18]))
+    return hits
+
+
 def find_browser():
     for p in CHROME_CANDIDATES:
         if os.path.exists(p):
@@ -352,9 +399,17 @@ def main():
         if text not in out:
             bad.append(msg)
 
-    need('data=40+32', '题库条数不是 40+32')
+    need('data=54+35', '题库条数不是 54+35')
     need('dup=0', '有重复 id')
     need('why-mismatch=0', '有题目的依据条数与步骤不一致')
+    need('deep=89/89', '详解没有覆盖全部题目')
+    need('deep-bad=0', '有题目的详解条数不对或三段不全')
+    need('deep-btn=1', '正确推导下面没有详解入口')
+    need('deep-open=1', '点「看详解」没有打开弹层')
+    need('deep-steps=6', '详解弹层的步骤数不对')
+    need('deep-rows=18', '详解弹层的三段数量不对')
+    need('deep-first-open=1', '详解弹层第一步没有默认展开')
+    need('deep-short=0', '有详解段短到不成句')
     need('min-steps=3', '有推导少于 3 步')
     need('books=11', '章节卡数量不对')
     need('daily-cards=2', '首页今日推导卡不是 2 张')
@@ -421,6 +476,13 @@ def main():
     need('break-open=1', '点断点排行没有打开重推')
     need('break-title=断点重推', '断点重推的标题不对')
     need('sheet=1', '题库详情没打开')
+
+    mavg = re.search(r'deep-avg=(\d+)', out)
+    if not mavg or int(mavg.group(1)) < 80:
+        bad.append('详解平均每步不足 80 字（现在 %s）' % (mavg.group(1) if mavg else '?'))
+
+    for w, s in copy_lint():
+        bad.append('详解里出现禁用词「%s」：%s…' % (w, s))
 
     mtool = re.search(r'tool-text=(\d+)', out)
     if not mtool or int(mtool.group(1)) < 1:

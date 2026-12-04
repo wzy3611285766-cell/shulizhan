@@ -2171,6 +2171,113 @@ mark{
   line-height:1.5;
   color:var(--ink3);
 }
+
+/* ===== 第三层：详解 ===== */
+.btn-deep{
+  display:block;
+  width:100%;
+  margin-top:10px;
+  padding:9px 12px;
+  border:1px dashed var(--line2);
+  border-radius:12px;
+  background:transparent;
+  color:var(--ink2);
+  font-family:inherit;
+  font-size:12px;
+  text-align:center;
+  cursor:pointer;
+}
+.btn-deep:active{
+  background:var(--brandBg);
+  border-color:var(--brand);
+}
+.deep{
+  margin-top:6px;
+  border-top:1px solid var(--line);
+}
+.deepone{
+  border-bottom:1px solid var(--line);
+}
+.deepone summary{
+  display:flex;
+  gap:9px;
+  padding:11px 2px;
+  cursor:pointer;
+  list-style:none;
+}
+.deepone summary::-webkit-details-marker{
+  display:none;
+}
+.deepone summary i{
+  flex:none;
+  width:18px;
+  height:18px;
+  margin-top:1px;
+  display:grid;
+  place-items:center;
+  border-radius:6px;
+  background:var(--mathBg);
+  color:var(--math);
+  font-family:var(--font-num);
+  font-size:9.5px;
+  font-style:normal;
+  font-weight:800;
+}
+.deepone summary span{
+  flex:1;
+  min-width:0;
+  font-size:12.5px;
+  line-height:1.55;
+  color:var(--ink);
+}
+.deepone[open] summary span{
+  font-weight:700;
+}
+.deepone[open] summary i{
+  background:var(--brand);
+  color:var(--ink);
+}
+.deepbody{
+  padding:0 2px 12px 27px;
+}
+.deeprow{
+  display:flex;
+  gap:8px;
+  margin:7px 0 0;
+  font-size:12px;
+  line-height:1.7;
+  color:var(--ink);
+}
+.deeprow b{
+  flex:none;
+  height:18px;
+  padding:0 6px;
+  border-radius:6px;
+  font-size:10px;
+  font-weight:700;
+  line-height:18px;
+  white-space:nowrap;
+}
+.deeprow.why b{
+  color:var(--math);
+  background:var(--mathBg);
+}
+.deeprow.how b{
+  color:var(--brandDeep);
+  background:#FFF2D6;
+}
+.deeprow.pit b{
+  color:var(--red);
+  background:var(--redBg);
+}
+.deeprow span{
+  flex:1;
+  min-width:0;
+  word-break:break-word;
+}
+[data-theme="dark"] .deeprow.how b{
+  background:#3A2E1E;
+}
 .sheet .ansbox .deriv li{
   padding:8px 0;
   border-top:1px dashed var(--line);

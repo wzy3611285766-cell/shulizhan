@@ -451,7 +451,37 @@ function derivHTML(it) {
       '<span class="dnum">' + (i + 1) + '</span>' +
       '<span class="dmain"><span class="dstep">' + u + fmtMath(s) + '</span>' + why + '</span>' +
     '</li>';
-  }).join('') + '</ol>';
+  }).join('') + '</ol>' + deepBtn(it);
+}
+
+/* ---------- 第三层：详解（每步三段） ---------- */
+function deepReady(it) {
+  return !!(it && it.d && it.d.length && it.d.length === it.a.length);
+}
+
+function deepRowHTML(label, text, cls) {
+  return '<p class="deeprow ' + cls + '"><b>' + label + '</b><span>' + fmtMath(text || '') + '</span></p>';
+}
+
+function deepHTML(it) {
+  if (!deepReady(it)) return '';
+  return '<h3>详解 · ' + esc(it.t) + '</h3>' +
+    '<p class="sheet-sub">每步三段：为什么想到 / 怎么变过去 / 卡在哪。点一行展开。</p>' +
+    '<div class="deep">' + it.d.map(function (seg, i) {
+      return '<details class="deepone"' + (i === 0 ? ' open' : '') + '>' +
+        '<summary><i>' + (i + 1) + '</i><span>' + fmtMath(it.a[i]) + '</span></summary>' +
+        '<div class="deepbody">' +
+          deepRowHTML('为什么', seg.why, 'why') +
+          deepRowHTML('怎么变', seg.how, 'how') +
+          deepRowHTML('坑在哪', seg.pit, 'pit') +
+        '</div>' +
+      '</details>';
+    }).join('') + '</div>';
+}
+
+function deepBtn(it) {
+  if (!deepReady(it)) return '';
+  return '<button type="button" class="btn-deep" data-deep="' + esc(it.id) + '">还是不懂？看详解 ›</button>';
 }
 
 /* 综合串联题才有：每个工具在这道题里具体负责什么 */
