@@ -309,6 +309,18 @@ TEST_JS = r"""
           L('due-tag='+(T(q('#stBody .qmeta')).indexOf('昨日复习')>=0?1:0));
           q('#btnClose').click();
 
+          /* 最近常错：近期有错误记忆的题应亮「最近常错」，干净题不亮 */
+          var hotId='m-alg-01', cleanId='m-tri-04';
+          var st2=window.__SLZ.state();
+          st2.per[hotId]={b:2,n:now-5,r:1,w:3,e:2,ed:now};
+          st2.per[cleanId]={b:2,n:now-5,r:3,w:0,e:0,ed:now-20};
+          window.__SLZ.start(window.__SLZ.build('one',hotId),'one',hotId);
+          L('hot-tag='+(T(q('#stBody .qmeta')).indexOf('最近常错')>=0?1:0));
+          q('#btnClose').click();
+          window.__SLZ.start(window.__SLZ.build('one',cleanId),'one',cleanId);
+          L('clean-tag='+(T(q('#stBody .qmeta')).indexOf('最近常错')>=0?1:0));
+          q('#btnClose').click();
+
           L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
           L('theme='+document.documentElement.getAttribute('data-theme'));
           report();
@@ -519,6 +531,8 @@ def main():
     need('due-in-today=1', '到期的旧题没有进入今日队列')
     need('due-open=1', '点继续复习没有打开')
     need('due-tag=1', '昨日新学的题没有昨日复习标记')
+    need('hot-tag=1', '有近期错误记忆的题没有亮「最近常错」')
+    need('clean-tag=0', '干净题误亮了「最近常错」')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:

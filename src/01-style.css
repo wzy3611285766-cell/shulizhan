@@ -2803,3 +2803,8 @@ button.break-row:active{
   background:rgba(255,197,61,.22);
   border:1px solid rgba(232,135,14,.26);
 }
+.qtag.hot{
+  color:var(--red);
+  background:var(--redBg);
+  border:1px solid rgba(214,73,73,.26);
+}

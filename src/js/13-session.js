@@ -100,6 +100,11 @@ function renderStudy() {
     : (!isRetry && p.b > 0
       ? '<span class="qtag review">' + (p.f === todayIdx() - 1 ? '昨日复习' : '复习') + '</span>'
       : '');
+  /* 最近常错：errNow 是会衰减的错误强度，>=1 说明近期真错过；
+     把驱动回炉排序的暗信号亮出来，让用户看到这题为什么被顶到前面 */
+  const hotTag = (!isRetry && errNow(p) >= 1)
+    ? '<span class="qtag hot">最近常错</span>'
+    : '';
 
   $('#stBody').innerHTML =
     '<section class="qcard-main">' +
@@ -108,6 +113,7 @@ function renderStudy() {
         (it.lab ? '<span class="qtag lab">实验</span>' : '') +
         (isRetry ? '<span class="qtag retry">重考</span>' : '') +
         revTag +
+        hotTag +
         '<span class="qidx">' + esc(it.t) + '</span>' +
       '</div>' +
       '<div class="prompt">' + fmtMath(it.q) + '</div>' +
