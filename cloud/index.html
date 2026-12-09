@@ -8808,7 +8808,12 @@ function refreshHome() {
   const doneN = dailyDone();
   const revDoneN = S.stat.revByDay[t] || 0;
   /* 今天可以回炉的基础点（学过、今天没碰、还没到期） */
-  const backN = refreshIds(backSlots()).length;
+  const backIds = refreshIds(backSlots());
+  const backN = backIds.length;
+  /* 与练习题卡同阈值：让首页汇总也能看出这批复习里有几道最近常错 */
+  const hotN = dueIds('').concat(backIds).filter(function (id) {
+    return errNow(rec(id)) >= 1;
+  }).length;
   const unseenN = ov.total - ov.learned;
 
   const todayNum = $('#todayNum');
@@ -8866,9 +8871,10 @@ function refreshHome() {
 
   const dueText = $('#qDueNum');
   if (dueText) {
-    dueText.textContent = ov.due
+    dueText.textContent = (ov.due
       ? ov.due + ' 道到期' + (backN ? ' · ' + backN + ' 道回炉' : '') + ' · 今日先推 ' + Math.min(ov.due, S.set.review)
-      : (backN ? '今天没有到期 · ' + backN + ' 道回炉' : '今天没有到期的推导');
+      : (backN ? '今天没有到期 · ' + backN + ' 道回炉' : '今天没有到期的推导'))
+      + (hotN ? ' · 最近常错 ' + hotN + ' 道' : '');
   }
   const wrongs = wrongIds().length;
   const wrongText = $('#qWrongNum');

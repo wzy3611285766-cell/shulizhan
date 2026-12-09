@@ -297,6 +297,7 @@ TEST_JS = r"""
           var dueId=cand.filter(function(x){ return x!==st.daily.math && x!==st.daily.phy; })[0];
           st.per[dueId]={b:1,n:now,r:1,w:0,f:now-1};
           document.querySelector('[data-tab="home"]').click();
+          L('home-hot-clean='+(T(q('#qDueNum')).indexOf('最近常错')<0?1:0));
           L('due-hero='+T(q('#revToday')));
           L('due-done='+T(q('#revDone')));
           L('due-btn='+T(q('#btnToday')));
@@ -320,6 +321,8 @@ TEST_JS = r"""
           window.__SLZ.start(window.__SLZ.build('one',cleanId),'one',cleanId);
           L('clean-tag='+(T(q('#stBody .qmeta')).indexOf('最近常错')>=0?1:0));
           q('#btnClose').click();
+          document.querySelector('[data-tab="home"]').click();
+          L('home-hot='+(T(q('#qDueNum')).indexOf('最近常错 1 道')>=0?1:0));
 
           L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
           L('theme='+document.documentElement.getAttribute('data-theme'));
@@ -533,6 +536,8 @@ def main():
     need('due-tag=1', '昨日新学的题没有昨日复习标记')
     need('hot-tag=1', '有近期错误记忆的题没有亮「最近常错」')
     need('clean-tag=0', '干净题误亮了「最近常错」')
+    need('home-hot-clean=1', '没有常错题时首页误显示常错数量')
+    need('home-hot=1', '首页复习汇总没有显示最近常错数量')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
