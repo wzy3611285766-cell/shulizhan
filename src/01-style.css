@@ -480,6 +480,8 @@ input{
   font-size:10.5px;
   color:var(--ink3);
   line-height:1.35;
+  /* 360px 窄屏下汇总长文案曾把「道」挤成孤字，pretty 让浏览器避免末行孤字 */
+  text-wrap:pretty;
 }
 
 /* ===== 题库 ===== */

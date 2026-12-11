@@ -324,6 +324,38 @@ TEST_JS = r"""
           document.querySelector('[data-tab="home"]').click();
           L('home-hot='+(T(q('#qDueNum')).indexOf('最近常错 1 道')>=0?1:0));
 
+          /* 窄屏 360：长汇总文案不能把「道」挤成孤字（text-wrap:pretty 回归） */
+          var extra=window.DATA_MATH.filter(function(x){
+            return x.id!==st2.daily.math && x.id!==st2.daily.phy;
+          }).slice(0,4);
+          extra.forEach(function(x){
+            st2.per[x.id]={b:2,n:now,r:1,w:0,f:now-1,e:3,ed:now};
+          });
+          document.querySelector('[data-tab="home"]').click();
+          var appEl=q('#app');
+          var ow=appEl.style.width, om=appEl.style.maxWidth, og=appEl.style.margin;
+          appEl.style.width='360px'; appEl.style.maxWidth='360px'; appEl.style.margin='0';
+          var nEl=q('#qDueNum');
+          void appEl.offsetWidth;
+          var lts=[], cur='', ltop=null, tn=nEl.firstChild;
+          if(tn && tn.nodeType===3){
+            var ss=tn.textContent;
+            for(var ci=0;ci<ss.length;ci++){
+              var rr=document.createRange();
+              rr.setStart(tn,ci); rr.setEnd(tn,ci+1);
+              var rct=rr.getBoundingClientRect();
+              if(ltop===null) ltop=rct.top;
+              if(Math.abs(rct.top-ltop)>1){ lts.push(cur); cur=''; ltop=rct.top; }
+              cur+=ss[ci];
+            }
+            if(cur) lts.push(cur);
+          }
+          L('narrow-lines='+lts.length);
+          L('narrow-orphan='+lts.filter(function(s){ return s.trim().length===1; }).length);
+          L('narrow-clip='+(nEl.scrollWidth>nEl.clientWidth+1?1:0));
+          L('narrow-overflow='+(appEl.scrollWidth>appEl.clientWidth+1?1:0));
+          appEl.style.width=ow; appEl.style.maxWidth=om; appEl.style.margin=og;
+
           L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
           L('theme='+document.documentElement.getAttribute('data-theme'));
           report();
@@ -538,6 +570,9 @@ def main():
     need('clean-tag=0', '干净题误亮了「最近常错」')
     need('home-hot-clean=1', '没有常错题时首页误显示常错数量')
     need('home-hot=1', '首页复习汇总没有显示最近常错数量')
+    need('narrow-orphan=0', '窄屏 360 汇总文案出现单字孤行')
+    need('narrow-clip=0', '窄屏 360 汇总文案被裁切')
+    need('narrow-overflow=0', '窄屏 360 首页出现横向溢出')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
