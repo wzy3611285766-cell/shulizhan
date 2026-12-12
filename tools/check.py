@@ -356,9 +356,40 @@ TEST_JS = r"""
           L('narrow-overflow='+(appEl.scrollWidth>appEl.clientWidth+1?1:0));
           appEl.style.width=ow; appEl.style.maxWidth=om; appEl.style.margin=og;
 
-          L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
-          L('theme='+document.documentElement.getAttribute('data-theme'));
-          report();
+          /* 暗色主题对比度回归：关键文本在暗色下不得低于 WCAG AA 4.5 */
+          (function darkContrast(){
+            document.documentElement.setAttribute('data-theme','dark');
+            void document.documentElement.offsetWidth;
+            function _rgba(c){c=(c||'').trim();if(!c)return null;if(c==='transparent'||c.indexOf('rgba(0, 0, 0, 0)')===0||c.indexOf('rgba(0,0,0,0)')===0)return [0,0,0,0];if(c.charAt(0)==='#'){var h=c.slice(1);if(h.length===3)h=h.split('').map(function(x){return x+x}).join('');return [parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16),1];}var m=c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?\)/);return m?[+m[1],+m[2],+m[3],m[4]===undefined?1:+m[4]]:null;}
+            function _over(fg,bg){var a=fg[3];return[Math.round(fg[0]*a+bg[0]*(1-a)),Math.round(fg[1]*a+bg[1]*(1-a)),Math.round(fg[2]*a+bg[2]*(1-a)),1];}
+            function _effBg(el){var chain=[];var n=el;while(n){chain.unshift(n);n=n.parentElement;}var cur=[0,0,0,0];for(var i=0;i<chain.length;i++){var b=_rgba(getComputedStyle(chain[i]).backgroundColor);if(b)cur=_over(b,cur);}return cur;}
+            function _lk(r){r/=255;return r<=0.03928?r/12.92:Math.pow((r+0.055)/1.055,2.4);}
+            function _ct(a,b){var L1=0.2126*_lk(a[0])+0.7152*_lk(a[1])+0.0722*_lk(a[2]),L2=0.2126*_lk(b[0])+0.7152*_lk(b[1])+0.0722*_lk(b[2]);return (Math.max(L1,L2)+0.05)/(Math.min(L1,L2)+0.05);}
+            var dkSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label'];
+            window.__SLZ.start(window.__SLZ.build('one','m-alg-01'),'one','m-alg-01');
+            setTimeout(function(){
+              var _db=q('.deep-btn'); if(_db) _db.click();
+              setTimeout(function(){
+                var dkMin=99,dkCnt=0,dkBad=[];
+                document.querySelectorAll(dkSels.join(',')).forEach(function(el){
+                  var t=(el.textContent||'').replace(/\s+/g,' ').trim(); if(!t) return;
+                  var bgs=getComputedStyle(el).backgroundColor; if(bgs.indexOf('gradient')>=0) return;
+                  var fgRaw=_rgba(getComputedStyle(el).color),bg=_effBg(el); if(!fgRaw||!bg) return;
+                  var fg=fgRaw[3]<1?_over(fgRaw,bg):fgRaw;
+                  var cr=_ct(fg,bg); dkCnt++; if(cr<dkMin) dkMin=cr;
+                  if(cr<4.5) dkBad.push(el.tagName+'.'+(el.className||'').toString().split(' ')[0]);
+                });
+                L('dk-contrast-min='+dkMin.toFixed(2));
+                L('dk-contrast-count='+dkCnt);
+                L('dk-contrast-bad='+dkBad.length);
+                if(q('#btnClose')) q('#btnClose').click();
+                document.documentElement.setAttribute('data-theme','light');
+                L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
+                L('theme='+document.documentElement.getAttribute('data-theme'));
+                report();
+              },260);
+            },260);
+          })();
         }, 220);
       }, 260);
     }, 320);
@@ -573,6 +604,13 @@ def main():
     need('narrow-orphan=0', '窄屏 360 汇总文案出现单字孤行')
     need('narrow-clip=0', '窄屏 360 汇总文案被裁切')
     need('narrow-overflow=0', '窄屏 360 首页出现横向溢出')
+    need('dk-contrast-bad=0', '暗色主题下存在对比度低于 4.5 的文本')
+    mdkc = re.search(r'dk-contrast-count=(\d+)', out)
+    if not mdkc or int(mdkc.group(1)) < 20:
+        bad.append('暗色对比度扫描没有取到足够的文本样本（现在 %s）' % (mdkc.group(1) if mdkc else '?'))
+    mdk = re.search(r'dk-contrast-min=([\d.]+)', out)
+    if not mdk or float(mdk.group(1)) < 4.5:
+        bad.append('暗色主题最低对比度不足 4.5（现在 %s）' % (mdk.group(1) if mdk else '?'))
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:

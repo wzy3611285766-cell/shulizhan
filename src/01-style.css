@@ -37,7 +37,8 @@
   --card:#241E19;
   --ink:#F5EDE0;
   --ink2:#B3A08C;
-  --ink3:#97836E;
+  /* 暗色下次级文字对比度从约 4.54 提到 ~5.6，给 AA 留出余量，避免小字发虚 */
+  --ink3:#A99780;
   --red:#FF6B57;
   --redBg:#3A221E;
   --green:#3FC47C;
@@ -1802,7 +1803,8 @@ mark{
   color:inherit;
 }
 [data-theme="dark"] mark{
-  background:rgba(255,197,61,.28);
+  background:rgba(255,197,61,.34);
+  color:var(--ink);
 }
 .sug{
   display:flex;
