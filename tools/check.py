@@ -379,11 +379,20 @@ TEST_JS = r"""
                   var cr=_ct(fg,bg); dkCnt++; if(cr<dkMin) dkMin=cr;
                   if(cr<4.5) dkBad.push(el.tagName+'.'+(el.className||'').toString().split(' ')[0]);
                 });
+                /* 暗色激活底栏对比度（主导航激活态必须可读） */
+                var _dkTab=q('.tab.on'),_dkCr=0;
+                if(_dkTab){var _df=_rgba(getComputedStyle(_dkTab).color),_dbg=_effBg(_dkTab);if(_df&&_dbg){var _dfg=_df[3]<1?_over(_df,_dbg):_df;_dkCr=_ct(_dfg,_dbg);}}
+                L('dk-tab-on='+_dkCr.toFixed(2));
                 L('dk-contrast-min='+dkMin.toFixed(2));
                 L('dk-contrast-count='+dkCnt);
                 L('dk-contrast-bad='+dkBad.length);
                 if(q('#btnClose')) q('#btnClose').click();
                 document.documentElement.setAttribute('data-theme','light');
+                void document.documentElement.offsetWidth;
+                /* 亮色激活底栏回归：主导航激活态必须可读（WCAG AA ≥4.5） */
+                var _ltTab=q('.tab.on'),_ltCr=0;
+                if(_ltTab){var _fgRaw=_rgba(getComputedStyle(_ltTab).color),_bg=_effBg(_ltTab);if(_fgRaw&&_bg){var _fg=_fgRaw[3]<1?_over(_fgRaw,_bg):_fgRaw;_ltCr=_ct(_fg,_bg);}}
+                L('lt-tab-on='+_ltCr.toFixed(2));
                 L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
                 L('theme='+document.documentElement.getAttribute('data-theme'));
                 report();
@@ -611,6 +620,12 @@ def main():
     mdk = re.search(r'dk-contrast-min=([\d.]+)', out)
     if not mdk or float(mdk.group(1)) < 4.5:
         bad.append('暗色主题最低对比度不足 4.5（现在 %s）' % (mdk.group(1) if mdk else '?'))
+    mdkt = re.search(r'dk-tab-on=([\d.]+)', out)
+    if not mdkt or float(mdkt.group(1)) < 4.5:
+        bad.append('暗色激活底栏对比度不足 4.5（现在 %s）' % (mdkt.group(1) if mdkt else '?'))
+    mlt = re.search(r'lt-tab-on=([\d.]+)', out)
+    if not mlt or float(mlt.group(1)) < 4.5:
+        bad.append('亮色激活底栏对比度不足 4.5（现在 %s）' % (mlt.group(1) if mlt else '?'))
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:

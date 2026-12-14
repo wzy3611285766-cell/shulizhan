@@ -1748,7 +1748,8 @@ input{
   height:21px;
 }
 .tab.on{
-  color:var(--brandDeep);
+  /* 亮色激活底栏：--brandDeep(#E8870E) 在白底上仅约 2.5:1，深一档到 #9F5809 提到 ~5.3:1；主导航激活态必须可读 */
+  color:#9F5809;
 }
 [data-theme="dark"] .tab.on{
   color:var(--brand);
