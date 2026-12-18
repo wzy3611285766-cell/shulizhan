@@ -356,43 +356,56 @@ TEST_JS = r"""
           L('narrow-overflow='+(appEl.scrollWidth>appEl.clientWidth+1?1:0));
           appEl.style.width=ow; appEl.style.maxWidth=om; appEl.style.margin=og;
 
-          /* 暗色主题对比度回归：关键文本在暗色下不得低于 WCAG AA 4.5 */
-          (function darkContrast(){
-            document.documentElement.setAttribute('data-theme','dark');
-            void document.documentElement.offsetWidth;
+          /* 亮/暗主题对比度回归：关键文本不得低于 WCAG AA 4.5 */
+          (function themeContrast(){
             function _rgba(c){c=(c||'').trim();if(!c)return null;if(c==='transparent'||c.indexOf('rgba(0, 0, 0, 0)')===0||c.indexOf('rgba(0,0,0,0)')===0)return [0,0,0,0];if(c.charAt(0)==='#'){var h=c.slice(1);if(h.length===3)h=h.split('').map(function(x){return x+x}).join('');return [parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16),1];}var m=c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?\)/);return m?[+m[1],+m[2],+m[3],m[4]===undefined?1:+m[4]]:null;}
             function _over(fg,bg){var a=fg[3];return[Math.round(fg[0]*a+bg[0]*(1-a)),Math.round(fg[1]*a+bg[1]*(1-a)),Math.round(fg[2]*a+bg[2]*(1-a)),1];}
             function _effBg(el){var chain=[];var n=el;while(n){chain.unshift(n);n=n.parentElement;}var cur=[0,0,0,0];for(var i=0;i<chain.length;i++){var b=_rgba(getComputedStyle(chain[i]).backgroundColor);if(b)cur=_over(b,cur);}return cur;}
             function _lk(r){r/=255;return r<=0.03928?r/12.92:Math.pow((r+0.055)/1.055,2.4);}
             function _ct(a,b){var L1=0.2126*_lk(a[0])+0.7152*_lk(a[1])+0.0722*_lk(a[2]),L2=0.2126*_lk(b[0])+0.7152*_lk(b[1])+0.0722*_lk(b[2]);return (Math.max(L1,L2)+0.05)/(Math.min(L1,L2)+0.05);}
-            var dkSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label'];
+            var ctSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label'];
+            function _scan(){
+              var min=99,cnt=0,bad=[];
+              document.querySelectorAll(ctSels.join(',')).forEach(function(el){
+                var t=(el.textContent||'').replace(/\s+/g,' ').trim(); if(!t) return;
+                var bgs=getComputedStyle(el).backgroundColor; if(bgs.indexOf('gradient')>=0) return;
+                var fgRaw=_rgba(getComputedStyle(el).color),bg=_effBg(el); if(!fgRaw||!bg) return;
+                var fg=fgRaw[3]<1?_over(fgRaw,bg):fgRaw;
+                var cr=_ct(fg,bg); cnt++; if(cr<min) min=cr;
+                if(cr<4.5) bad.push(el.tagName.toLowerCase()+'.'+(el.className||'').toString().trim().replace(/\s+/g,'.')+'|'+getComputedStyle(el).color+'|rgb('+bg[0]+','+bg[1]+','+bg[2]+')');
+              });
+              return {min:min,cnt:cnt,bad:bad};
+            }
+            function _tabOnCr(){
+              var el=q('.tab.on'); if(!el) return 0;
+              var fgRaw=_rgba(getComputedStyle(el).color),bg=_effBg(el); if(!fgRaw||!bg) return 0;
+              var fg=fgRaw[3]<1?_over(fgRaw,bg):fgRaw;
+              return _ct(fg,bg);
+            }
             window.__SLZ.start(window.__SLZ.build('one','m-alg-01'),'one','m-alg-01');
             setTimeout(function(){
               var _db=q('.deep-btn'); if(_db) _db.click();
               setTimeout(function(){
-                var dkMin=99,dkCnt=0,dkBad=[];
-                document.querySelectorAll(dkSels.join(',')).forEach(function(el){
-                  var t=(el.textContent||'').replace(/\s+/g,' ').trim(); if(!t) return;
-                  var bgs=getComputedStyle(el).backgroundColor; if(bgs.indexOf('gradient')>=0) return;
-                  var fgRaw=_rgba(getComputedStyle(el).color),bg=_effBg(el); if(!fgRaw||!bg) return;
-                  var fg=fgRaw[3]<1?_over(fgRaw,bg):fgRaw;
-                  var cr=_ct(fg,bg); dkCnt++; if(cr<dkMin) dkMin=cr;
-                  if(cr<4.5) dkBad.push(el.tagName+'.'+(el.className||'').toString().split(' ')[0]);
-                });
+                /* 先量亮色（默认主题），再切暗色，选择器与算法完全一致 */
+                var lt=_scan();
+                L('lt-tab-on='+_tabOnCr().toFixed(2));
+                L('lt-contrast-min='+lt.min.toFixed(2));
+                L('lt-contrast-count='+lt.cnt);
+                L('lt-contrast-bad='+lt.bad.length);
+                if(lt.bad.length) L('lt-contrast-bad-el='+lt.bad.join('; '));
+                document.documentElement.setAttribute('data-theme','dark');
+                void document.documentElement.offsetWidth;
+                /* 暗色主题对比度回归：关键文本在暗色下不得低于 WCAG AA 4.5 */
+                var dk=_scan();
                 /* 暗色激活底栏对比度（主导航激活态必须可读） */
-                var _dkTab=q('.tab.on'),_dkCr=0;
-                if(_dkTab){var _df=_rgba(getComputedStyle(_dkTab).color),_dbg=_effBg(_dkTab);if(_df&&_dbg){var _dfg=_df[3]<1?_over(_df,_dbg):_df;_dkCr=_ct(_dfg,_dbg);}}
-                L('dk-tab-on='+_dkCr.toFixed(2));
-                L('dk-contrast-min='+dkMin.toFixed(2));
-                L('dk-contrast-count='+dkCnt);
-                L('dk-contrast-bad='+dkBad.length);
+                L('dk-tab-on='+_tabOnCr().toFixed(2));
+                L('dk-contrast-min='+dk.min.toFixed(2));
+                L('dk-contrast-count='+dk.cnt);
+                L('dk-contrast-bad='+dk.bad.length);
+                if(dk.bad.length) L('dk-contrast-bad-el='+dk.bad.slice(0,12).join(','));
                 if(q('#btnClose')) q('#btnClose').click();
                 document.documentElement.setAttribute('data-theme','light');
                 void document.documentElement.offsetWidth;
-                /* 亮色激活底栏回归：主导航激活态必须可读（WCAG AA ≥4.5） */
-                var _ltTab=q('.tab.on'),_ltCr=0;
-                if(_ltTab){var _fgRaw=_rgba(getComputedStyle(_ltTab).color),_bg=_effBg(_ltTab);if(_fgRaw&&_bg){var _fg=_fgRaw[3]<1?_over(_fgRaw,_bg):_fgRaw;_ltCr=_ct(_fg,_bg);}}
-                L('lt-tab-on='+_ltCr.toFixed(2));
                 L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
                 L('theme='+document.documentElement.getAttribute('data-theme'));
                 report();
@@ -626,6 +639,13 @@ def main():
     mlt = re.search(r'lt-tab-on=([\d.]+)', out)
     if not mlt or float(mlt.group(1)) < 4.5:
         bad.append('亮色激活底栏对比度不足 4.5（现在 %s）' % (mlt.group(1) if mlt else '?'))
+    need('lt-contrast-bad=0', '亮色主题下存在对比度低于 4.5 的文本')
+    mltc = re.search(r'lt-contrast-count=(\d+)', out)
+    if not mltc or int(mltc.group(1)) < 20:
+        bad.append('亮色对比度扫描没有取到足够的文本样本（现在 %s）' % (mltc.group(1) if mltc else '?'))
+    mltmin = re.search(r'lt-contrast-min=([\d.]+)', out)
+    if not mltmin or float(mltmin.group(1)) < 4.5:
+        bad.append('亮色主题最低对比度不足 4.5（现在 %s）' % (mltmin.group(1) if mltmin else '?'))
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
