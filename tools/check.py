@@ -436,9 +436,41 @@ TEST_JS = r"""
                       L('dk-tag-retry='+_crOf('#stBody .qtag.retry').toFixed(2));
                       document.documentElement.setAttribute('data-theme','light');
                       void document.documentElement.offsetWidth;
-                      L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
-                      L('theme='+document.documentElement.getAttribute('data-theme'));
-                      report();
+                      /* 琥珀色小字回归：首页链接 / 提示框依据标题 / 我的设置值 */
+                      if(q('#btnClose')) q('#btnClose').click();
+                      L('linkbtn-text='+T(q('#btnFramework')));
+                      L('lt-linkbtn='+_crOf('#btnFramework').toFixed(2));
+                      document.documentElement.setAttribute('data-theme','dark');
+                      void document.documentElement.offsetWidth;
+                      L('dk-linkbtn='+_crOf('#btnFramework').toFixed(2));
+                      document.documentElement.setAttribute('data-theme','light');
+                      void document.documentElement.offsetWidth;
+                      window.__SLZ.start(window.__SLZ.build('one','m-alg-01'),'one','m-alg-01');
+                      q('#btnHint').click();
+                      setTimeout(function(){
+                        L('hint-b-text='+T(q('#hintBox b')));
+                        L('lt-hint-b='+_crOf('#hintBox b').toFixed(2));
+                        document.documentElement.setAttribute('data-theme','dark');
+                        void document.documentElement.offsetWidth;
+                        L('dk-hint-b='+_crOf('#hintBox b').toFixed(2));
+                        document.documentElement.setAttribute('data-theme','light');
+                        void document.documentElement.offsetWidth;
+                        if(q('#btnClose')) q('#btnClose').click();
+                        var _meTab=q('[data-tab="me"]'); if(_meTab) _meTab.click();
+                        setTimeout(function(){
+                          L('setrow-v-text='+T(q('.setrow-v')));
+                          L('lt-setrow-v='+_crOf('.setrow-v').toFixed(2));
+                          document.documentElement.setAttribute('data-theme','dark');
+                          void document.documentElement.offsetWidth;
+                          L('dk-setrow-v='+_crOf('.setrow-v').toFixed(2));
+                          document.documentElement.setAttribute('data-theme','light');
+                          void document.documentElement.offsetWidth;
+                          var _homeTab=q('[data-tab="home"]'); if(_homeTab) _homeTab.click();
+                          L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
+                          L('theme='+document.documentElement.getAttribute('data-theme'));
+                          report();
+                        },260);
+                      },200);
                     },320);
                   },620);
                 },260);
@@ -687,10 +719,19 @@ def main():
         ('亮色重考标签', 'lt-tag-retry'),
         ('暗色实验标签', 'dk-tag-lab'),
         ('暗色重考标签', 'dk-tag-retry'),
+        ('亮色框架链接', 'lt-linkbtn'),
+        ('暗色框架链接', 'dk-linkbtn'),
+        ('亮色提示依据标题', 'lt-hint-b'),
+        ('暗色提示依据标题', 'dk-hint-b'),
+        ('亮色设置值', 'lt-setrow-v'),
+        ('暗色设置值', 'dk-setrow-v'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
             bad.append('%s对比度不足 4.5（现在 %s）' % (desc, mm.group(1) if mm else '?'))
+    need('linkbtn-text=框架', '首页框架文字链接没有真实渲染')
+    need('hint-b-text=这一步的依据', '提示框依据标题没有真实渲染')
+    need('setrow-v-text=1 数学 + 1 物理', '设置行的当前值没有真实渲染')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
