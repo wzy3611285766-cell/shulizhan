@@ -1172,6 +1172,11 @@ input{
   border-color:var(--red);
   color:#fff;
 }
+/* 暗色下 --green/--red 变亮，白符号只有 2.2~2.8:1；改用暗底墨色压亮色圆点，≥6.5:1 */
+[data-theme="dark"] .step.ok .dot,
+[data-theme="dark"] .step.bad .dot{
+  color:#17130F;
+}
 .step.lock{
   cursor:default;
 }

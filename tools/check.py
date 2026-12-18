@@ -462,14 +462,47 @@ TEST_JS = r"""
                           L('lt-setrow-v='+_crOf('.setrow-v').toFixed(2));
                           document.documentElement.setAttribute('data-theme','dark');
                           void document.documentElement.offsetWidth;
-                          L('dk-setrow-v='+_crOf('.setrow-v').toFixed(2));
-                          document.documentElement.setAttribute('data-theme','light');
-                          void document.documentElement.offsetWidth;
-                          var _homeTab=q('[data-tab="home"]'); if(_homeTab) _homeTab.click();
-                          L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
-                          L('theme='+document.documentElement.getAttribute('data-theme'));
-                          report();
+                        L('dk-setrow-v='+_crOf('.setrow-v').toFixed(2));
+                        document.documentElement.setAttribute('data-theme','light');
+                        void document.documentElement.offsetWidth;
+                        /* 步骤圆点回归：正确链（✓）与断链（✕）的圆点符号双主题不得低于 4.5 */
+                        var _algIt=window.DATA_MATH.filter(function(x){ return x.id==='m-alg-01'; })[0];
+                        window.__SLZ.start(window.__SLZ.build('one','m-alg-01'),'one','m-alg-01');
+                        setTimeout(function(){
+                          _algIt.a.forEach(function(s){ clickTok(s); });
+                          setTimeout(function(){
+                            var _okDot=q('#chain .step.ok .dot');
+                            L('step-ok-text='+(_okDot?T(_okDot):'MISS'));
+                            L('lt-step-ok-dot='+_crOf('#chain .step.ok .dot').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','dark');
+                            void document.documentElement.offsetWidth;
+                            L('dk-step-ok-dot='+_crOf('#chain .step.ok .dot').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','light');
+                            void document.documentElement.offsetWidth;
+                            if(q('#btnClose')) q('#btnClose').click();
+                            var _triIt=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-04'; })[0];
+                            window.__SLZ.start(window.__SLZ.build('one','m-tri-04'),'one','m-tri-04');
+                            setTimeout(function(){
+                              _triIt.a.slice().reverse().forEach(function(s){ clickTok(s); });
+                              setTimeout(function(){
+                                var _badDot=q('#chain .step.bad .dot');
+                                L('step-bad-text='+(_badDot?T(_badDot):'MISS'));
+                                L('lt-step-bad-dot='+_crOf('#chain .step.bad .dot').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','dark');
+                                void document.documentElement.offsetWidth;
+                                L('dk-step-bad-dot='+_crOf('#chain .step.bad .dot').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','light');
+                                void document.documentElement.offsetWidth;
+                                if(q('#btnClose')) q('#btnClose').click();
+                                var _homeTab=q('[data-tab="home"]'); if(_homeTab) _homeTab.click();
+                                L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
+                                L('theme='+document.documentElement.getAttribute('data-theme'));
+                                report();
+                              },650);
+                            },260);
+                          },650);
                         },260);
+                      },260);
                       },200);
                     },320);
                   },620);
@@ -725,6 +758,10 @@ def main():
         ('暗色提示依据标题', 'dk-hint-b'),
         ('亮色设置值', 'lt-setrow-v'),
         ('暗色设置值', 'dk-setrow-v'),
+        ('亮色正确圆点', 'lt-step-ok-dot'),
+        ('暗色正确圆点', 'dk-step-ok-dot'),
+        ('亮色错误圆点', 'lt-step-bad-dot'),
+        ('暗色错误圆点', 'dk-step-bad-dot'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
@@ -732,6 +769,8 @@ def main():
     need('linkbtn-text=框架', '首页框架文字链接没有真实渲染')
     need('hint-b-text=这一步的依据', '提示框依据标题没有真实渲染')
     need('setrow-v-text=1 数学 + 1 物理', '设置行的当前值没有真实渲染')
+    need('step-ok-text=✓', '正确步骤的圆点符号没有真实渲染')
+    need('step-bad-text=✕', '错误步骤的圆点符号没有真实渲染')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
