@@ -376,8 +376,8 @@ TEST_JS = r"""
               });
               return {min:min,cnt:cnt,bad:bad};
             }
-            function _tabOnCr(){
-              var el=q('.tab.on'); if(!el) return 0;
+            function _crOf(sel){
+              var el=q(sel); if(!el) return 0;
               var fgRaw=_rgba(getComputedStyle(el).color),bg=_effBg(el); if(!fgRaw||!bg) return 0;
               var fg=fgRaw[3]<1?_over(fgRaw,bg):fgRaw;
               return _ct(fg,bg);
@@ -388,7 +388,7 @@ TEST_JS = r"""
               setTimeout(function(){
                 /* 先量亮色（默认主题），再切暗色，选择器与算法完全一致 */
                 var lt=_scan();
-                L('lt-tab-on='+_tabOnCr().toFixed(2));
+                L('lt-tab-on='+_crOf('.tab.on').toFixed(2));
                 L('lt-contrast-min='+lt.min.toFixed(2));
                 L('lt-contrast-count='+lt.cnt);
                 L('lt-contrast-bad='+lt.bad.length);
@@ -398,7 +398,7 @@ TEST_JS = r"""
                 /* 暗色主题对比度回归：关键文本在暗色下不得低于 WCAG AA 4.5 */
                 var dk=_scan();
                 /* 暗色激活底栏对比度（主导航激活态必须可读） */
-                L('dk-tab-on='+_tabOnCr().toFixed(2));
+                L('dk-tab-on='+_crOf('.tab.on').toFixed(2));
                 L('dk-contrast-min='+dk.min.toFixed(2));
                 L('dk-contrast-count='+dk.cnt);
                 L('dk-contrast-bad='+dk.bad.length);
@@ -406,9 +406,42 @@ TEST_JS = r"""
                 if(q('#btnClose')) q('#btnClose').click();
                 document.documentElement.setAttribute('data-theme','light');
                 void document.documentElement.offsetWidth;
-                L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
-                L('theme='+document.documentElement.getAttribute('data-theme'));
-                report();
+                /* 实验/重考标签回归：反序制造断链 → 进入重考位，真实渲染 .qtag.lab / .qtag.retry */
+                var allItems=window.DATA_MATH.concat(window.DATA_PHYSICS);
+                var labIt=allItems.filter(function(x){ return x.b==='exp'; })[0];
+                if(!labIt){
+                  L('TAG-MISS: 题库里找不到实验题');
+                  L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
+                  L('theme='+document.documentElement.getAttribute('data-theme'));
+                  report();
+                  return;
+                }
+                var labId=labIt.id;
+                window.__SLZ.start(window.__SLZ.build('one',labId),'one',labId);
+                setTimeout(function(){
+                  labIt.a.slice().reverse().forEach(function(s){ clickTok(s); });
+                  setTimeout(function(){
+                    L('tag-verdict='+q('#verdict').className);
+                    q('#btnNext').click();
+                    setTimeout(function(){
+                      var ltLabT=T(q('#stBody .qtag.lab')), ltRetT=T(q('#stBody .qtag.retry'));
+                      L('tag-lab-text='+(ltLabT||'MISS'));
+                      L('tag-retry-text='+(ltRetT||'MISS'));
+                      if(!ltLabT||!ltRetT) L('TAG-MISS: 实验/重考标签没有真实渲染');
+                      L('lt-tag-lab='+_crOf('#stBody .qtag.lab').toFixed(2));
+                      L('lt-tag-retry='+_crOf('#stBody .qtag.retry').toFixed(2));
+                      document.documentElement.setAttribute('data-theme','dark');
+                      void document.documentElement.offsetWidth;
+                      L('dk-tag-lab='+_crOf('#stBody .qtag.lab').toFixed(2));
+                      L('dk-tag-retry='+_crOf('#stBody .qtag.retry').toFixed(2));
+                      document.documentElement.setAttribute('data-theme','light');
+                      void document.documentElement.offsetWidth;
+                      L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
+                      L('theme='+document.documentElement.getAttribute('data-theme'));
+                      report();
+                    },320);
+                  },620);
+                },260);
               },260);
             },260);
           })();
@@ -493,7 +526,7 @@ def main():
     print(out)
 
     bad = [ln for ln in out.splitlines()
-           if 'JS-ERROR' in ln or 'CONSOLE-ERROR' in ln or 'MISS-TOKEN' in ln or '数据自检' in ln]
+           if 'JS-ERROR' in ln or 'CONSOLE-ERROR' in ln or 'MISS-TOKEN' in ln or '数据自检' in ln or 'TAG-MISS' in ln]
 
     def need(text, msg):
         if text not in out:
@@ -646,6 +679,18 @@ def main():
     mltmin = re.search(r'lt-contrast-min=([\d.]+)', out)
     if not mltmin or float(mltmin.group(1)) < 4.5:
         bad.append('亮色主题最低对比度不足 4.5（现在 %s）' % (mltmin.group(1) if mltmin else '?'))
+    need('tag-lab-text=实验', '实验标签没有真实渲染')
+    need('tag-retry-text=重考', '重考标签没有真实渲染')
+    need('tag-verdict=verdict bad', '实验题反序点选没有进入断链判定')
+    for desc, key in [
+        ('亮色实验标签', 'lt-tag-lab'),
+        ('亮色重考标签', 'lt-tag-retry'),
+        ('暗色实验标签', 'dk-tag-lab'),
+        ('暗色重考标签', 'dk-tag-retry'),
+    ]:
+        mm = re.search(key + r'=([\d.]+)', out)
+        if not mm or float(mm.group(1)) < 4.5:
+            bad.append('%s对比度不足 4.5（现在 %s）' % (desc, mm.group(1) if mm else '?'))
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:

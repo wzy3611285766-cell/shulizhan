@@ -2117,7 +2117,8 @@ mark{
 
 /* 实验推导标记 */
 .qtag.lab{
-  color:var(--brandDeep);
+  /* 亮色标签：--brandDeep(#E8870E) 在琥珀半透明底上仅约 2.4:1，深一档到 #9F5809 提到约 4.9:1 */
+  color:#9F5809;
   background:rgba(255,197,61,.22);
 }
 
@@ -2804,7 +2805,8 @@ button.break-row:active{
   border:1px solid rgba(34,160,91,.26);
 }
 .qtag.retry{
-  color:var(--brandDeep);
+  /* 亮色标签：--brandDeep(#E8870E) 在琥珀半透明底上仅约 2.4:1，深一档到 #9F5809 提到约 4.9:1 */
+  color:#9F5809;
   background:rgba(255,197,61,.22);
   border:1px solid rgba(232,135,14,.26);
 }
@@ -2812,4 +2814,9 @@ button.break-row:active{
   color:var(--red);
   background:var(--redBg);
   border:1px solid rgba(214,73,73,.26);
+}
+/* 暗色下实验/重考标签用亮琥珀色 --brand，与暗色激活底栏一致，保证 AA 可读 */
+[data-theme="dark"] .qtag.lab,
+[data-theme="dark"] .qtag.retry{
+  color:var(--brand);
 }
