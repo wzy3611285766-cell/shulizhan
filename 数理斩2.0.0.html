@@ -2291,6 +2291,33 @@ mark{
   background:var(--brandBg);
   border-color:var(--brand);
 }
+.deep-head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px;
+}
+.sheet .deep-head .sheet-sub{
+  flex:1;
+  min-width:0;
+  margin:0 0 14px;
+}
+.deep-toggle{
+  flex:none;
+  padding:3px 10px;
+  border:1px solid var(--line2);
+  border-radius:99px;
+  background:var(--card);
+  color:var(--ink2);
+  font-size:11px;
+  font-weight:700;
+  line-height:1.6;
+  white-space:nowrap;
+  cursor:pointer;
+}
+.deep-toggle:active{
+  transform:scale(.96);
+}
 .deep{
   margin-top:6px;
   border-top:1px solid var(--line);
@@ -8265,8 +8292,11 @@ function deepRowHTML(label, text, cls) {
 function deepHTML(it) {
   if (!deepReady(it)) return '';
   return '<h3>详解 · ' + esc(it.t) + '</h3>' +
-    '<p class="sheet-sub">每步三段：为什么想到 / 怎么变过去 / 卡在哪。点一行展开。</p>' +
-    '<div class="deep">' + it.d.map(function (seg, i) {
+    '<div class="deep-head">' +
+      '<p class="sheet-sub">每步三段：为什么想到 / 怎么变过去 / 卡在哪。点一行展开。</p>' +
+      '<button type="button" class="deep-toggle" id="deepToggle" aria-expanded="false">展开全部</button>' +
+    '</div>' +
+    '<div class="deep" id="deepList">' + it.d.map(function (seg, i) {
       return '<details class="deepone"' + (i === 0 ? ' open' : '') + '>' +
         '<summary><i>' + (i + 1) + '</i><span>' + fmtMath(it.a[i]) + '</span></summary>' +
         '<div class="deepbody">' +
@@ -10441,6 +10471,27 @@ function switchTab(name) {
   if (name === 'me') renderMe();
 }
 
+/* 详解弹层：一键展开/收起全部步骤，并随单行开合同步按钮文案 */
+function bindDeepToggle() {
+  const btn = $('#deepToggle');
+  if (!btn) return;
+  const all = $$('#sheetBody .deepone');
+  if (!all.length) return;
+  const sync = function () {
+    const openAll = all.every(function (d) { return d.open; });
+    btn.textContent = openAll ? '收起全部' : '展开全部';
+    btn.setAttribute('aria-expanded', openAll ? 'true' : 'false');
+  };
+  btn.onclick = function () {
+    const openAll = all.every(function (d) { return d.open; });
+    all.forEach(function (d) { d.open = !openAll; });
+    SFX.tap();
+    sync();
+  };
+  all.forEach(function (d) { d.addEventListener('toggle', sync); });
+  sync();
+}
+
 function boot() {
   applyTheme();
   const wm = $('#wm');
@@ -10478,6 +10529,7 @@ function boot() {
     if (!it || !deepReady(it)) return;
     SFX.tap();
     openSheet(deepHTML(it));
+    bindDeepToggle();
   });
 
   const body = $('#stBody');

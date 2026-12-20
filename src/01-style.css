@@ -2211,6 +2211,33 @@ mark{
   background:var(--brandBg);
   border-color:var(--brand);
 }
+.deep-head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px;
+}
+.sheet .deep-head .sheet-sub{
+  flex:1;
+  min-width:0;
+  margin:0 0 14px;
+}
+.deep-toggle{
+  flex:none;
+  padding:3px 10px;
+  border:1px solid var(--line2);
+  border-radius:99px;
+  background:var(--card);
+  color:var(--ink2);
+  font-size:11px;
+  font-weight:700;
+  line-height:1.6;
+  white-space:nowrap;
+  cursor:pointer;
+}
+.deep-toggle:active{
+  transform:scale(.96);
+}
 .deep{
   margin-top:6px;
   border-top:1px solid var(--line);

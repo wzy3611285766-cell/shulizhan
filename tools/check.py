@@ -533,6 +533,23 @@ TEST_JS = r"""
                             L('dk-deep-open-i='+_crOf('#sheetBody .deepone[open] summary i').toFixed(2));
                             document.documentElement.setAttribute('data-theme','light');
                             void document.documentElement.offsetWidth;
+                            /* 详解「展开全部 / 收起全部」回归：真实点击切换所有步骤并同步按钮 */
+                            var _dt=q('#deepToggle');
+                            L('deep-toggle-text='+(_dt?T(_dt):'MISS'));
+                            L('deep-toggle-before='+qa('#sheetBody .deepone[open]').length);
+                            L('lt-deep-toggle='+_crOf('#deepToggle').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','dark');
+                            void document.documentElement.offsetWidth;
+                            L('dk-deep-toggle='+_crOf('#deepToggle').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','light');
+                            void document.documentElement.offsetWidth;
+                            if(_dt) _dt.click();
+                            L('deep-toggle-after-open='+qa('#sheetBody .deepone[open]').length);
+                            L('deep-toggle-text-open='+T(q('#deepToggle')));
+                            L('deep-toggle-aria='+(q('#deepToggle')?q('#deepToggle').getAttribute('aria-expanded'):'MISS'));
+                            if(_dt) _dt.click();
+                            L('deep-toggle-after-close='+qa('#sheetBody .deepone[open]').length);
+                            L('deep-toggle-text-close='+T(q('#deepToggle')));
                             if(q('#sheetX')) q('#sheetX').click();
                             if(q('#btnClose')) q('#btnClose').click();
                             var _triIt=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-04'; })[0];
@@ -846,6 +863,8 @@ def main():
         ('亮色详解展开步骤序号', 'lt-deep-open-i'),
         ('暗色详解「怎么变」标签', 'dk-deep-how-b'),
         ('暗色详解展开步骤序号', 'dk-deep-open-i'),
+        ('亮色详解展开全部按钮', 'lt-deep-toggle'),
+        ('暗色详解展开全部按钮', 'dk-deep-toggle'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
@@ -863,6 +882,13 @@ def main():
         bad.append('热力图今日格没有渲染日期数字')
     need('deep-how-text=怎么变', '详解弹层的「怎么变」标签没有真实渲染')
     need('deep-open-text=1', '详解弹层展开步骤的序号没有真实渲染')
+    need('deep-toggle-text=展开全部', '详解弹层默认没有「展开全部」按钮')
+    need('deep-toggle-before=1', '详解弹层默认应只展开第一步')
+    need('deep-toggle-after-open=6', '点「展开全部」没有展开全部步骤')
+    need('deep-toggle-text-open=收起全部', '展开全部后按钮文案没有变成「收起全部」')
+    need('deep-toggle-aria=true', '展开全部后按钮 aria-expanded 没有更新')
+    need('deep-toggle-after-close=0', '点「收起全部」没有收起全部步骤')
+    need('deep-toggle-text-close=展开全部', '收起全部后按钮文案没有恢复「展开全部」')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:

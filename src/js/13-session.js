@@ -472,8 +472,11 @@ function deepRowHTML(label, text, cls) {
 function deepHTML(it) {
   if (!deepReady(it)) return '';
   return '<h3>详解 · ' + esc(it.t) + '</h3>' +
-    '<p class="sheet-sub">每步三段：为什么想到 / 怎么变过去 / 卡在哪。点一行展开。</p>' +
-    '<div class="deep">' + it.d.map(function (seg, i) {
+    '<div class="deep-head">' +
+      '<p class="sheet-sub">每步三段：为什么想到 / 怎么变过去 / 卡在哪。点一行展开。</p>' +
+      '<button type="button" class="deep-toggle" id="deepToggle" aria-expanded="false">展开全部</button>' +
+    '</div>' +
+    '<div class="deep" id="deepList">' + it.d.map(function (seg, i) {
       return '<details class="deepone"' + (i === 0 ? ' open' : '') + '>' +
         '<summary><i>' + (i + 1) + '</i><span>' + fmtMath(it.a[i]) + '</span></summary>' +
         '<div class="deepbody">' +

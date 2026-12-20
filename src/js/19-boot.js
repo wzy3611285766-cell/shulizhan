@@ -45,6 +45,27 @@ function switchTab(name) {
   if (name === 'me') renderMe();
 }
 
+/* 详解弹层：一键展开/收起全部步骤，并随单行开合同步按钮文案 */
+function bindDeepToggle() {
+  const btn = $('#deepToggle');
+  if (!btn) return;
+  const all = $$('#sheetBody .deepone');
+  if (!all.length) return;
+  const sync = function () {
+    const openAll = all.every(function (d) { return d.open; });
+    btn.textContent = openAll ? '收起全部' : '展开全部';
+    btn.setAttribute('aria-expanded', openAll ? 'true' : 'false');
+  };
+  btn.onclick = function () {
+    const openAll = all.every(function (d) { return d.open; });
+    all.forEach(function (d) { d.open = !openAll; });
+    SFX.tap();
+    sync();
+  };
+  all.forEach(function (d) { d.addEventListener('toggle', sync); });
+  sync();
+}
+
 function boot() {
   applyTheme();
   const wm = $('#wm');
@@ -82,6 +103,7 @@ function boot() {
     if (!it || !deepReady(it)) return;
     SFX.tap();
     openSheet(deepHTML(it));
+    bindDeepToggle();
   });
 
   const body = $('#stBody');
