@@ -445,6 +445,21 @@ TEST_JS = r"""
                       L('dk-linkbtn='+_crOf('#btnFramework').toFixed(2));
                       document.documentElement.setAttribute('data-theme','light');
                       void document.documentElement.offsetWidth;
+                      /* 首页快捷卡片图标回归（非文本图形 WCAG 1.4.11 ≥3:1，金色图标目标 ≥4.5） */
+                      L('ico-gold-text='+(T(q('.qcard-ico.tint-gold'))||'MISS'));
+                      L('ico-blue-text='+(T(q('.qcard-ico.tint-blue'))||'MISS'));
+                      L('ico-red-text='+(T(q('.qcard-ico.tint-red'))||'MISS'));
+                      if(!T(q('.qcard-ico.tint-gold'))||!T(q('.qcard-ico.tint-blue'))||!T(q('.qcard-ico.tint-red'))) L('TAG-MISS: 首页快捷卡片图标没有真实渲染');
+                      L('lt-ico-gold='+_crOf('.qcard-ico.tint-gold').toFixed(2));
+                      L('lt-ico-blue='+_crOf('.qcard-ico.tint-blue').toFixed(2));
+                      L('lt-ico-red='+_crOf('.qcard-ico.tint-red').toFixed(2));
+                      document.documentElement.setAttribute('data-theme','dark');
+                      void document.documentElement.offsetWidth;
+                      L('dk-ico-gold='+_crOf('.qcard-ico.tint-gold').toFixed(2));
+                      L('dk-ico-blue='+_crOf('.qcard-ico.tint-blue').toFixed(2));
+                      L('dk-ico-red='+_crOf('.qcard-ico.tint-red').toFixed(2));
+                      document.documentElement.setAttribute('data-theme','light');
+                      void document.documentElement.offsetWidth;
                       window.__SLZ.start(window.__SLZ.build('one','m-alg-01'),'one','m-alg-01');
                       q('#btnHint').click();
                       setTimeout(function(){
@@ -495,6 +510,15 @@ TEST_JS = r"""
                                 void document.documentElement.offsetWidth;
                                 if(q('#btnClose')) q('#btnClose').click();
                                 var _homeTab=q('[data-tab="home"]'); if(_homeTab) _homeTab.click();
+                                /* 收藏快捷卡图标回归：★ 在浅琥珀底上双主题不得低于 4.5 */
+                                var _favIco=q('#qFav .qcard-ico');
+                                L('qcard-ico-text='+(_favIco?T(_favIco):'MISS'));
+                                L('lt-qcard-ico='+_crOf('#qFav .qcard-ico').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','dark');
+                                void document.documentElement.offsetWidth;
+                                L('dk-qcard-ico='+_crOf('#qFav .qcard-ico').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','light');
+                                void document.documentElement.offsetWidth;
                                 L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
                                 L('theme='+document.documentElement.getAttribute('data-theme'));
                                 report();
@@ -762,6 +786,8 @@ def main():
         ('暗色正确圆点', 'dk-step-ok-dot'),
         ('亮色错误圆点', 'lt-step-bad-dot'),
         ('暗色错误圆点', 'dk-step-bad-dot'),
+        ('亮色收藏快捷卡图标', 'lt-qcard-ico'),
+        ('暗色收藏快捷卡图标', 'dk-qcard-ico'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
@@ -771,6 +797,7 @@ def main():
     need('setrow-v-text=1 数学 + 1 物理', '设置行的当前值没有真实渲染')
     need('step-ok-text=✓', '正确步骤的圆点符号没有真实渲染')
     need('step-bad-text=✕', '错误步骤的圆点符号没有真实渲染')
+    need('qcard-ico-text=★', '首页收藏快捷卡图标没有真实渲染')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
