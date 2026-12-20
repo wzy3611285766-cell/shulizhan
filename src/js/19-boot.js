@@ -129,26 +129,20 @@ function boot() {
     };
   }
 
-  /* 断点排行：点一行，把那一类题重新组一组 */
+  /* 弱项诊断：点一行，按该弱项定向组卷重推 */
   const breakBox = $('#breakBox');
   if (breakBox) {
     breakBox.onclick = function (e) {
       const row = e.target.closest ? e.target.closest('[data-break]') : null;
       if (!row) return;
       const key = row.getAttribute('data-break');
-      const ids = ALL.filter(function (it) {
-        return (it.u && it.u.indexOf(key) >= 0) || it.book === key;
-      }).sort(function (a, b) {
-        const pa = rec(a.id);
-        const pb = rec(b.id);
-        return (pb.w - pb.r) - (pa.w - pa.r);
-      }).slice(0, 6).map(function (it) { return it.id; });
-      if (!ids.length) {
+      const set = buildSet('weak', { key: key });
+      if (!set.ids.length) {
         toast('这一类暂时没有可重推的题');
         return;
       }
       SFX.tap();
-      startSession({ ids: ids, title: '断点重推 · ' + key }, 'wrong');
+      startSession(set, 'weak', { key: key });
     };
   }
 

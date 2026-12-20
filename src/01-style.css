@@ -2793,6 +2793,11 @@ mark{
   border-radius:99px;
   background:linear-gradient(90deg,var(--red),var(--brand));
 }
+.break-meta{
+  font-size:10px;
+  line-height:1.4;
+  color:var(--ink3);
+}
 .break-num{
   flex:none;
   font-family:var(--font-num);

@@ -48,6 +48,38 @@ function wrongIds() {
     .map((it) => it.id);
 }
 
+/* 弱项诊断：按断链次数排序，并汇总关联题数（章节或工具）与待重推数 */
+function weakTopics() {
+  const map = S.stat.breakBy || {};
+  return Object.keys(map)
+    .map(function (key) {
+      const rel = ALL.filter(function (it) {
+        return (it.u && it.u.indexOf(key) >= 0) || it.book === key;
+      });
+      const wrong = rel.filter(function (it) {
+        const p = rec(it.id);
+        return p.w > p.r;
+      }).length;
+      return { key: key, n: map[key], rel: rel.length, wrong: wrong };
+    })
+    .filter(function (x) { return x.n > 0; })
+    .sort(function (a, b) {
+      return b.n - a.n || b.wrong - a.wrong || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
+    });
+}
+
+/* 按弱项取定向题：先待重推错题，再按最近错误强度，档位低者先来 */
+function weakIds(key, n) {
+  return ALL.filter(function (it) {
+    return (it.u && it.u.indexOf(key) >= 0) || it.book === key;
+  }).map(function (it) {
+    const p = rec(it.id);
+    return { id: it.id, d: p.w - p.r, e: errNow(p), b: p.b };
+  }).sort(function (a, b) {
+    return (b.d - a.d) || (b.e - a.e) || (a.b - b.b) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+  }).slice(0, n || 6).map(function (x) { return x.id; });
+}
+
 /* 回炉优先级：间隔越久越该回来；同样久没练，最近反复错的更靠前。
    错误强度 errNow 按 14 天半衰期衰减，只看真实作答记录，与斩、档位无关。 */
 function refreshScore(id) {
@@ -210,6 +242,12 @@ const SETS = {
   wrong: function () {
     const ids = wrongIds().slice(0, 30);
     return { ids: ids, title: '断链重推' };
+  },
+  /* 弱项专项：按诊断出的弱项（章节或工具）取相关题，最多 6 道 */
+  weak: function (arg) {
+    const key = arg && arg.key;
+    if (!key) return { ids: [], title: '弱项重推' };
+    return { ids: weakIds(key, (arg && arg.n) || 6), title: '弱项重推 · ' + key };
   },
   fav: function () {
     return { ids: favIds().slice(0, 30), title: '我的收藏' };

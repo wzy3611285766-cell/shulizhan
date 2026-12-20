@@ -273,6 +273,11 @@ TEST_JS = r"""
     L('break-rows='+qa('#breakBox .break-row').length);
     L('break-name='+T(q('#breakBox .break-name')));
     L('break-cap='+T(q('#breakCap')));
+    L('break-meta='+T(q('#breakBox .break-meta')));
+    var _weakSet=window.__SLZ.build('weak',{key:'三角函数'});
+    L('weak-set='+_weakSet.ids.length);
+    L('weak-first='+(_weakSet.ids[0]||'MISS'));
+    L('weak-title='+_weakSet.title);
     var brow=q('#breakBox .break-row');
     if(brow) brow.click();
     L('break-open='+(q('#study').classList.contains('on')?1:0));
@@ -806,8 +811,12 @@ def main():
     need('break-rows=1', '断链统计没有记下断的那一步')
     need('break-name=三角函数', '断链统计没有落到对应章节')
     need('break-cap=共 1 次', '断链统计的总数不对')
-    need('break-open=1', '点断点排行没有打开重推')
-    need('break-title=断点重推', '断点重推的标题不对')
+    need('break-meta=相关 14 题 · 待重推 1 道', '弱项诊断没有给出关联题数与待重推数')
+    need('weak-set=6', '弱项定向组卷数量不对')
+    need('weak-first=m-tri-04', '弱项定向组卷没有把待重推的题排在最前')
+    need('weak-title=弱项重推 · 三角函数', '弱项定向组卷的标题不对')
+    need('break-open=1', '点弱项行没有打开定向重推')
+    need('break-title=弱项重推 · 三角函数', '弱项重推的标题不对')
     need('sheet=1', '题库详情没打开')
 
     mavg = re.search(r'deep-avg=(\d+)', out)

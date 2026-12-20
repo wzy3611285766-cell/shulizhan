@@ -34,28 +34,26 @@ function renderCurve() {
     }).join('');
   }
 
-  /* 最常断的一步：综合串联记工具，单专题记章节 */
+  /* 弱项诊断：按断链次数排，标出关联题数与待重推数，点一行定向重推 */
   const breakBox = $('#breakBox');
   if (breakBox) {
-    const map = S.stat.breakBy || {};
-    const arr = Object.keys(map)
-      .map(function (k) { return [k, map[k]]; })
-      .sort(function (a, b) { return b[1] - a[1]; });
-    const total = arr.reduce(function (s, o) { return s + o[1]; }, 0);
+    const weak = weakTopics();
+    const total = weak.reduce(function (s, o) { return s + o.n; }, 0);
     const cap = $('#breakCap');
     if (cap) cap.textContent = total ? '共 ' + total + ' 次 · 点一行重推' : '还没有断链';
-    if (!arr.length) {
+    if (!weak.length) {
       breakBox.innerHTML = '<div class="break-empty">还没有断过链。接不下去时，系统会记下是哪一步卡住。</div>';
     } else {
-      const max = arr[0][1];
-      breakBox.innerHTML = arr.slice(0, 4).map(function (o, i) {
-        return '<button type="button" class="break-row" data-break="' + esc(o[0]) + '">' +
+      const max = weak[0].n;
+      breakBox.innerHTML = weak.slice(0, 4).map(function (o, i) {
+        return '<button type="button" class="break-row" data-break="' + esc(o.key) + '" aria-label="' + esc(o.key) + ' 断链 ' + o.n + ' 次，相关 ' + o.rel + ' 题，待重推 ' + o.wrong + ' 道，点一下定向重推">' +
           '<span class="break-rank">' + (i + 1) + '</span>' +
           '<span class="break-main">' +
-            '<span class="break-name">' + esc(o[0]) + '</span>' +
-            '<span class="break-track"><i style="width:' + Math.round((o[1] / max) * 100) + '%"></i></span>' +
+            '<span class="break-name">' + esc(o.key) + '</span>' +
+            '<span class="break-track"><i style="width:' + Math.round((o.n / max) * 100) + '%"></i></span>' +
+            '<span class="break-meta">相关 ' + o.rel + ' 题 · 待重推 ' + o.wrong + ' 道</span>' +
           '</span>' +
-          '<span class="break-num">' + o[1] + ' 次</span>' +
+          '<span class="break-num">' + o.n + ' 次</span>' +
         '</button>';
       }).join('');
     }
