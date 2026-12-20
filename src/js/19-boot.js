@@ -118,6 +118,17 @@ function boot() {
     });
   }
 
+  /* 各章掌握度：点一行打开该章详情（与首页章节卡同一入口） */
+  const bookBars = $('#bookBars');
+  if (bookBars) {
+    bookBars.onclick = function (e) {
+      const row = e.target.closest ? e.target.closest('[data-book]') : null;
+      if (!row) return;
+      SFX.tap();
+      openBookSheet(row.getAttribute('data-book'));
+    };
+  }
+
   /* 断点排行：点一行，把那一类题重新组一组 */
   const breakBox = $('#breakBox');
   if (breakBox) {

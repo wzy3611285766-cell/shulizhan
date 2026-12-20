@@ -246,6 +246,13 @@ TEST_JS = r"""
     document.querySelector('[data-tab="curve"]').click();
     L('curve='+(q('#pg-curve').classList.contains('on')?1:0));
     L('bars='+qa('#bookBars .bar-row').length);
+    var barRow=q('#bookBars .bar-row');
+    if(barRow) barRow.click();
+    L('curve-book-open='+(q('#mask').classList.contains('on')?1:0));
+    L('curve-book-title='+T(q('#sheetBody h3')));
+    L('curve-book-start='+(q('#sheetStart')?1:0));
+    if(q('#sheetX')) q('#sheetX').click();
+    L('curve-book-closed='+(q('#mask').classList.contains('on')?0:1));
     L('break-rows='+qa('#breakBox .break-row').length);
     L('break-name='+T(q('#breakBox .break-name')));
     L('break-cap='+T(q('#breakCap')));
@@ -757,6 +764,10 @@ def main():
     need('review-blocks=2', '今日复盘不是两道推导')
     need('curve=1', '曲线页没打开')
     need('bars=11', '各章掌握度不是 11 行')
+    need('curve-book-open=1', '曲线页点章节条没有打开该章详情')
+    need('curve-book-title=代数与方程', '曲线页章节条打开的不是对应章节')
+    need('curve-book-start=1', '章节详情缺少开始这一模块入口')
+    need('curve-book-closed=1', '章节详情没有关闭')
     need('break-rows=1', '断链统计没有记下断的那一步')
     need('break-name=三角函数', '断链统计没有落到对应章节')
     need('break-cap=共 1 次', '断链统计的总数不对')

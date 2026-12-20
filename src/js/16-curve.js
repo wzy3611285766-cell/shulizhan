@@ -26,11 +26,11 @@ function renderCurve() {
   if (bars) {
     bars.innerHTML = BOOKS.map((b) => {
       const st = bookStats(b.id);
-      return '<div class="bar-row">' +
+      return '<button type="button" class="bar-row" data-book="' + esc(b.id) + '" aria-label="' + esc(b.name) + ' 掌握度 ' + st.pct + '%，查看这一章">' +
         '<span class="bar-name">' + esc(b.short) + '</span>' +
         '<span class="bar-track"><i class="bar-fill' + (b.subj === '物理' ? ' phy' : '') + '" style="width:' + st.pct + '%"></i></span>' +
         '<span class="bar-num">' + st.pct + '%</span>' +
-      '</div>';
+      '</button>';
     }).join('');
   }
 

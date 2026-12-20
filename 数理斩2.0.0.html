@@ -793,6 +793,18 @@ input{
   gap:9px;
   padding:6px 0;
 }
+button.bar-row{
+  width:100%;
+  border:0;
+  background:none;
+  color:inherit;
+  font:inherit;
+  text-align:left;
+  cursor:pointer;
+}
+button.bar-row:active{
+  opacity:.68;
+}
 .bar-name{
   font-size:11.5px;
   color:var(--ink2);
@@ -3187,7 +3199,7 @@ button.break-row:active{
         </div>
       </section>
 
-      <div class="sec-head"><h2>各章掌握度</h2></div>
+      <div class="sec-head"><h2>各章掌握度</h2><span class="sec-sub">点一行看这一章</span></div>
       <div class="card chart" id="bookBars"></div>
 
       <div class="sec-head"><h2>断点排行</h2><span class="sec-sub" id="breakCap">还没有断链</span></div>
@@ -9559,11 +9571,11 @@ function renderCurve() {
   if (bars) {
     bars.innerHTML = BOOKS.map((b) => {
       const st = bookStats(b.id);
-      return '<div class="bar-row">' +
+      return '<button type="button" class="bar-row" data-book="' + esc(b.id) + '" aria-label="' + esc(b.name) + ' 掌握度 ' + st.pct + '%，查看这一章">' +
         '<span class="bar-name">' + esc(b.short) + '</span>' +
         '<span class="bar-track"><i class="bar-fill' + (b.subj === '物理' ? ' phy' : '') + '" style="width:' + st.pct + '%"></i></span>' +
         '<span class="bar-num">' + st.pct + '%</span>' +
-      '</div>';
+      '</button>';
     }).join('');
   }
 
@@ -10542,6 +10554,17 @@ function boot() {
       e.preventDefault();
       removeToken(parseInt(slot.getAttribute('data-slot'), 10));
     });
+  }
+
+  /* 各章掌握度：点一行打开该章详情（与首页章节卡同一入口） */
+  const bookBars = $('#bookBars');
+  if (bookBars) {
+    bookBars.onclick = function (e) {
+      const row = e.target.closest ? e.target.closest('[data-book]') : null;
+      if (!row) return;
+      SFX.tap();
+      openBookSheet(row.getAttribute('data-book'));
+    };
   }
 
   /* 断点排行：点一行，把那一类题重新组一组 */
