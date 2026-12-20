@@ -522,3 +522,213 @@ function openPunch() {
     };
   }
 }
+
+
+/* ===== 近 7 天周报图（纯 canvas，750×1150） ===== */
+function weekReportName() {
+  const d = new Date();
+  return '数理斩周报-' + d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + '.png';
+}
+
+function canvasTopBar(ctx, x, y, w, h, r) {
+  const rr = Math.min(r, w / 2, h);
+  ctx.beginPath();
+  ctx.moveTo(x, y + h);
+  ctx.lineTo(x, y + rr);
+  ctx.quadraticCurveTo(x, y, x + rr, y);
+  ctx.lineTo(x + w - rr, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + rr);
+  ctx.lineTo(x + w, y + h);
+  ctx.closePath();
+  ctx.fill();
+}
+
+function drawWeekReport() {
+  const W = 750;
+  const H = 1150;
+  const cv = document.createElement('canvas');
+  cv.width = W;
+  cv.height = H;
+  const ctx = cv.getContext('2d');
+  if (!ctx) return '';
+
+  const t = todayIdx();
+  const wd = weekDigest();
+  const ov = overallStats();
+  const d0 = dateOfIdx(t - 6);
+  const d1 = dateOfIdx(t);
+  const range = d0.getFullYear() + '.' + pad2(d0.getMonth() + 1) + '.' + pad2(d0.getDate()) +
+    ' - ' + pad2(d1.getMonth() + 1) + '.' + pad2(d1.getDate());
+
+  /* 纸底 + 右上暖光 + 数学本网格（沿用打卡图） */
+  ctx.fillStyle = '#FFF8E9';
+  ctx.fillRect(0, 0, W, H);
+  const glow = ctx.createRadialGradient(W - 80, 40, 0, W - 80, 40, 480);
+  glow.addColorStop(0, 'rgba(255,197,61,.24)');
+  glow.addColorStop(1, 'rgba(255,197,61,0)');
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(190,160,110,.13)';
+  ctx.lineWidth = 1;
+  for (let y = 150; y < H - 140; y += 46) {
+    ctx.beginPath(); ctx.moveTo(60, y); ctx.lineTo(W - 60, y); ctx.stroke();
+  }
+  for (let x = 60; x <= W - 60; x += 46) {
+    ctx.beginPath(); ctx.moveTo(x, 150); ctx.lineTo(x, H - 140); ctx.stroke();
+  }
+
+  /* 页眉 */
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = '#2B2118';
+  ctx.font = '800 40px ' + PUNCH_UI;
+  ctx.fillText('数理斩', 64, 100);
+  ctx.textAlign = 'right';
+  ctx.fillStyle = '#705C49';
+  ctx.font = '500 24px ' + PUNCH_UI;
+  ctx.fillText(range, W - 64, 98);
+  ctx.strokeStyle = 'rgba(43,33,24,.14)';
+  ctx.beginPath(); ctx.moveTo(64, 132); ctx.lineTo(W - 64, 132); ctx.stroke();
+
+  /* 周推量 */
+  ctx.textAlign = 'left';
+  ctx.fillStyle = '#705C49';
+  ctx.font = '600 26px ' + PUNCH_UI;
+  ctx.fillText('近 7 天推导小结', 64, 214);
+  ctx.fillStyle = '#2B2118';
+  ctx.font = '800 132px "SF Pro Display",Arial,sans-serif';
+  const numStr = String(wd.cur);
+  ctx.fillText(numStr, 60, 358);
+  const nw = ctx.measureText(numStr).width;
+  ctx.font = '600 32px ' + PUNCH_UI;
+  ctx.fillStyle = '#665443';
+  ctx.fillText('道推导', 60 + nw + 14, 354);
+  ctx.font = '600 30px ' + PUNCH_UI;
+  ctx.fillStyle = '#665443';
+  ctx.fillText('新推 ' + wd.curNew + ' · 复习 ' + wd.curRev + ' · 活跃 ' + wd.days + ' 天', 64, 420);
+
+  /* 与前 7 天对比 */
+  ctx.strokeStyle = 'rgba(43,33,24,.12)';
+  ctx.beginPath(); ctx.moveTo(64, 462); ctx.lineTo(W - 64, 462); ctx.stroke();
+  ctx.fillStyle = '#2B2118';
+  ctx.font = '600 30px ' + PUNCH_UI;
+  ctx.fillText(weekTrendText(wd), 64, 516);
+
+  /* 近 7 天柱状图 */
+  const baseY = 760;
+  ctx.strokeStyle = 'rgba(43,33,24,.14)';
+  ctx.beginPath(); ctx.moveTo(64, baseY + 0.5); ctx.lineTo(W - 64, baseY + 0.5); ctx.stroke();
+  const days = [];
+  for (let i = 0; i < 7; i++) days.push(parseInt(S.stat.hist[t - 6 + i], 10) || 0);
+  const maxN = Math.max(1, Math.max.apply(null, days));
+  const slot = (W - 128) / 7;
+  const bw = 44;
+  for (let i = 0; i < 7; i++) {
+    const n = days[i];
+    const bh = n ? Math.max(6, Math.round((n / maxN) * 160)) : 3;
+    const bx = 64 + i * slot + (slot - bw) / 2;
+    ctx.fillStyle = n ? '#FFC53D' : '#E4D6B8';
+    if (n) canvasTopBar(ctx, bx, baseY - bh, bw, bh, 8);
+    else ctx.fillRect(bx, baseY - 3, bw, 3);
+    ctx.textAlign = 'center';
+    if (n) {
+      ctx.fillStyle = '#2B2118';
+      ctx.font = '700 22px "SF Pro Display",Arial,sans-serif';
+      ctx.fillText(String(n), bx + bw / 2, baseY - bh - 12);
+    }
+    const d = dateOfIdx(t - 6 + i);
+    ctx.fillStyle = '#705C49';
+    ctx.font = '600 20px ' + PUNCH_UI;
+    ctx.fillText((d.getMonth() + 1) + '/' + d.getDate(), bx + bw / 2, baseY + 34);
+  }
+  ctx.textAlign = 'left';
+
+  /* 下一步建议 */
+  ctx.strokeStyle = 'rgba(43,33,24,.12)';
+  ctx.beginPath(); ctx.moveTo(64, 846); ctx.lineTo(W - 64, 846); ctx.stroke();
+  ctx.fillStyle = '#9F5809';
+  ctx.font = '700 24px ' + PUNCH_UI;
+  ctx.fillText('下一步', 64, 896);
+  ctx.fillStyle = '#2B2118';
+  ctx.font = '600 28px ' + PUNCH_UI;
+  wrapCanvas(ctx, weekNextAction().text.replace(/^下一步：/, ''), 64, 940, W - 128, 40, 2);
+
+  /* 页脚 + 署名 + 数印 */
+  ctx.strokeStyle = 'rgba(43,33,24,.12)';
+  ctx.beginPath(); ctx.moveTo(64, H - 116); ctx.lineTo(W - 64, H - 116); ctx.stroke();
+  ctx.fillStyle = '#705C49';
+  ctx.font = '500 22px ' + PUNCH_UI;
+  ctx.fillText('把推导拆成一步一块 · 每天一道数学一道物理', 64, H - 72);
+  ctx.font = '500 19px ' + PUNCH_UI;
+  ctx.fillText(AUTHOR + ' · 数理斩', 64, H - 36);
+  ctx.textAlign = 'right';
+  ctx.fillStyle = '#705C49';
+  ctx.font = '500 19px ' + PUNCH_UI;
+  ctx.fillText('累计已斩 ' + ov.master + ' 道 · 连续 ' + (S.stat.streak || 0) + ' 天', W - 150, H - 36);
+  ctx.textAlign = 'left';
+
+  ctx.save();
+  ctx.translate(W - 104, H - 80);
+  ctx.rotate(-6 * Math.PI / 180);
+  ctx.strokeStyle = '#D8412F';
+  ctx.lineWidth = 3;
+  ctx.strokeRect(-26, -26, 52, 52);
+  ctx.fillStyle = '#D8412F';
+  ctx.font = '600 26px ' + PUNCH_KAI;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('数', 0, 2);
+  ctx.restore();
+
+  return cv.toDataURL('image/png');
+}
+
+function openWeekReport() {
+  let url = '';
+  try {
+    url = drawWeekReport();
+  } catch (e) {
+    url = '';
+  }
+  if (!url) {
+    toast('周报图生成失败');
+    return;
+  }
+  const save = function () {
+    try {
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = weekReportName();
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () {
+        if (a.parentNode) a.parentNode.removeChild(a);
+      }, 800);
+      toast('周报图已保存');
+    } catch (e) {
+      toast('保存失败，请长按图片');
+    }
+  };
+  openSheet(
+    '<h3>近 7 天周报</h3>' +
+    '<p class="sheet-sub">长按图片也能保存 · 750×1150</p>' +
+    '<img class="punch-preview" alt="数理斩近 7 天周报" src="' + url + '">' +
+    '<button class="btn btn-primary btn-block" id="weekSave">保存图片</button>' +
+    (navigator.share ? '<button class="btn btn-ghost btn-block" id="weekShare">分享图片</button>' : '')
+  );
+  const btnSave = $('#weekSave');
+  if (btnSave) btnSave.onclick = save;
+  const btnShare = $('#weekShare');
+  if (btnShare) {
+    btnShare.onclick = function () {
+      try {
+        const file = new File([dataUrlBlob(url)], weekReportName(), { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          navigator.share({ files: [file], title: '数理斩周报' }).catch(function () {});
+          return;
+        }
+      } catch (e) { /* 落到保存 */ }
+      save();
+    };
+  }
+}

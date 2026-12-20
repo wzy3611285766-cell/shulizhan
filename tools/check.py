@@ -284,6 +284,15 @@ TEST_JS = r"""
     L('week-next-title='+T(q('#stTitle')));
     L('week-next-count='+T(q('#stNum')));
     q('#btnClose').click();
+    /* 周报图：点「保存周报图」打开弹层，预览必须是 PNG，并带保存按钮 */
+    L('week-report-btn='+T(q('#wdReport')));
+    var _wr=q('#wdReport'); if(_wr) _wr.click();
+    var _wrImg=q('#sheetBody img');
+    L('week-report-open='+(q('#mask').classList.contains('on')?1:0));
+    L('week-report-img='+(_wrImg && _wrImg.src.indexOf('data:image/png')===0?1:0));
+    L('week-report-alt='+(_wrImg?_wrImg.getAttribute('alt'):'MISS'));
+    L('week-save='+(q('#weekSave')?1:0));
+    if(q('#sheetX')) q('#sheetX').click();
     var barRow=q('#bookBars .bar-row');
     if(barRow) barRow.click();
     L('curve-book-open='+(q('#mask').classList.contains('on')?1:0));
@@ -421,7 +430,7 @@ TEST_JS = r"""
             function _effBg(el){var chain=[];var n=el;while(n){chain.unshift(n);n=n.parentElement;}var cur=[0,0,0,0];for(var i=0;i<chain.length;i++){var b=_rgba(getComputedStyle(chain[i]).backgroundColor);if(b)cur=_over(b,cur);}return cur;}
             function _lk(r){r/=255;return r<=0.03928?r/12.92:Math.pow((r+0.055)/1.055,2.4);}
             function _ct(a,b){var L1=0.2126*_lk(a[0])+0.7152*_lk(a[1])+0.0722*_lk(a[2]),L2=0.2126*_lk(b[0])+0.7152*_lk(b[1])+0.0722*_lk(b[2]);return (Math.max(L1,L2)+0.05)/(Math.min(L1,L2)+0.05);}
-            var ctSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label','#wdCount','#wdMix','#wdDays','#wdTrend','#wdNextText','#wdNext'];
+            var ctSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label','#wdCount','#wdMix','#wdDays','#wdTrend','#wdNextText','#wdNext','#wdReport'];
             function _scan(){
               var min=99,cnt=0,bad=[];
               document.querySelectorAll(ctSels.join(',')).forEach(function(el){
@@ -865,6 +874,11 @@ def main():
     need('week-next-open=1', '点本周小结下一步没有进入练习')
     need('week-next-title=弱项重推 · 三角函数', '本周小结下一步没有进入对应弱项组')
     need('week-next-count=0/6', '本周小结下一步的组卷题数不对')
+    need('week-report-btn=保存周报图', '本周小结缺少保存周报图入口')
+    need('week-report-open=1', '点保存周报图没有打开弹层')
+    need('week-report-img=1', '周报图没有生成 PNG 预览')
+    need('week-report-alt=数理斩近 7 天周报', '周报图预览缺少替代文字')
+    need('week-save=1', '周报图弹层缺少保存图片按钮')
     need('bars=11', '各章掌握度不是 11 行')
     need('curve-book-open=1', '曲线页点章节条没有打开该章详情')
     need('curve-book-title=代数与方程', '曲线页章节条打开的不是对应章节')

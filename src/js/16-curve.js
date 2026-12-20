@@ -53,6 +53,16 @@ function weekNextAction() {
   return { mode: 'today', text: '下一步：把今天的每日两道接起来', btn: '开始今日推导' };
 }
 
+function weekTrendText(wd) {
+  return wd.cur === 0
+    ? '近 7 天还没有推导，先完成今天的每日两道'
+    : wd.prev === 0
+      ? '前 7 天还没有记录，这是第一周'
+      : wd.delta === 0
+        ? '与前 7 天持平（各 ' + wd.cur + ' 道）'
+        : '较前 7 天 ' + (wd.delta > 0 ? '+' : '-') + Math.abs(wd.delta) + ' 道';
+}
+
 function renderCurve() {
   const ov = overallStats();
   const pct = ov.pct;
@@ -173,13 +183,7 @@ function renderCurve() {
     set('#wdCount', String(wd.cur));
     set('#wdMix', '新推 ' + wd.curNew + ' · 复习 ' + wd.curRev);
     set('#wdDays', '活跃 ' + wd.days + ' 天');
-    set('#wdTrend', wd.cur === 0
-      ? '近 7 天还没有推导，先完成今天的每日两道'
-      : wd.prev === 0
-        ? '前 7 天还没有记录，这是第一周'
-        : wd.delta === 0
-          ? '与前 7 天持平（各 ' + wd.cur + ' 道）'
-          : '较前 7 天 ' + (wd.delta > 0 ? '+' : '-') + Math.abs(wd.delta) + ' 道');
+    set('#wdTrend', weekTrendText(wd));
     const next = weekNextAction();
     set('#wdNextText', next.text);
     set('#wdNext', next.btn);

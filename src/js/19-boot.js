@@ -146,6 +146,13 @@ function boot() {
     };
   }
 
+  /* 本周小结 · 保存周报图 */
+  const wdReport = $('#wdReport');
+  if (wdReport) wdReport.onclick = function () {
+    SFX.tap();
+    openWeekReport();
+  };
+
   /* 本周小结 · 下一步：按复盘建议直接组卷进入练习 */
   const wdNext = $('#wdNext');
   if (wdNext) wdNext.onclick = function () {
