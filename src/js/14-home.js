@@ -206,6 +206,16 @@ function refreshHome() {
     if (unseenN) newBtn.textContent = '补基础 · 还有 ' + unseenN + ' 个基础点没推';
   }
 
+  /* 弱项先补：有断链记录时露出最弱项与待重推数，一键进同一定向组卷 */
+  const weakList = weakTopics();
+  const weakBtn = $('#btnWeakTopic');
+  if (weakBtn) {
+    weakBtn.classList.toggle('hidden', !weakList.length);
+    if (weakList.length) {
+      weakBtn.textContent = '弱项先补：' + weakList[0].key + ' · 待重推 ' + weakList[0].wrong + ' 道';
+    }
+  }
+
   const favs = favIds().length;
   const favText = $('#qFavNum');
   if (favText) favText.textContent = favs ? favs + ' 道' : '还没有收藏';
@@ -461,6 +471,20 @@ function bindHome() {
   if (qNew) qNew.onclick = startNewBase;
   const newBase = $('#btnNewBase');
   if (newBase) newBase.onclick = startNewBase;
+
+  const weakBtn = $('#btnWeakTopic');
+  if (weakBtn) weakBtn.onclick = function () {
+    const list = weakTopics();
+    if (!list.length) return;
+    const key = list[0].key;
+    const set = buildSet('weak', { key: key });
+    if (!set.ids.length) {
+      toast('这一项暂时没有可重推的题');
+      return;
+    }
+    SFX.tap();
+    startSession(set, 'weak', { key: key });
+  };
 
   const daily = $('#dailyList');
   if (daily) {

@@ -80,6 +80,7 @@ TEST_JS = r"""
     L('daily-cards='+qa('#dailyList .dcard').length);
     L('toolstrip='+(q('#dailyTool')?1:0));
     L('tool-text='+T(q('#toolToday')).length);
+    L('weak-home-hidden='+(q('#btnWeakTopic') && q('#btnWeakTopic').classList.contains('hidden')?1:0));
     L('plan='+T(q('#planNum')));
     var d=window.__SLZ.state().daily;
     L('daily-subj='+((d && d.math && d.math.indexOf('m-')===0 && d.phy && d.phy.indexOf('p-')===0)?'ok':'bad'));
@@ -331,6 +332,13 @@ TEST_JS = r"""
           L('due-done='+T(q('#revDone')));
           L('due-btn='+T(q('#btnToday')));
           L('due-link='+(q('#btnReviewToday') && !q('#btnReviewToday').classList.contains('hidden')?1:0));
+          L('weak-btn='+(q('#btnWeakTopic') && !q('#btnWeakTopic').classList.contains('hidden')?1:0));
+          L('weak-btn-text='+T(q('#btnWeakTopic')));
+          var _wb=q('#btnWeakTopic'); if(_wb) _wb.click();
+          L('weak-open='+(q('#study').classList.contains('on')?1:0));
+          L('weak-open-title='+T(q('#stTitle')));
+          L('weak-open-count='+T(q('#stNum')));
+          q('#btnClose').click();
           var ts=window.__SLZ.build('today');
           L('due-in-today='+(ts.ids.indexOf(dueId)>=0?1:0));
           L('due-title='+ts.title);
@@ -352,6 +360,7 @@ TEST_JS = r"""
           q('#btnClose').click();
           document.querySelector('[data-tab="home"]').click();
           L('home-hot='+(T(q('#qDueNum')).indexOf('最近常错 1 道')>=0?1:0));
+          L('weak-btn-text2='+T(q('#btnWeakTopic')));
 
           /* 窄屏 360：长汇总文案不能把「道」挤成孤字（text-wrap:pretty 回归） */
           var extra=window.DATA_MATH.filter(function(x){
@@ -858,6 +867,13 @@ def main():
     need('due-hero=1', '首页没有显示待复习数量')
     need('due-btn=继续复习（1）', '有到期复习时按钮没有切到继续复习')
     need('due-link=1', '有到期复习时没有复盘入口')
+    need('weak-home-hidden=1', '没有断链时首页误显示弱项入口')
+    need('weak-btn=1', '有弱项时首页没有显示弱项入口')
+    need('weak-btn-text=弱项先补：三角函数 · 待重推 1 道', '首页弱项入口没有带出最弱项与待重推数')
+    need('weak-open=1', '点首页弱项入口没有进入练习')
+    need('weak-open-title=弱项重推 · 三角函数', '首页弱项入口没有进入对应定向组卷')
+    need('weak-open-count=0/6', '首页弱项入口的定向组卷题数不对')
+    need('weak-btn-text2=弱项先补：三角函数 · 待重推 0 道', '首页弱项入口的待重推数没有随状态刷新')
     need('due-in-today=1', '到期的旧题没有进入今日队列')
     need('due-open=1', '点继续复习没有打开')
     need('due-tag=1', '昨日新学的题没有昨日复习标记')
