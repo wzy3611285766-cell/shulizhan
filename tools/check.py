@@ -125,6 +125,7 @@ TEST_JS = r"""
   }
   function phase3(){
     L('finish='+(q('.finish')?1:0));
+    L('finish-weak-none='+(q('#weakNote')?0:1));
     L('finish-rows='+qa('#stBody .fl-row').length);
     L('finish-row-st='+T(q('#stBody .fl-st')));
     L('punch-btn='+(q('#btnPunch')?1:0));
@@ -622,6 +623,26 @@ TEST_JS = r"""
                                 L('dk-qcard-ico='+_crOf('#qFav .qcard-ico').toFixed(2));
                                 document.documentElement.setAttribute('data-theme','light');
                                 void document.documentElement.offsetWidth;
+                                /* 弱项组结算复盘回归：带 1 道练对，另一道仍待重推 → 标出拿下与剩余 */
+                                var _wNow=Math.floor((Date.now()-new Date(2020,0,1).getTime())/86400000);
+                                var _wSt=window.__SLZ.state();
+                                _wSt.stat.breakBy['三角函数']=1;
+                                _wSt.per['m-tri-04']={b:1,n:_wNow,r:0,w:1,f:_wNow};
+                                _wSt.per['m-tri-05']={b:1,n:_wNow,r:0,w:1,f:_wNow};
+                                var _wSet=window.__SLZ.build('weak',{key:'三角函数',n:1});
+                                L('weak-finish-set='+_wSet.ids.length);
+                                window.__SLZ.start(_wSet,'weak',{key:'三角函数',n:1});
+                                var _wIt=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-04'; })[0];
+                                _wIt.a.forEach(function(s){ clickTok(s); });
+                                var _wNext=q('#btnNext'); if(_wNext) _wNext.click();
+                                L('weak-finish='+(T(q('.finish .cap'))==='本轮完成'?1:0));
+                                L('weak-note='+T(q('#weakNote')));
+                                L('lt-weak-note='+_crOf('#weakNote').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','dark');
+                                void document.documentElement.offsetWidth;
+                                L('dk-weak-note='+_crOf('#weakNote').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','light');
+                                void document.documentElement.offsetWidth;
                                 L('foot='+(T(q('#footCount')).indexOf('道')>=0?1:0));
                                 L('theme='+document.documentElement.getAttribute('data-theme'));
                                 report();
@@ -752,6 +773,10 @@ def main():
     need('fav-on=1', '收藏开关不对')
     need('finish-rows=1', '结算页逐题清单数量不对')
     need('finish-row-st=推对', '结算页逐题状态不对')
+    need('finish-weak-none=1', '普通练习的结算页不应出现弱项复盘')
+    need('weak-finish-set=1', '弱项定向组卷没有按限定题数取题')
+    need('weak-finish=1', '弱项组结算页没有出现')
+    need('weak-note=弱项「三角函数」本轮拿下 1 / 1 道 · 待重推剩 1 道', '弱项组结算没有标出本轮拿下数与剩余待重推数')
     need('punch-img=1', '打卡图没有生成 PNG')
     need('random-btn=1', '结算页没有随机换一组')
     need('random-n=5', '随机换一组数量不对')
@@ -936,6 +961,8 @@ def main():
         ('暗色详解展开步骤序号', 'dk-deep-open-i'),
         ('亮色详解展开全部按钮', 'lt-deep-toggle'),
         ('暗色详解展开全部按钮', 'dk-deep-toggle'),
+        ('亮色弱项结算复盘', 'lt-weak-note'),
+        ('暗色弱项结算复盘', 'dk-weak-note'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:

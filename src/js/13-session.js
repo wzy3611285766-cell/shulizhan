@@ -711,6 +711,11 @@ function endSession() {
   const rate = total ? Math.round((ok / total) * 100) : 0;
   const newToday = S.stat.newByDay[todayIdx()] || 0;
   const wrongList = ids.filter(function (id) { return SESS.final[id] === 0; });
+  /* 弱项专项结算：标出该项本轮拿下数与练完后剩余待重推数 */
+  const weakKey = SESS.mode === 'weak' && SESS.arg && SESS.arg.key ? SESS.arg.key : '';
+  const weakLeft = weakKey
+    ? (weakTopics().filter(function (w) { return w.key === weakKey; })[0] || { wrong: 0 }).wrong
+    : 0;
 
   /* 本轮逐题：按队列顺序去重，状态取整轮最后一次结论 */
   const att = {};
@@ -772,6 +777,7 @@ function endSession() {
         '<div><b>' + newToday + '</b><span>今日新推</span></div>' +
         '<div><b>' + S.stat.streak + '</b><span>连续天数</span></div>' +
       '</div>' +
+      (weakKey ? '<div class="weak-note" id="weakNote">弱项「' + esc(weakKey) + '」本轮拿下 ' + ok + ' / ' + total + ' 道 · 待重推剩 ' + weakLeft + ' 道</div>' : '') +
     '</section>' +
     '<div class="finish-actions">' +
       '<button class="btn btn-primary" id="btnAgain">再来一组</button>' +
