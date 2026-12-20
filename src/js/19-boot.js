@@ -146,6 +146,19 @@ function boot() {
     };
   }
 
+  /* 本周小结 · 下一步：按复盘建议直接组卷进入练习 */
+  const wdNext = $('#wdNext');
+  if (wdNext) wdNext.onclick = function () {
+    const act = weekNextAction();
+    const set = buildSet(act.mode, act.arg);
+    if (!set.ids.length) {
+      toast('这里暂时没有可推的推导');
+      return;
+    }
+    SFX.tap();
+    startSession(set, act.mode, act.arg);
+  };
+
   const mask = $('#mask');
   if (mask) {
     mask.onclick = function (e) {

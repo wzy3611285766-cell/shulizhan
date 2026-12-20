@@ -277,6 +277,13 @@ TEST_JS = r"""
     L('week-mix='+T(q('#wdMix')));
     L('week-days='+T(q('#wdDays')));
     L('week-trend='+T(q('#wdTrend')));
+    L('week-next='+T(q('#wdNextText')));
+    L('week-next-btn='+T(q('#wdNext')));
+    var _wdN=q('#wdNext'); if(_wdN) _wdN.click();
+    L('week-next-open='+(q('#study').classList.contains('on')?1:0));
+    L('week-next-title='+T(q('#stTitle')));
+    L('week-next-count='+T(q('#stNum')));
+    q('#btnClose').click();
     var barRow=q('#bookBars .bar-row');
     if(barRow) barRow.click();
     L('curve-book-open='+(q('#mask').classList.contains('on')?1:0));
@@ -414,7 +421,7 @@ TEST_JS = r"""
             function _effBg(el){var chain=[];var n=el;while(n){chain.unshift(n);n=n.parentElement;}var cur=[0,0,0,0];for(var i=0;i<chain.length;i++){var b=_rgba(getComputedStyle(chain[i]).backgroundColor);if(b)cur=_over(b,cur);}return cur;}
             function _lk(r){r/=255;return r<=0.03928?r/12.92:Math.pow((r+0.055)/1.055,2.4);}
             function _ct(a,b){var L1=0.2126*_lk(a[0])+0.7152*_lk(a[1])+0.0722*_lk(a[2]),L2=0.2126*_lk(b[0])+0.7152*_lk(b[1])+0.0722*_lk(b[2]);return (Math.max(L1,L2)+0.05)/(Math.min(L1,L2)+0.05);}
-            var ctSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label','#wdCount','#wdMix','#wdDays','#wdTrend'];
+            var ctSels=['.qtag','.qtag.hot','.qtag.review','.qtag.retry','.qtag.lab','.card-h','.card-d','#qDueNum','#qWrongNum','#qNewNum','#qFavNum','.subj','.subj-meta','.book-name','.book-meta','.heat-cell','.tab','.tab.on','mark','.deep .how','.deep .why','.deep .pit','.deeprow b','.ans-t','.step-num','.why-label','#wdCount','#wdMix','#wdDays','#wdTrend','#wdNextText','#wdNext'];
             function _scan(){
               var min=99,cnt=0,bad=[];
               document.querySelectorAll(ctSels.join(',')).forEach(function(el){
@@ -853,6 +860,11 @@ def main():
     need('week-mix=新推 3 · 复习 2', '本周小结的新推/复习拆分不对')
     need('week-days=活跃 2 天', '本周小结的活跃天数不对')
     need('week-trend=较前 7 天 +1 道', '本周小结没有与前 7 天对比')
+    need('week-next=下一步：先补弱项「三角函数」· 待重推 1 道', '本周小结没有给出下一步建议')
+    need('week-next-btn=去补弱项', '本周小结的下一步按钮文案不对')
+    need('week-next-open=1', '点本周小结下一步没有进入练习')
+    need('week-next-title=弱项重推 · 三角函数', '本周小结下一步没有进入对应弱项组')
+    need('week-next-count=0/6', '本周小结下一步的组卷题数不对')
     need('bars=11', '各章掌握度不是 11 行')
     need('curve-book-open=1', '曲线页点章节条没有打开该章详情')
     need('curve-book-title=代数与方程', '曲线页章节条打开的不是对应章节')

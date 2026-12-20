@@ -17,6 +17,42 @@ function weekDigest() {
   return { cur: cur, curNew: curNew, curRev: curRev, prev: prev, delta: cur - prev, days: days, prevDays: prevDays };
 }
 
+/* 本周复盘后的下一步：待重推弱项 > 到期复习 > 补基础 > 弱项重练 > 今日两道 */
+function weekNextAction() {
+  const weak = weakTopics();
+  if (weak.length && weak[0].wrong > 0) {
+    return {
+      mode: 'weak',
+      arg: { key: weak[0].key },
+      text: '下一步：先补弱项「' + weak[0].key + '」· 待重推 ' + weak[0].wrong + ' 道',
+      btn: '去补弱项'
+    };
+  }
+  const due = dueIds('').slice(0, S.set.review);
+  if (due.length) {
+    return { mode: 'due', text: '下一步：有 ' + due.length + ' 道到期，先做复习', btn: '到期复习' };
+  }
+  const ov = overallStats();
+  const unseen = ov.total - ov.learned;
+  if (unseen > 0) {
+    return {
+      mode: 'newBase',
+      arg: { n: 6 },
+      text: '下一步：还有 ' + unseen + ' 个基础点没推，继续扩面',
+      btn: '补基础'
+    };
+  }
+  if (weak.length) {
+    return {
+      mode: 'weak',
+      arg: { key: weak[0].key },
+      text: '下一步：把「' + weak[0].key + '」再练一遍',
+      btn: '弱项重练'
+    };
+  }
+  return { mode: 'today', text: '下一步：把今天的每日两道接起来', btn: '开始今日推导' };
+}
+
 function renderCurve() {
   const ov = overallStats();
   const pct = ov.pct;
@@ -144,5 +180,8 @@ function renderCurve() {
         : wd.delta === 0
           ? '与前 7 天持平（各 ' + wd.cur + ' 道）'
           : '较前 7 天 ' + (wd.delta > 0 ? '+' : '-') + Math.abs(wd.delta) + ' 道');
+    const next = weekNextAction();
+    set('#wdNextText', next.text);
+    set('#wdNext', next.btn);
   }
 }

@@ -839,6 +839,37 @@ button.bar-row:active{
   line-height:1.55;
   color:var(--ink2);
 }
+.wd-next{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-top:8px;
+  padding-top:8px;
+  border-top:1px dashed var(--line);
+}
+.wd-next-text{
+  flex:1;
+  min-width:0;
+  font-size:11px;
+  line-height:1.5;
+  color:var(--ink2);
+}
+.wd-next-btn{
+  flex:none;
+  padding:4px 10px;
+  border:1px solid var(--line2);
+  border-radius:99px;
+  background:var(--card);
+  color:var(--brandInk);
+  font-size:11px;
+  font-weight:700;
+  white-space:nowrap;
+  cursor:pointer;
+}
+.wd-next-btn:active{
+  transform:scale(.96);
+}
 
 /* ===== 我的 ===== */
 .stat-grid{
