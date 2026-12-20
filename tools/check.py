@@ -509,6 +509,15 @@ TEST_JS = r"""
                             L('dk-step-ok-dot='+_crOf('#chain .step.ok .dot').toFixed(2));
                             document.documentElement.setAttribute('data-theme','light');
                             void document.documentElement.offsetWidth;
+                            /* 作答结果条图标回归：✓ / ✕ 在暗色圆底上不得低于 4.5 */
+                            var _okSym=q('#verdict.ok .ic span');
+                            L('verdict-ok-text='+(_okSym?T(_okSym):'MISS'));
+                            L('lt-verdict-ok='+_crOf('#verdict.ok .ic span').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','dark');
+                            void document.documentElement.offsetWidth;
+                            L('dk-verdict-ok='+_crOf('#verdict.ok .ic span').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','light');
+                            void document.documentElement.offsetWidth;
                             if(q('#btnClose')) q('#btnClose').click();
                             var _triIt=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-04'; })[0];
                             window.__SLZ.start(window.__SLZ.build('one','m-tri-04'),'one','m-tri-04');
@@ -521,6 +530,14 @@ TEST_JS = r"""
                                 document.documentElement.setAttribute('data-theme','dark');
                                 void document.documentElement.offsetWidth;
                                 L('dk-step-bad-dot='+_crOf('#chain .step.bad .dot').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','light');
+                                void document.documentElement.offsetWidth;
+                                var _badSym=q('#verdict.bad .ic span');
+                                L('verdict-bad-text='+(_badSym?T(_badSym):'MISS'));
+                                L('lt-verdict-bad='+_crOf('#verdict.bad .ic span').toFixed(2));
+                                document.documentElement.setAttribute('data-theme','dark');
+                                void document.documentElement.offsetWidth;
+                                L('dk-verdict-bad='+_crOf('#verdict.bad .ic span').toFixed(2));
                                 document.documentElement.setAttribute('data-theme','light');
                                 void document.documentElement.offsetWidth;
                                 if(q('#btnClose')) q('#btnClose').click();
@@ -805,6 +822,10 @@ def main():
         ('暗色收藏快捷卡图标', 'dk-qcard-ico'),
         ('亮色热力图今日格', 'lt-heat-today'),
         ('暗色热力图今日格', 'dk-heat-today'),
+        ('亮色正确结果条图标', 'lt-verdict-ok'),
+        ('暗色正确结果条图标', 'dk-verdict-ok'),
+        ('亮色错误结果条图标', 'lt-verdict-bad'),
+        ('暗色错误结果条图标', 'dk-verdict-bad'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
@@ -814,6 +835,8 @@ def main():
     need('setrow-v-text=1 数学 + 1 物理', '设置行的当前值没有真实渲染')
     need('step-ok-text=✓', '正确步骤的圆点符号没有真实渲染')
     need('step-bad-text=✕', '错误步骤的圆点符号没有真实渲染')
+    need('verdict-ok-text=✓', '正确结果条的图标符号没有真实渲染')
+    need('verdict-bad-text=✕', '错误结果条的图标符号没有真实渲染')
     need('qcard-ico-text=★', '首页收藏快捷卡图标没有真实渲染')
     need('heat-today-cls=heat-cell l1 today', '热力图今日格没有落在低活动档 l1 today')
     if not re.search(r'heat-today-text=\d+', out):
