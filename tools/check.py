@@ -518,6 +518,22 @@ TEST_JS = r"""
                             L('dk-verdict-ok='+_crOf('#verdict.ok .ic span').toFixed(2));
                             document.documentElement.setAttribute('data-theme','light');
                             void document.documentElement.offsetWidth;
+                            /* 详解弹层回归：亮色「怎么变」标签与暗色展开步骤序号不得低于 4.5 */
+                            var _deepBtn=q('#detail .btn-deep');
+                            if(_deepBtn) _deepBtn.click();
+                            var _howB=q('#sheetBody .deeprow.how b');
+                            var _openI=q('#sheetBody .deepone[open] summary i');
+                            L('deep-how-text='+(_howB?T(_howB):'MISS'));
+                            L('deep-open-text='+(_openI?T(_openI):'MISS'));
+                            L('lt-deep-how-b='+_crOf('#sheetBody .deeprow.how b').toFixed(2));
+                            L('lt-deep-open-i='+_crOf('#sheetBody .deepone[open] summary i').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','dark');
+                            void document.documentElement.offsetWidth;
+                            L('dk-deep-how-b='+_crOf('#sheetBody .deeprow.how b').toFixed(2));
+                            L('dk-deep-open-i='+_crOf('#sheetBody .deepone[open] summary i').toFixed(2));
+                            document.documentElement.setAttribute('data-theme','light');
+                            void document.documentElement.offsetWidth;
+                            if(q('#sheetX')) q('#sheetX').click();
                             if(q('#btnClose')) q('#btnClose').click();
                             var _triIt=window.DATA_MATH.filter(function(x){ return x.id==='m-tri-04'; })[0];
                             window.__SLZ.start(window.__SLZ.build('one','m-tri-04'),'one','m-tri-04');
@@ -826,6 +842,10 @@ def main():
         ('暗色正确结果条图标', 'dk-verdict-ok'),
         ('亮色错误结果条图标', 'lt-verdict-bad'),
         ('暗色错误结果条图标', 'dk-verdict-bad'),
+        ('亮色详解「怎么变」标签', 'lt-deep-how-b'),
+        ('亮色详解展开步骤序号', 'lt-deep-open-i'),
+        ('暗色详解「怎么变」标签', 'dk-deep-how-b'),
+        ('暗色详解展开步骤序号', 'dk-deep-open-i'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
@@ -841,6 +861,8 @@ def main():
     need('heat-today-cls=heat-cell l1 today', '热力图今日格没有落在低活动档 l1 today')
     if not re.search(r'heat-today-text=\d+', out):
         bad.append('热力图今日格没有渲染日期数字')
+    need('deep-how-text=怎么变', '详解弹层的「怎么变」标签没有真实渲染')
+    need('deep-open-text=1', '详解弹层展开步骤的序号没有真实渲染')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:

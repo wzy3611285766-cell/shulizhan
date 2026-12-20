@@ -2257,6 +2257,10 @@ mark{
   background:var(--brand);
   color:var(--ink);
 }
+/* 暗色下展开步骤序号：--ink(#F5EDE0) 压在亮琥珀 --brand 上仅 1.36:1；改用暗底墨色 */
+[data-theme="dark"] .deepone[open] summary i{
+  color:#17130F;
+}
 .deepbody{
   padding:0 2px 12px 27px;
 }
@@ -2283,7 +2287,8 @@ mark{
   background:var(--mathBg);
 }
 .deeprow.how b{
-  color:var(--brandDeep);
+  /* 亮色 --brandDeep(#E8870E) 在 #FFF2D6 上仅 2.39:1；改用琥珀墨色 --brandInk */
+  color:var(--brandInk);
   background:#FFF2D6;
 }
 .deeprow.pit b{
