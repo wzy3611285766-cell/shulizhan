@@ -2392,6 +2392,10 @@ mark{
   border-color:rgba(255,159,28,.26);
   color:var(--ink2);
 }
+/* 暗色下 --ink2(#B3A08C) 压在 16% 琥珀合成底上仅 4.44:1；改用正文墨色 --ink，日期数字双主题达标 */
+[data-theme="dark"] .heat-cell.l1{
+  color:var(--ink);
+}
 .heat-cell.l2{
   background:rgba(255,159,28,.32);
   border-color:rgba(255,159,28,.42);

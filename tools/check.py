@@ -471,6 +471,11 @@ TEST_JS = r"""
                         document.documentElement.setAttribute('data-theme','light');
                         void document.documentElement.offsetWidth;
                         if(q('#btnClose')) q('#btnClose').click();
+                        /* 人为置今日 1 次推导，让「今日」格稳定落在低活动档 l1 today */
+                        var _heatDay=Math.floor((Date.now()-new Date(2020,0,1).getTime())/86400000);
+                        var _heatSt=window.__SLZ.state();
+                        _heatSt.stat.newByDay[_heatDay]=1;
+                        _heatSt.stat.revByDay[_heatDay]=0;
                         var _meTab=q('[data-tab="me"]'); if(_meTab) _meTab.click();
                         setTimeout(function(){
                           L('setrow-v-text='+T(q('.setrow-v')));
@@ -478,6 +483,16 @@ TEST_JS = r"""
                           document.documentElement.setAttribute('data-theme','dark');
                           void document.documentElement.offsetWidth;
                         L('dk-setrow-v='+_crOf('.setrow-v').toFixed(2));
+                        document.documentElement.setAttribute('data-theme','light');
+                        void document.documentElement.offsetWidth;
+                        /* 热力图今日格回归：暗色低活动档（l1）日期数字不得低于 4.5 */
+                        var _heatCell=q('#heatGrid .heat-cell.today');
+                        L('heat-today-cls='+(_heatCell?_heatCell.className:'MISS'));
+                        L('heat-today-text='+(_heatCell?T(_heatCell):'MISS'));
+                        L('lt-heat-today='+_crOf('#heatGrid .heat-cell.today').toFixed(2));
+                        document.documentElement.setAttribute('data-theme','dark');
+                        void document.documentElement.offsetWidth;
+                        L('dk-heat-today='+_crOf('#heatGrid .heat-cell.today').toFixed(2));
                         document.documentElement.setAttribute('data-theme','light');
                         void document.documentElement.offsetWidth;
                         /* 步骤圆点回归：正确链（✓）与断链（✕）的圆点符号双主题不得低于 4.5 */
@@ -788,6 +803,8 @@ def main():
         ('暗色错误圆点', 'dk-step-bad-dot'),
         ('亮色收藏快捷卡图标', 'lt-qcard-ico'),
         ('暗色收藏快捷卡图标', 'dk-qcard-ico'),
+        ('亮色热力图今日格', 'lt-heat-today'),
+        ('暗色热力图今日格', 'dk-heat-today'),
     ]:
         mm = re.search(key + r'=([\d.]+)', out)
         if not mm or float(mm.group(1)) < 4.5:
@@ -798,6 +815,9 @@ def main():
     need('step-ok-text=✓', '正确步骤的圆点符号没有真实渲染')
     need('step-bad-text=✕', '错误步骤的圆点符号没有真实渲染')
     need('qcard-ico-text=★', '首页收藏快捷卡图标没有真实渲染')
+    need('heat-today-cls=heat-cell l1 today', '热力图今日格没有落在低活动档 l1 today')
+    if not re.search(r'heat-today-text=\d+', out):
+        bad.append('热力图今日格没有渲染日期数字')
     need('foot=1', '我的页页脚没有题库统计')
 
     if bad:
