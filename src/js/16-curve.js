@@ -1,5 +1,22 @@
 /* ===== 16 · 掌握曲线 ===== */
 
+/* 本周小结：近 7 天推量/新推/复习/活跃天数，并与前 7 天对比 */
+function weekDigest() {
+  const t = todayIdx();
+  const set = {};
+  (S.stat.days || []).forEach(function (d) { set[d] = 1; });
+  let cur = 0, curNew = 0, curRev = 0, prev = 0, days = 0, prevDays = 0;
+  for (let i = 0; i < 7; i++) {
+    cur += parseInt(S.stat.hist[t - i], 10) || 0;
+    curNew += parseInt(S.stat.newByDay[t - i], 10) || 0;
+    curRev += parseInt(S.stat.revByDay[t - i], 10) || 0;
+    prev += parseInt(S.stat.hist[t - i - 7], 10) || 0;
+    if (set[t - i]) days++;
+    if (set[t - i - 7]) prevDays++;
+  }
+  return { cur: cur, curNew: curNew, curRev: curRev, prev: prev, delta: cur - prev, days: days, prevDays: prevDays };
+}
+
 function renderCurve() {
   const ov = overallStats();
   const pct = ov.pct;
@@ -111,5 +128,21 @@ function renderCurve() {
     ).join('') + '</div>';
     const wsum = $('#weekSum');
     if (wsum) wsum.textContent = sum + ' 道 · 新推 ' + nSum + ' / 复习 ' + rSum;
+  }
+
+  /* 本周小结卡片：与上方近 7 天柱状图同口径 */
+  const digest = $('#weekDigest');
+  if (digest) {
+    const wd = weekDigest();
+    set('#wdCount', String(wd.cur));
+    set('#wdMix', '新推 ' + wd.curNew + ' · 复习 ' + wd.curRev);
+    set('#wdDays', '活跃 ' + wd.days + ' 天');
+    set('#wdTrend', wd.cur === 0
+      ? '近 7 天还没有推导，先完成今天的每日两道'
+      : wd.prev === 0
+        ? '前 7 天还没有记录，这是第一周'
+        : wd.delta === 0
+          ? '与前 7 天持平（各 ' + wd.cur + ' 道）'
+          : '较前 7 天 ' + (wd.delta > 0 ? '+' : '-') + Math.abs(wd.delta) + ' 道');
   }
 }

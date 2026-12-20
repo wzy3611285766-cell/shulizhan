@@ -876,6 +876,50 @@ button.bar-row:active{
   font-family:var(--font-num);
 }
 
+/* 曲线页 · 本周小结 */
+.week-digest{
+  padding:14px 16px;
+}
+.wd-top{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:10px;
+}
+.wd-num{
+  display:flex;
+  align-items:baseline;
+  gap:5px;
+}
+.wd-num b{
+  font-family:var(--font-num);
+  font-size:28px;
+  line-height:1;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+.wd-num span{
+  font-size:11.5px;
+  color:var(--ink3);
+}
+.wd-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:2px;
+  font-size:11px;
+  color:var(--ink2);
+  text-align:right;
+}
+.wd-trend{
+  margin-top:9px;
+  padding-top:8px;
+  border-top:1px dashed var(--line);
+  font-size:11px;
+  line-height:1.55;
+  color:var(--ink2);
+}
+
 /* ===== 我的 ===== */
 .stat-grid{
   display:grid;
@@ -3230,6 +3274,14 @@ button.break-row:active{
 
       <div class="sec-head"><h2>近 7 天推导</h2><span class="sec-sub" id="weekSum">0 道</span></div>
       <div class="card chart" id="weekBars"></div>
+      <div class="sec-head"><h2>本周小结</h2><span class="sec-sub">近 7 天</span></div>
+      <section class="card week-digest" id="weekDigest">
+        <div class="wd-top">
+          <div class="wd-num"><b id="wdCount">0</b><span>道推导</span></div>
+          <div class="wd-meta"><span id="wdMix">新推 0 · 复习 0</span><span id="wdDays">活跃 0 天</span></div>
+        </div>
+        <div class="wd-trend" id="wdTrend">近 7 天还没有推导，先完成今天的每日两道</div>
+      </section>
     </div>
   </section>
 
@@ -9633,6 +9685,23 @@ function bindList() {
 }
 /* ===== 16 · 掌握曲线 ===== */
 
+/* 本周小结：近 7 天推量/新推/复习/活跃天数，并与前 7 天对比 */
+function weekDigest() {
+  const t = todayIdx();
+  const set = {};
+  (S.stat.days || []).forEach(function (d) { set[d] = 1; });
+  let cur = 0, curNew = 0, curRev = 0, prev = 0, days = 0, prevDays = 0;
+  for (let i = 0; i < 7; i++) {
+    cur += parseInt(S.stat.hist[t - i], 10) || 0;
+    curNew += parseInt(S.stat.newByDay[t - i], 10) || 0;
+    curRev += parseInt(S.stat.revByDay[t - i], 10) || 0;
+    prev += parseInt(S.stat.hist[t - i - 7], 10) || 0;
+    if (set[t - i]) days++;
+    if (set[t - i - 7]) prevDays++;
+  }
+  return { cur: cur, curNew: curNew, curRev: curRev, prev: prev, delta: cur - prev, days: days, prevDays: prevDays };
+}
+
 function renderCurve() {
   const ov = overallStats();
   const pct = ov.pct;
@@ -9744,6 +9813,22 @@ function renderCurve() {
     ).join('') + '</div>';
     const wsum = $('#weekSum');
     if (wsum) wsum.textContent = sum + ' 道 · 新推 ' + nSum + ' / 复习 ' + rSum;
+  }
+
+  /* 本周小结卡片：与上方近 7 天柱状图同口径 */
+  const digest = $('#weekDigest');
+  if (digest) {
+    const wd = weekDigest();
+    set('#wdCount', String(wd.cur));
+    set('#wdMix', '新推 ' + wd.curNew + ' · 复习 ' + wd.curRev);
+    set('#wdDays', '活跃 ' + wd.days + ' 天');
+    set('#wdTrend', wd.cur === 0
+      ? '近 7 天还没有推导，先完成今天的每日两道'
+      : wd.prev === 0
+        ? '前 7 天还没有记录，这是第一周'
+        : wd.delta === 0
+          ? '与前 7 天持平（各 ' + wd.cur + ' 道）'
+          : '较前 7 天 ' + (wd.delta > 0 ? '+' : '-') + Math.abs(wd.delta) + ' 道');
   }
 }
 /* ===== 17 · 我的 / 设置 / 备份 ===== */
