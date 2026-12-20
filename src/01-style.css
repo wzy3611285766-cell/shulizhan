@@ -2690,6 +2690,8 @@ mark{
 .vec{
   position:relative;
   display:inline-block;
+  /* 1em 高盒紧贴字形：箭头按字形定位，不再随行高悬浮到字母上方太远 */
+  line-height:1;
   padding:0 .04em;
   margin:0 .06em;
 }
@@ -2698,18 +2700,20 @@ mark{
   position:absolute;
   left:.06em;
   right:.28em;
-  top:-.26em;
-  height:1px;
+  top:-.20em;
+  height:.08em;
+  min-height:1px;
+  border-radius:1px;
   background:currentColor;
 }
 .vec::after{
   content:'';
   position:absolute;
   right:0;
-  top:-.42em;
+  top:-.32em;
   width:0;
   height:0;
-  border-left:.30em solid currentColor;
+  border-left:.28em solid currentColor;
   border-top:.16em solid transparent;
   border-bottom:.16em solid transparent;
 }

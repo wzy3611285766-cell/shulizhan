@@ -185,6 +185,23 @@ TEST_JS = r"""
     [0,2,1,3].forEach(function(k){ clickTok(it3.a[k]); });
     L('vec-tags='+qa('#chain .vec').length);
     L('vec-raw='+(T(q('#chain')).indexOf('→')<0?1:0));
+    /* 向量箭头几何回归：按 1em 字形盒定位，横线与箭头中心对齐，不随行高悬浮 */
+    var _vEl=q('#chain .vec');
+    if(_vEl){
+      var _vFs=parseFloat(getComputedStyle(_vEl).fontSize)||1;
+      var _vB=getComputedStyle(_vEl,'::before'), _vA=getComputedStyle(_vEl,'::after');
+      var _vT=parseFloat(_vB.top)||0, _vH=parseFloat(_vB.height)||0;
+      var _vAT=parseFloat(_vA.top)||0, _vAB=parseFloat(_vA.borderTopWidth)||0;
+      L('vec-box-h='+(_vEl.getBoundingClientRect().height/_vFs).toFixed(2));
+      L('vec-line-top='+(-_vT/_vFs).toFixed(2));
+      L('vec-line-h='+(_vH/_vFs).toFixed(2));
+      L('vec-arrow-top='+(-_vAT/_vFs).toFixed(2));
+      L('vec-arrow-by='+(_vAB/_vFs).toFixed(2));
+      L('vec-line-mid='+((_vT+_vH/2)/_vFs).toFixed(2));
+      L('vec-arrow-mid='+((_vAT+_vAB)/_vFs).toFixed(2));
+    } else {
+      L('vec-miss=1');
+    }
     setTimeout(phase6b, 650);
   }
   function phase6b(){
@@ -744,6 +761,24 @@ def main():
     need('alt-steps=4', '并列分支的推导链没有展开 4 步')
     need('vec-tags=4', '步骤里的向量没有画成头顶箭头')
     need('vec-raw=1', '链条里还残留 →OP 的旧写法')
+    def _vecNum(key):
+        vm = re.search(key + r'=(-?[\d.]+)', out)
+        return float(vm.group(1)) if vm else None
+    for key, desc, want, tol in [
+        ('vec-box-h', '向量符号没有按 1em 字形盒定位（行高会把箭头顶得太高）', 1.00, 0.01),
+        ('vec-line-top', '向量横线没有贴在字形上方', 0.20, 0.01),
+        ('vec-line-h', '向量横线粗细比例不对', 0.08, 0.01),
+        ('vec-arrow-top', '向量箭头没有贴在字形上方', 0.32, 0.01),
+        ('vec-arrow-by', '向量箭头半高比例不对', 0.16, 0.02),
+    ]:
+        vv = _vecNum(key)
+        if vv is None or abs(vv - want) > tol:
+            bad.append('%s（现在 %s，应在 %.2f±%.2f）' % (desc, vv if vv is not None else '?', want, tol))
+    _vlm, _vam = _vecNum('vec-line-mid'), _vecNum('vec-arrow-mid')
+    if _vlm is None or _vam is None or abs(_vlm - _vam) > 0.025:
+        bad.append('向量横线与箭头中心没有对齐（line=%s arrow=%s）' % (_vlm, _vam))
+    if 'vec-miss=1' in out:
+        bad.append('链条里没有取到 .vec 测量样本')
     need('detail-vec=4', '正确推导里的向量没有画成头顶箭头')
     need('detail-raw=1', '正确推导里还残留 →OP 的旧写法')
     need('syn-toolpre=4', '综合串联题作答前没有列出 4 个工具')
